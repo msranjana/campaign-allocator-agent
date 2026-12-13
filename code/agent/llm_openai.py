@@ -13,7 +13,8 @@ from typing import Any
 from pydantic import ValidationError
 
 from .data import DataStore
-from .llm import MAX_TURNS, SUBMIT_TOOL, Usage, _clean_comparison, finalize, validate_ids
+from .llm import (MAX_TURNS, SINGLE_CALL_TOOLS, SUBMIT_TOOL, Usage, _clean_comparison, finalize, prefetch,
+                  validate_ids)
 from .prompts import SYSTEM_PROMPT, user_message
 from .schema import SubmittedPlan
 from .tools import TOOL_SPECS, Toolbox, compact, dispatch
@@ -64,10 +65,11 @@ def create_with_backoff(client, **kw):
             raise
 
 
-def oa_tools() -> list[dict]:
+def oa_tools(names: set[str] | None = None) -> list[dict]:
+    specs = [t for t in TOOL_SPECS if names is None or t["name"] in names] + [SUBMIT_TOOL]
     return [{"type": "function", "function": {"name": t["name"], "description": t["description"],
                                               "parameters": t["input_schema"]}}
-            for t in TOOL_SPECS + [SUBMIT_TOOL]]
+            for t in specs]
 
 
 def usage_rec(model: str, u: Any, kind: str) -> dict:
@@ -111,19 +113,25 @@ class OpenAIVisionCaller:
 
 
 def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: str,
-                    usage: Usage, vision=None) -> dict:
+                    usage: Usage, vision=None, mode: str = "loop") -> dict:
     tb = Toolbox(store, case_id, vision=vision)
     req = tb.req
-    tools = oa_tools()
+    pre_turn = None
+    if mode == "single":
+        first, pre_turn = prefetch(tb)
+        tools = oa_tools(SINGLE_CALL_TOOLS)
+    else:
+        first = user_message(req)
+        tools = oa_tools()
     system = ([{"type": "text", "text": SYSTEM_PROMPT, "cache_control": {"type": "ephemeral"}}]
               if is_openrouter(client) else SYSTEM_PROMPT)
     messages: list[dict] = [
         {"role": "system", "content": system},
-        {"role": "user", "content": user_message(req)},
+        {"role": "user", "content": first},
     ]
     trace: dict[str, Any] = {"case_id": case_id, "provider": "openai-compatible", "model": model,
-                             "effort": effort, "started": time.strftime("%Y-%m-%dT%H:%M:%S"),
-                             "turns": [], "usage": []}
+                             "effort": effort, "mode": mode, "started": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                             "turns": [pre_turn] if pre_turn else [], "usage": []}
     retries_left = 1
     final: dict | None = None
     error: str | None = None

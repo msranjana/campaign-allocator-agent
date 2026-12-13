@@ -66,6 +66,9 @@ def main() -> int:
                     help="default: LLM_MODEL or anthropic/claude-haiku-5.5 (openrouter); claude-sonnet-5-5 (anthropic)")
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--mode", default="single", choices=["single", "loop"],
+                    help="single: get_brief + compare_variants are prefetched in code and constraints are "
+                         "checked on submit, so most cases need one LLM call; loop: the model calls every tool")
     ap.add_argument("--cases", default=None, help="comma-separated case ids to run")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--force", action="store_true", help="ignore cached per-case results")
@@ -114,7 +117,7 @@ def main() -> int:
 
     pending = [c for c in todo if args.force or not path_for(c).exists()]
     print(f"{len(todo)} cases selected, {len(todo) - len(pending)} cached, {len(pending)} to run "
-          f"with {args.model} (effort={args.effort}, workers={args.workers})", flush=True)
+          f"with {args.model} (mode={args.mode}, effort={args.effort}, workers={args.workers})", flush=True)
 
     t0 = time.time()
     failures = 0
@@ -124,7 +127,7 @@ def main() -> int:
     def work(cid: str) -> str:
         if quota_hit.is_set():
             raise RuntimeError("skipped: daily quota exhausted")
-        res = runner(client, store, cid, args.model, args.effort, usage, vision)
+        res = runner(client, store, cid, args.model, args.effort, usage, vision, mode=args.mode)
         path_for(cid).write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
         return f"{cid} cost=${res['trace']['cost_usd']:.4f} err={res['trace']['error']}"
 

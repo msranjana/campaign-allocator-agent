@@ -81,3 +81,19 @@ def user_message(req: dict) -> str:
             f"outcome_value_usd: {req['outcome_value_usd']} | incentive_cost_usd: {req['incentive_cost_usd']}\n"
             f"secondary: {req['secondary_metric']} {req['secondary_operator']} {req['secondary_limit_pct']}%\n\n"
             f"Request:\n{req['question']}")
+
+
+SINGLE_CALL_NOTE = """\
+
+## Prefetched evidence (single-call mode)
+Workflow steps 1-2 are already done: the `get_brief` and `compare_variants` results are below, so do not call them \
+again. Exception: call `compare_variants` with `value_per_outcome_by_ad` if the request states per-ad unit values. \
+Call `query_performance` or `inspect_creative` only when the workflow rules above require them. \
+`check_constraints` runs automatically when you submit, and any violation is sent back to you. \
+In the common case, call `submit_plan` directly as your first and only action.
+"""
+
+
+def prefetched_message(req: dict, brief_json: str, variants_json: str) -> str:
+    return (user_message(req) + "\n" + SINGLE_CALL_NOTE
+            + f"\n### get_brief\n{brief_json}\n\n### compare_variants\n{variants_json}")

@@ -12,7 +12,7 @@ import anthropic
 from pydantic import ValidationError
 
 from .data import DataStore, r2
-from .prompts import SYSTEM_PROMPT, user_message
+from .prompts import SYSTEM_PROMPT, prefetched_message, user_message
 from .schema import SubmittedPlan, inline_schema
 from .tools import TOOL_SPECS, Toolbox, compact, dispatch
 
@@ -149,19 +149,40 @@ def validate_ids(tb: Toolbox, plan: SubmittedPlan) -> None:
         raise ValueError(f"unknown source ids {bad}: use ids exactly as returned by the tools")
 
 
+SINGLE_CALL_TOOLS = {"compare_variants", "query_performance", "inspect_creative"}
+
+
+def prefetch(tb: Toolbox) -> tuple[str, dict]:
+    """Single-call mode: run the two always-needed tools in code and return the first user
+    message plus a trace turn recording their outputs (so evidence checks still see them)."""
+    brief = dispatch(tb, "get_brief", {})
+    variants = dispatch(tb, "compare_variants", {})
+    msg = prefetched_message(tb.req, compact(brief), compact(variants))
+    turn = {"turn": "prefetch", "tool_results": [
+        {"tool": "get_brief", "input": {}, "output": brief},
+        {"tool": "compare_variants", "input": {}, "output": variants}]}
+    return msg, turn
+
+
 def _clean_comparison(c: dict) -> dict:
     keep_null = {"comparison_id"}
     return {k: v for k, v in c.items() if v is not None or k in keep_null}
 
 
 def run_case(client: anthropic.Anthropic, store: DataStore, case_id: str, model: str, effort: str,
-             usage: Usage, vision=None) -> dict:
+             usage: Usage, vision=None, mode: str = "loop") -> dict:
     tb = Toolbox(store, case_id, vision=vision)
     req = tb.req
-    tools = TOOL_SPECS + [SUBMIT_TOOL]
-    messages: list[dict] = [{"role": "user", "content": user_message(req)}]
-    trace: dict[str, Any] = {"case_id": case_id, "model": model, "effort": effort,
+    trace: dict[str, Any] = {"case_id": case_id, "model": model, "effort": effort, "mode": mode,
                              "started": time.strftime("%Y-%m-%dT%H:%M:%S"), "turns": [], "usage": []}
+    if mode == "single":
+        first, pre_turn = prefetch(tb)
+        trace["turns"].append(pre_turn)
+        tools = [t for t in TOOL_SPECS if t["name"] in SINGLE_CALL_TOOLS] + [SUBMIT_TOOL]
+    else:
+        first = user_message(req)
+        tools = TOOL_SPECS + [SUBMIT_TOOL]
+    messages: list[dict] = [{"role": "user", "content": first}]
     retries_left = 1
     final: dict | None = None
     error: str | None = None
