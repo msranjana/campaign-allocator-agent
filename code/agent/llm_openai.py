@@ -6,6 +6,7 @@ Config (code/.env or environment): LLM_BASE_URL, LLM_API_KEY, LLM_MODEL.
 from __future__ import annotations
 
 import json
+import re
 import time
 from typing import Any
 
@@ -40,16 +41,25 @@ def provider_extras(client, effort: str | None = None) -> dict:
 
 
 def create_with_backoff(client, **kw):
-    """Retry OpenRouter's 402 in-flight-budget refusals (temporary) with a wait;
-    other errors propagate (the SDK already retries 429/5xx)."""
+    """Retry temporary refusals with a wait: OpenRouter's 402 in-flight budget, per-minute
+    429 rate limits (honouring the server's retry delay) and 503 overload. A per-day quota
+    429 is raised so the run stops and can be resumed later."""
     import openai
-    for attempt in range(8):
+    for attempt in range(12):
         try:
             return client.chat.completions.create(**kw)
         except openai.APIStatusError as e:
             body = str(getattr(e, "body", "")) + str(e)
-            if e.status_code == 402 and "in_flight" in body and attempt < 7:
+            last = attempt >= 11
+            if e.status_code == 402 and "in_flight" in body and not last:
                 time.sleep(15 * (attempt + 1))
+                continue
+            if e.status_code == 429 and "PerDay" not in body and not last:
+                m = re.search(r"retry in ([0-9.]+)s", body) or re.search(r"'retryDelay': '([0-9.]+)s'", body)
+                time.sleep((float(m.group(1)) if m else 30.0) + 2.0)
+                continue
+            if e.status_code in (500, 502, 503, 504) and not last:
+                time.sleep(20 * (attempt + 1))
                 continue
             raise
 
