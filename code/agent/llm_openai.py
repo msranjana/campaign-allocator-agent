@@ -24,6 +24,21 @@ OR_PRICES = {
 }
 
 
+def create_with_backoff(client, **kw):
+    """Retry OpenRouter's 402 in-flight-budget refusals (temporary) with a wait;
+    other errors propagate (the SDK already retries 429/5xx)."""
+    import openai
+    for attempt in range(8):
+        try:
+            return client.chat.completions.create(**kw)
+        except openai.APIStatusError as e:
+            body = str(getattr(e, "body", "")) + str(e)
+            if e.status_code == 402 and "in_flight" in body and attempt < 7:
+                time.sleep(15 * (attempt + 1))
+                continue
+            raise
+
+
 def oa_tools() -> list[dict]:
     return [{"type": "function", "function": {"name": t["name"], "description": t["description"],
                                               "parameters": t["input_schema"]}}
@@ -62,8 +77,8 @@ class OpenAIVisionCaller:
             else:
                 parts.append({"type": "image_url", "image_url": {
                     "url": f"data:{b['source']['media_type']};base64,{b['source']['data']}"}})
-        resp = self.client.chat.completions.create(
-            model=self.model, max_tokens=2000, messages=[{"role": "user", "content": parts}],
+        resp = create_with_backoff(
+            self.client, model=self.model, max_tokens=2000, messages=[{"role": "user", "content": parts}],
             extra_body={"usage": {"include": True}})
         rec = usage_rec(self.model, resp.usage, "vision")
         self.usage.add_rec(rec)
@@ -87,8 +102,8 @@ def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: 
     final: dict | None = None
     error: str | None = None
     for turn in range(MAX_TURNS + 2):
-        resp = client.chat.completions.create(
-            model=model, max_tokens=16000, messages=messages, tools=tools, tool_choice="auto",
+        resp = create_with_backoff(
+            client, model=model, max_tokens=6000, messages=messages, tools=tools, tool_choice="auto",
             extra_body={"usage": {"include": True}, "reasoning": {"effort": effort}})
         rec = usage_rec(model, resp.usage, "planner")
         usage.add_rec(rec)
