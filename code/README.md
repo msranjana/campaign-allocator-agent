@@ -14,8 +14,15 @@ py code/evaluation/main.py            # evaluator -> code/evaluation/evaluation.
 py code/evaluation/usage_report.py    # tokens and cost -> code/evaluation/usage_report.md
 ```
 
-`py` is the Windows launcher; use `python` elsewhere. The submitted run used `gemini-2.5-flash` through Google's
-OpenAI-compatible endpoint, with one worker to stay inside the free-tier rate limits.
+`py` is the Windows launcher; use `python` elsewhere. The contents of `code.zip` are this `code/` folder: unzip
+it into `code/` of the challenge checkout, so that `dataset/` sits next to it.
+
+**Coverage of the submitted run.** The submitted `output.csv` has **39 of the 500** scored requests. The run used
+`gemini-2.5-flash` through Google's OpenAI-compatible endpoint on the free tier, with one worker. After 39 cases it
+hit the tier's daily cap of 500 requests per day per model (about 4.9 LLM calls per case). We did not fill or
+hand-write the missing rows. The same command finishes the remaining cases on resume: finished cases are cached in
+`code/runs/full/cases/`, and the code stops cleanly when a daily quota is exhausted. With a paid key or more quota
+it completes in about 20 minutes with `--workers 8`.
 
 Useful flags for `main.py`:
 - `--samples`: the 37 sample requests, written to `code/runs/samples/`.

@@ -74,13 +74,15 @@ def main() -> None:
 
     tot = {k: sum(a[k] for a in agg.values()) for k in ("calls", "in", "out", "cache_read", "cost")}
     n = len(traces)
+    req_csv = CODE.parent / "dataset" / "marketing_requests.csv"
+    total_requests = sum(1 for _ in req_csv.open(encoding="utf-8")) - 1 if req_csv.exists() else "?"
     inspect_calls = sum(1 for t in traces for c in t.get("tool_calls", []) if (c.get("tool") or c.get("name")) == "inspect_creative")
 
     L = [
         "# Usage report",
         "",
         f"Run directory: `{(run_dir.resolve().relative_to(CODE.parent) if run_dir.resolve().is_relative_to(CODE.parent) else run_dir).as_posix()}`  ",
-        f"Requests: **{n}** (agent errors / fallbacks: {errors})  ",
+        f"Requests: **{n}** of {total_requests} scored requests (agent errors / fallbacks: {errors})  ",
         f"Providers: {', '.join(map(str, providers))}  ",
         f"Models: {', '.join(map(str, models))}  ",
         "",
