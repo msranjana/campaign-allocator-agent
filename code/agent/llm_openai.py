@@ -24,6 +24,21 @@ OR_PRICES = {
 }
 
 
+def is_openrouter(client) -> bool:
+    return "openrouter.ai" in str(client.base_url)
+
+
+def provider_extras(client, effort: str | None = None) -> dict:
+    """OpenRouter accepts usage accounting and a unified reasoning knob; other
+    OpenAI-compatible endpoints (e.g. Gemini) get the standard reasoning_effort only."""
+    if is_openrouter(client):
+        body: dict = {"usage": {"include": True}}
+        if effort:
+            body["reasoning"] = {"effort": effort}
+        return {"extra_body": body}
+    return {"reasoning_effort": effort if effort in ("low", "medium", "high") else "medium"} if effort else {}
+
+
 def create_with_backoff(client, **kw):
     """Retry OpenRouter's 402 in-flight-budget refusals (temporary) with a wait;
     other errors propagate (the SDK already retries 429/5xx)."""
@@ -79,7 +94,7 @@ class OpenAIVisionCaller:
                     "url": f"data:{b['source']['media_type']};base64,{b['source']['data']}"}})
         resp = create_with_backoff(
             self.client, model=self.model, max_tokens=2000, messages=[{"role": "user", "content": parts}],
-            extra_body={"usage": {"include": True}})
+            **provider_extras(self.client))
         rec = usage_rec(self.model, resp.usage, "vision")
         self.usage.add_rec(rec)
         return resp.choices[0].message.content or "", rec
@@ -90,9 +105,10 @@ def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: 
     tb = Toolbox(store, case_id, vision=vision)
     req = tb.req
     tools = oa_tools()
+    system = ([{"type": "text", "text": SYSTEM_PROMPT, "cache_control": {"type": "ephemeral"}}]
+              if is_openrouter(client) else SYSTEM_PROMPT)
     messages: list[dict] = [
-        {"role": "system", "content": [{"type": "text", "text": SYSTEM_PROMPT,
-                                        "cache_control": {"type": "ephemeral"}}]},
+        {"role": "system", "content": system},
         {"role": "user", "content": user_message(req)},
     ]
     trace: dict[str, Any] = {"case_id": case_id, "provider": "openai-compatible", "model": model,
@@ -104,7 +120,7 @@ def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: 
     for turn in range(MAX_TURNS + 2):
         resp = create_with_backoff(
             client, model=model, max_tokens=6000, messages=messages, tools=tools, tool_choice="auto",
-            extra_body={"usage": {"include": True}, "reasoning": {"effort": effort}})
+            **provider_extras(client, effort))
         rec = usage_rec(model, resp.usage, "planner")
         usage.add_rec(rec)
         trace["usage"].append(rec)
@@ -116,9 +132,9 @@ def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: 
             "tool_calls": [{"id": c.id, "name": c.function.name, "arguments": c.function.arguments} for c in calls]}})
         amsg: dict[str, Any] = {"role": "assistant", "content": msg.content or ""}
         if calls:
-            amsg["tool_calls"] = [{"id": c.id, "type": "function",
-                                   "function": {"name": c.function.name, "arguments": c.function.arguments}}
-                                  for c in calls]
+            # Echo calls verbatim: some providers attach required extra fields
+            # (Gemini's extra_content.google.thought_signature) that must round-trip.
+            amsg["tool_calls"] = [c.model_dump(exclude_none=True) for c in calls]
         messages.append(amsg)
         if not calls:
             messages.append({"role": "user", "content": "Call submit_plan with the complete plan now."})
