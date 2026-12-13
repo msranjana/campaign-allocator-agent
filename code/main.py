@@ -14,6 +14,7 @@ import csv
 import json
 import os
 import sys
+import threading
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -118,7 +119,11 @@ def main() -> int:
     t0 = time.time()
     failures = 0
 
+    quota_hit = threading.Event()  # daily quota exhausted: stop starting new cases
+
     def work(cid: str) -> str:
+        if quota_hit.is_set():
+            raise RuntimeError("skipped: daily quota exhausted")
         res = runner(client, store, cid, args.model, args.effort, usage, vision)
         path_for(cid).write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
         return f"{cid} cost=${res['trace']['cost_usd']:.4f} err={res['trace']['error']}"
@@ -131,6 +136,13 @@ def main() -> int:
                 print(f"[{i}/{len(pending)}] {fut.result()}", flush=True)
             except Exception as e:
                 failures += 1
+                if "PerDay" in str(e):
+                    if not quota_hit.is_set():
+                        print(f"[{i}/{len(pending)}] {cid} daily quota exhausted; stopping (resume later)", flush=True)
+                    quota_hit.set()
+                    continue
+                if quota_hit.is_set():
+                    continue
                 print(f"[{i}/{len(pending)}] {cid} FAILED {type(e).__name__}: {e}", flush=True)
                 traceback.print_exc()
 
