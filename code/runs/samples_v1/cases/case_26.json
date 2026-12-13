@@ -1,0 +1,1871 @@
+{
+ "row": {
+  "case_id": "case_26",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "allocation_usd": 25
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "allocation_usd": 87
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.82,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_121",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_121",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_26",
+    "detail": "Case 26 budget and secondary limit rule"
+   },
+   {
+    "source_id": "scope_70",
+    "detail": "Florida eligible scope cap and delivery rules"
+   },
+   {
+    "source_id": "scope_113",
+    "detail": "California eligible scope cap and delivery rules"
+   },
+   {
+    "source_id": "ad-limit_06",
+    "detail": "Ad limit 6 restricting ad_120 spend in Florida to $25.0"
+   },
+   {
+    "source_id": "outcome-report_860",
+    "detail": "Confirmed qualifying outcomes and return rate for ad_120 in scope_70"
+   },
+   {
+    "source_id": "secondary-report_480",
+    "detail": "Confirmed secondary report for ad_120 in scope_70"
+   },
+   {
+    "source_id": "outcome-report_844",
+    "detail": "Confirmed qualifying outcomes and return rate for ad_120 in scope_113"
+   },
+   {
+    "source_id": "secondary-report_471",
+    "detail": "Confirmed secondary report for ad_120 in scope_113"
+   },
+   {
+    "source_id": "outcome-report_864",
+    "detail": "Confirmed qualifying outcomes and return rate for ad_117 in scope_70"
+   },
+   {
+    "source_id": "secondary-report_483",
+    "detail": "Confirmed secondary report for ad_117 in scope_70"
+   }
+  ],
+  "rationale": "The allocation prioritizes the most efficient fundable ad variants within the $162.0 budget and 12.0% return rate ceiling. First, Florida scope_70 funds ad_120 up to its stock-limited ad cap of $25.0. Next, California scope_113 funds the best slot (ad_120) up to its scope cap of $87.0. Finally, the remaining $50.0 of the budget is allocated to ad_117 in Florida, which is fundable with a confirmed return rate below 12.0%, while ad_118 remains unfunded due to a pending secondary report."
+ },
+ "trace": {
+  "case_id": "case_26",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:18:09",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4263552047543882160",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_26",
+        "campaign_id": "campaign_25",
+        "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+        "as_of": "2026-07-23",
+        "decision_deadline": "2026-07-25",
+        "budget_usd": 162.0,
+        "objective": "cost_per_outcome",
+        "success_event": "retained_eligible_soundgear_clips_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "soundgear_clips_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# JBL · Sell Soundgear Clips for everyday plans\n\n- **Campaign ID** `campaign_25`\n\n## What the campaign is about\n\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Soundgear Clips order.\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 570.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_107",
+         "country": "JP",
+         "region": "Osaka",
+         "audience": "commuters comparing open-ear headphones",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "ja-JP",
+         "age_band": "20–49",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_113",
+         "country": "US",
+         "region": "California",
+         "audience": "eligible Soundgear Clips shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 87.0
+        },
+        {
+         "scope_id": "scope_56",
+         "country": "ZA",
+         "region": "Cape Town",
+         "audience": "shoppers comparing earbuds for outdoor exercise",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-ZA",
+         "age_band": "25–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_70",
+         "country": "US",
+         "region": "Florida",
+         "audience": "eligible Soundgear Clips shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 105.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_117",
+         "brand": "JBL",
+         "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        },
+        {
+         "ad_id": "ad_118",
+         "brand": "JBL",
+         "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        },
+        {
+         "ad_id": "ad_120",
+         "brand": "JBL",
+         "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        },
+        {
+         "ad_id": "ad_121",
+         "brand": "JBL",
+         "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        },
+        {
+         "ad_id": "ad_181",
+         "brand": "JBL",
+         "ad_copy": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+        },
+        {
+         "ad_id": "ad_200",
+         "brand": "JBL",
+         "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        },
+        {
+         "ad_id": "ad_201",
+         "brand": "JBL",
+         "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+         "cta": "Shop now",
+         "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_119",
+         "brand": "Anker soundcore",
+         "ad_copy": "🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.",
+         "cta": "Shop now",
+         "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+        },
+        {
+         "ad_id": "ad_122",
+         "brand": "Anker soundcore",
+         "ad_copy": "The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.",
+         "cta": "Shop now",
+         "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7527622993811035170",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "soundgear_clips_return_rate <= 12.0%",
+       "budget_usd": 162.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_117",
+          "scope": {
+           "scope_id": "scope_107"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_427"
+         ],
+         "source_ids": [
+          "outcome-report_854",
+          "secondary-report_477"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.84,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_118",
+          "scope": {
+           "scope_id": "scope_107"
+          },
+          "spend_usd": 76.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_426"
+         ],
+         "source_ids": [
+          "outcome-report_852",
+          "secondary-report_476"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.89,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_107"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.48,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_428"
+         ],
+         "source_ids": [
+          "outcome-report_856",
+          "secondary-report_478"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 40.38,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.48,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_121",
+          "scope": {
+           "scope_id": "scope_107"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 35
+          }
+         },
+         "delivery_ids": [
+          "delivery_425"
+         ],
+         "source_ids": [
+          "outcome-report_850",
+          "secondary-report_475"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.42,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.36,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_117",
+          "scope": {
+           "scope_id": "scope_113"
+          },
+          "spend_usd": 82.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.86,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_423"
+         ],
+         "source_ids": [
+          "outcome-report_846",
+          "secondary-report_472"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-07-24"
+         ],
+         "outcomes_per_100_usd": 17.07,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.86,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_118",
+          "scope": {
+           "scope_id": "scope_113"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 11,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.09,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 8.33,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 12
+          }
+         },
+         "delivery_ids": [
+          "delivery_424"
+         ],
+         "source_ids": [
+          "outcome-report_848",
+          "secondary-report_474"
+         ],
+         "flags": [
+          "low sample: secondary denominator 12 < 20"
+         ],
+         "outcomes_per_100_usd": 19.64,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.09,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_113"
+          },
+          "spend_usd": 82.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.82,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_422"
+         ],
+         "source_ids": [
+          "outcome-report_844",
+          "secondary-report_471"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 20.73,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.82,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_121",
+          "scope": {
+           "scope_id": "scope_113"
+          },
+          "spend_usd": 57.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 18.18,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_421"
+         ],
+         "source_ids": [
+          "outcome-report_842",
+          "secondary-report_470"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 31.58,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.17,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_117",
+          "scope": {
+           "scope_id": "scope_56"
+          },
+          "spend_usd": 76.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.71,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 35
+          }
+         },
+         "delivery_ids": [
+          "delivery_433"
+         ],
+         "source_ids": [
+          "outcome-report_866",
+          "secondary-report_484"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.84,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.71,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_118",
+          "scope": {
+           "scope_id": "scope_56"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.24,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_436"
+         ],
+         "source_ids": [
+          "outcome-report_872",
+          "secondary-report_487"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.88,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.24,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_56"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.41,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_435"
+         ],
+         "source_ids": [
+          "outcome-report_870",
+          "secondary-report_486"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 29.33,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.41,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_121",
+          "scope": {
+           "scope_id": "scope_56"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 3.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_434"
+         ],
+         "source_ids": [
+          "outcome-report_868",
+          "secondary-report_485"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 50.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_117",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 9,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.11,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 10
+          }
+         },
+         "delivery_ids": [
+          "delivery_432"
+         ],
+         "source_ids": [
+          "outcome-report_864",
+          "secondary-report_483"
+         ],
+         "flags": [
+          "low sample: secondary denominator 10 < 20",
+          "low sample: 9 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 14.06,
+         "scope_eligible": true,
+         "scope_cap_usd": 105.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.11,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_118",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "spend_usd": 60.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.29,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_431"
+         ],
+         "source_ids": [
+          "outcome-report_862",
+          "secondary-report_481"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-07-24"
+         ],
+         "outcomes_per_100_usd": 23.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 105.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.29,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.5,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 5.88,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_430"
+         ],
+         "source_ids": [
+          "outcome-report_860",
+          "secondary-report_480"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 22.22,
+         "scope_eligible": true,
+         "scope_cap_usd": 105.0,
+         "ad_limit_usd": 25.0,
+         "ad_limit_id": "ad-limit_06",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_06",
+           "scope_id": "scope_70",
+           "ad_id": "ad_120",
+           "max_spend_usd": 25.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-07-23",
+           "reported_on": "2026-07-23",
+           "reason": "The available stock supports only $25 of additional spend for this version in the scope.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 4.5,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_121",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.74,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "soundgear_clips_return_rate",
+           "value": 17.39,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_429"
+         ],
+         "source_ids": [
+          "outcome-report_858",
+          "secondary-report_479"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.54,
+         "scope_eligible": true,
+         "scope_cap_usd": 105.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.74,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "allocation_usd": 25.0,
+          "why": "rank by cost_per_outcome; bound by ad limit"
+         },
+         {
+          "ad_variant_id": "ad_120",
+          "scope": {
+           "scope_id": "scope_113"
+          },
+          "allocation_usd": 87.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_117",
+          "scope": {
+           "scope_id": "scope_70"
+          },
+          "allocation_usd": 50.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": [
+        {
+         "segment_report_id": "video-segment_323",
+         "delivery_id": "delivery_433",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 475,
+         "playbacks_at_end": 360,
+         "cta_clicks": 32,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_117",
+         "scope_id": "scope_56",
+         "window": "0.000s-2.433s",
+         "retention_pct": 75.79,
+         "cta_clicks_per_100_playbacks_at_start": 6.74
+        },
+        {
+         "segment_report_id": "video-segment_324",
+         "delivery_id": "delivery_433",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 360,
+         "playbacks_at_end": 316,
+         "cta_clicks": 53,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_117",
+         "scope_id": "scope_56",
+         "window": "2.433s-4.367s",
+         "retention_pct": 87.78,
+         "cta_clicks_per_100_playbacks_at_start": 14.72
+        },
+        {
+         "segment_report_id": "video-segment_325",
+         "delivery_id": "delivery_434",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 766,
+         "playbacks_at_end": 594,
+         "cta_clicks": 2,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_56",
+         "window": "0.000s-2.433s",
+         "retention_pct": 77.55,
+         "cta_clicks_per_100_playbacks_at_start": 0.26
+        },
+        {
+         "segment_report_id": "video-segment_326",
+         "delivery_id": "delivery_434",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 594,
+         "playbacks_at_end": 511,
+         "cta_clicks": 1,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_56",
+         "window": "2.433s-4.367s",
+         "retention_pct": 86.03,
+         "cta_clicks_per_100_playbacks_at_start": 0.17
+        },
+        {
+         "segment_report_id": "video-segment_327",
+         "delivery_id": "delivery_435",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 587,
+         "playbacks_at_end": 430,
+         "cta_clicks": 21,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_120",
+         "scope_id": "scope_56",
+         "window": "0.000s-4.400s",
+         "retention_pct": 73.25,
+         "cta_clicks_per_100_playbacks_at_start": 3.58
+        },
+        {
+         "segment_report_id": "video-segment_328",
+         "delivery_id": "delivery_435",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 430,
+         "playbacks_at_end": 286,
+         "cta_clicks": 12,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_120",
+         "scope_id": "scope_56",
+         "window": "4.400s-10.200s",
+         "retention_pct": 66.51,
+         "cta_clicks_per_100_playbacks_at_start": 2.79
+        },
+        {
+         "segment_report_id": "video-segment_329",
+         "delivery_id": "delivery_436",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 1041,
+         "playbacks_at_end": 617,
+         "cta_clicks": 9,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_118",
+         "scope_id": "scope_56",
+         "window": "0.000s-4.400s",
+         "retention_pct": 59.27,
+         "cta_clicks_per_100_playbacks_at_start": 0.86
+        },
+        {
+         "segment_report_id": "video-segment_330",
+         "delivery_id": "delivery_436",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 617,
+         "playbacks_at_end": 327,
+         "cta_clicks": 16,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_118",
+         "scope_id": "scope_56",
+         "window": "4.400s-10.200s",
+         "retention_pct": 53.0,
+         "cta_clicks_per_100_playbacks_at_start": 2.59
+        },
+        {
+         "segment_report_id": "video-segment_315",
+         "delivery_id": "delivery_429",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 772,
+         "playbacks_at_end": 658,
+         "cta_clicks": 10,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_70",
+         "window": "0.000s-2.433s",
+         "retention_pct": 85.23,
+         "cta_clicks_per_100_playbacks_at_start": 1.3
+        },
+        {
+         "segment_report_id": "video-segment_316",
+         "delivery_id": "delivery_429",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 658,
+         "playbacks_at_end": 567,
+         "cta_clicks": 33,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_70",
+         "window": "2.433s-4.367s",
+         "retention_pct": 86.17,
+         "cta_clicks_per_100_playbacks_at_start": 5.02
+        },
+        {
+         "segment_report_id": "video-segment_317",
+         "delivery_id": "delivery_430",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 1105,
+         "playbacks_at_end": 765,
+         "cta_clicks": 9,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_120",
+         "scope_id": "scope_70",
+         "window": "0.000s-4.400s",
+         "retention_pct": 69.23,
+         "cta_clicks_per_100_playbacks_at_start": 0.81
+        },
+        {
+         "segment_report_id": "video-segment_318",
+         "delivery_id": "delivery_430",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 765,
+         "playbacks_at_end": 541,
+         "cta_clicks": 7,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_120",
+         "scope_id": "scope_70",
+         "window": "4.400s-10.200s",
+         "retention_pct": 70.72,
+         "cta_clicks_per_100_playbacks_at_start": 0.92
+        },
+        {
+         "segment_report_id": "video-segment_319",
+         "delivery_id": "delivery_431",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 782,
+         "playbacks_at_end": 447,
+         "cta_clicks": 1,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_118",
+         "scope_id": "scope_70",
+         "window": "0.000s-4.400s",
+         "retention_pct": 57.16,
+         "cta_clicks_per_100_playbacks_at_start": 0.13
+        },
+        {
+         "segment_report_id": "video-segment_320",
+         "delivery_id": "delivery_431",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 447,
+         "playbacks_at_end": 329,
+         "cta_clicks": 4,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_118",
+         "scope_id": "scope_70",
+         "window": "4.400s-10.200s",
+         "retention_pct": 73.6,
+         "cta_clicks_per_100_playbacks_at_start": 0.89
+        },
+        {
+         "segment_report_id": "video-segment_321",
+         "delivery_id": "delivery_432",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 1034,
+         "playbacks_at_end": 767,
+         "cta_clicks": 2,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_117",
+         "scope_id": "scope_70",
+         "window": "0.000s-2.433s",
+         "retention_pct": 74.18,
+         "cta_clicks_per_100_playbacks_at_start": 0.19
+        },
+        {
+         "segment_report_id": "video-segment_322",
+         "delivery_id": "delivery_432",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 767,
+         "playbacks_at_end": 652,
+         "cta_clicks": 3,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_117",
+         "scope_id": "scope_70",
+         "window": "2.433s-4.367s",
+         "retention_pct": 85.01,
+         "cta_clicks_per_100_playbacks_at_start": 0.39
+        },
+        {
+         "segment_report_id": "video-segment_307",
+         "delivery_id": "delivery_425",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 724,
+         "playbacks_at_end": 526,
+         "cta_clicks": 7,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_121",
+         "scope_id": "scope_107",
+         "window": "0.000s-2.433s",
+         "retention_pct": 72.65,
+         "cta_clicks_per_100_playbacks_at_start": 0.97
+        },
+        {
+         "segment_report_id": "video-segment_308",
+         "delivery_id": "delivery_425",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 526,
+         "playbacks_at_end": 430,
+         "cta_clicks": 7,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_121",
+         "scope_id": "scope_107",
+         "window": "2.433s-4.367s",
+         "retention_pct": 81.75,
+         "cta_clicks_per_100_playbacks_at_start": 1.33
+        },
+        {
+         "segment_report_id": "video-segment_309",
+         "delivery_id": "delivery_426",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 1049,
+         "playbacks_at_end": 593,
+         "cta_clicks": 27,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_118",
+         "scope_id": "scope_107",
+         "window": "0.000s-4.400s",
+         "retention_pct": 56.53,
+         "cta_clicks_per_100_playbacks_at_start": 2.57
+        },
+        {
+         "segment_report_id": "video-segment_310",
+         "delivery_id": "delivery_426",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 593,
+         "playbacks_at_end": 430,
+         "cta_clicks": 3,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_118",
+         "scope_id": "scope_107",
+         "window": "4.400s-10.200s",
+         "retention_pct": 72.51,
+         "cta_clicks_per_100_playbacks_at_start": 0.51
+        },
+        {
+         "segment_report_id": "video-segment_311",
+         "delivery_id": "delivery_427",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 967,
+         "playbacks_at_end": 804,
+         "cta_clicks": 5,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_117",
+         "scope_id": "scope_107",
+         "window": "0.000s-2.433s",
+         "retention_pct": 83.14,
+         "cta_clicks_per_100_playbacks_at_start": 0.52
+        },
+        {
+         "segment_report_id": "video-segment_312",
+         "delivery_id": "delivery_427",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 804,
+         "playbacks_at_end": 693,
+         "cta_clicks": 5,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_117",
+         "scope_id": "scope_107",
+         "window": "2.433s-4.367s",
+         "retention_pct": 86.19,
+         "cta_clicks_per_100_playbacks_at_start": 0.62
+        },
+        {
+         "segment_report_id": "video-segment_313",
+         "delivery_id": "delivery_428",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 457,
+         "playbacks_at_end": 292,
+         "cta_clicks": 14,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_120",
+         "scope_id": "scope_107",
+         "window": "0.000s-4.400s",
+         "retention_pct": 63.89,
+         "cta_clicks_per_100_playbacks_at_start": 3.06
+        },
+        {
+         "segment_report_id": "video-segment_314",
+         "delivery_id": "delivery_428",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 292,
+         "playbacks_at_end": 177,
+         "cta_clicks": 10,
+         "reported_on": "2026-07-19",
+         "ad_id": "ad_120",
+         "scope_id": "scope_107",
+         "window": "4.400s-10.200s",
+         "retention_pct": 60.62,
+         "cta_clicks_per_100_playbacks_at_start": 3.42
+        },
+        {
+         "segment_report_id": "video-segment_299",
+         "delivery_id": "delivery_421",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 1006,
+         "playbacks_at_end": 804,
+         "cta_clicks": 0,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_113",
+         "window": "0.000s-2.433s",
+         "retention_pct": 79.92,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_300",
+         "delivery_id": "delivery_421",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 804,
+         "playbacks_at_end": 696,
+         "cta_clicks": 1,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_121",
+         "scope_id": "scope_113",
+         "window": "2.433s-4.367s",
+         "retention_pct": 86.57,
+         "cta_clicks_per_100_playbacks_at_start": 0.12
+        },
+        {
+         "segment_report_id": "video-segment_301",
+         "delivery_id": "delivery_422",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 563,
+         "playbacks_at_end": 350,
+         "cta_clicks": 3,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_120",
+         "scope_id": "scope_113",
+         "window": "0.000s-4.400s",
+         "retention_pct": 62.17,
+         "cta_clicks_per_100_playbacks_at_start": 0.53
+        },
+        {
+         "segment_report_id": "video-segment_302",
+         "delivery_id": "delivery_422",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 350,
+         "playbacks_at_end": 216,
+         "cta_clicks": 0,
+         "reported_on": "2026-07-18",
+         "ad_id": "ad_120",
+         "scope_id": "scope_113",
+         "window": "4.400s-10.200s",
+         "retention_pct": 61.71,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_303",
+         "delivery_id": "delivery_423",
+         "segment_start_ms": 0,
+         "segment_end_ms": 2433,
+         "playbacks_at_start": 680,
+         "playbacks_at_end": 544,
+         "cta_clicks": 9,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_117",
+         "scope_id": "scope_113",
+         "window": "0.000s-2.433s",
+         "retention_pct": 80.0,
+         "cta_clicks_per_100_playbacks_at_start": 1.32
+        },
+        {
+         "segment_report_id": "video-segment_304",
+         "delivery_id": "delivery_423",
+         "segment_start_ms": 2433,
+         "segment_end_ms": 4367,
+         "playbacks_at_start": 544,
+         "playbacks_at_end": 487,
+         "cta_clicks": 3,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_117",
+         "scope_id": "scope_113",
+         "window": "2.433s-4.367s",
+         "retention_pct": 89.52,
+         "cta_clicks_per_100_playbacks_at_start": 0.55
+        },
+        {
+         "segment_report_id": "video-segment_305",
+         "delivery_id": "delivery_424",
+         "segment_start_ms": 0,
+         "segment_end_ms": 4400,
+         "playbacks_at_start": 943,
+         "playbacks_at_end": 508,
+         "cta_clicks": 14,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_118",
+         "scope_id": "scope_113",
+         "window": "0.000s-4.400s",
+         "retention_pct": 53.87,
+         "cta_clicks_per_100_playbacks_at_start": 1.48
+        },
+        {
+         "segment_report_id": "video-segment_306",
+         "delivery_id": "delivery_424",
+         "segment_start_ms": 4400,
+         "segment_end_ms": 10200,
+         "playbacks_at_start": 508,
+         "playbacks_at_end": 304,
+         "cta_clicks": 0,
+         "reported_on": "2026-07-17",
+         "ad_id": "ad_118",
+         "scope_id": "scope_113",
+         "window": "4.400s-10.200s",
+         "retention_pct": 59.84,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16696190318930171704",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":25,\"scope\":{\"scope_id\":\"scope_70\"},\"ad_variant_id\":\"ad_120\"},{\"allocation_usd\":87,\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_113\"}},{\"ad_variant_id\":\"ad_117\",\"allocation_usd\":50,\"scope\":{\"scope_id\":\"scope_70\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 25,
+         "scope": {
+          "scope_id": "scope_70"
+         },
+         "ad_variant_id": "ad_120"
+        },
+        {
+         "allocation_usd": 87,
+         "ad_variant_id": "ad_120",
+         "scope": {
+          "scope_id": "scope_113"
+         }
+        },
+        {
+         "ad_variant_id": "ad_117",
+         "allocation_usd": 50,
+         "scope": {
+          "scope_id": "scope_70"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 162.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4162366437965609956",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":25,\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_70\"}},{\"ad_variant_id\":\"ad_120\",\"allocation_usd\":87,\"scope\":{\"scope_id\":\"scope_113\"}},{\"allocation_usd\":50,\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_70\"}}],\"creative_recommendations\":[],\"comparisons\":[],\"rationale\":\"The allocation prioritizes the most efficient fundable ad variants within the $162.0 budget and 12.0% return rate ceiling. First, Florida scope_70 funds ad_120 up to its stock-limited ad cap of $25.0. Next, California scope_113 funds the best slot (ad_120) up to its scope cap of $87.0. Finally, the remaining $50.0 of the budget is allocated to ad_117 in Florida, which is fundable with a confirmed return rate below 12.0%, while ad_118 remains unfunded due to a pending secondary report.\",\"evidence_refs\":[{\"detail\":\"Case 26 budget and secondary limit rule\",\"source_id\":\"case_26\"},{\"detail\":\"Florida eligible scope cap and delivery rules\",\"source_id\":\"scope_70\"},{\"detail\":\"California eligible scope cap and delivery rules\",\"source_id\":\"scope_113\"},{\"source_id\":\"ad-limit_06\",\"detail\":\"Ad limit 6 restricting ad_120 spend in Florida to $25.0\"},{\"detail\":\"Confirmed qualifying outcomes and return rate for ad_120 in scope_70\",\"source_id\":\"outcome-report_860\"},{\"source_id\":\"secondary-report_480\",\"detail\":\"Confirmed secondary report for ad_120 in scope_70\"},{\"detail\":\"Confirmed qualifying outcomes and return rate for ad_120 in scope_113\",\"source_id\":\"outcome-report_844\"},{\"detail\":\"Confirmed secondary report for ad_120 in scope_113\",\"source_id\":\"secondary-report_471\"},{\"detail\":\"Confirmed qualifying outcomes and return rate for ad_117 in scope_70\",\"source_id\":\"outcome-report_864\"},{\"detail\":\"Confirmed secondary report for ad_117 in scope_70\",\"source_id\":\"secondary-report_483\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2783,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4517,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 9836,
+    "output_tokens": 126,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4072
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2584,
+    "output_tokens": 605,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12213
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 25,
+       "scope": {
+        "scope_id": "scope_70"
+       },
+       "ad_variant_id": "ad_120"
+      },
+      {
+       "allocation_usd": 87,
+       "ad_variant_id": "ad_120",
+       "scope": {
+        "scope_id": "scope_113"
+       }
+      },
+      {
+       "ad_variant_id": "ad_117",
+       "allocation_usd": 50,
+       "scope": {
+        "scope_id": "scope_70"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:18:18",
+  "cost_usd": 0.0
+ }
+}

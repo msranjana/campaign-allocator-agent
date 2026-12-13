@@ -1,0 +1,647 @@
+{
+ "row": {
+  "case_id": "case_46",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.42,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_46",
+    "detail": "Case budget and secondary limit"
+   },
+   {
+    "source_id": "scope_1081",
+    "detail": "Scope 1081 is ineligible (eligible=0)"
+   },
+   {
+    "source_id": "scope_1082",
+    "detail": "Scope 1082 cap ($135.0) and eligibility (eligible=1)"
+   },
+   {
+    "source_id": "delivery_1963",
+    "detail": "Delivery 1963 on scope 1081 with unavailable success metrics"
+   },
+   {
+    "source_id": "outcome-report_4120",
+    "detail": "Outcome report for ad_58 on scope_1082 (75 outcomes)"
+   },
+   {
+    "source_id": "secondary-report_2029",
+    "detail": "Secondary report for ad_58 on scope_1082 (10.42% failure rate)"
+   },
+   {
+    "source_id": "outcome-report_4122",
+    "detail": "Outcome report for ad_61 on scope_1082 (55 outcomes)"
+   },
+   {
+    "source_id": "secondary-report_2030",
+    "detail": "Secondary report for ad_61 on scope_1082 (9.8% failure rate)"
+   }
+  ],
+  "rationale": "The past campaign extract delivery_1963 does not provide a usable benchmark for this client because it ran on scope_1081, which is ineligible (eligible=0) for funding in this campaign and has no confirmed success metrics visible by as_of. Within the eligible scope_1082 (capped at $135.0), ad_58 outperforms ad_61 with a lower cost per outcome ($4.14 vs $5.64) while comfortably meeting the secondary failure rate limit (10.42% <= 12.0%). We allocate the entire $135.0 budget to ad_58 in scope_1082, leaving $0.0 unallocated."
+ },
+ "trace": {
+  "case_id": "case_46",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:42:22",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_15901521131751972320",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_15901521131751970485",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_46",
+        "campaign_id": "campaign_13",
+        "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+        "as_of": "2026-04-11",
+        "decision_deadline": "2026-04-14",
+        "budget_usd": 135.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_confirmed_two_channel_cross_post",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1081",
+         "country": "US",
+         "region": "US Eastern",
+         "audience": "New workspaces preparing a first announcement for two channels",
+         "platform": "Fanout",
+         "channel": "workspace_prompt",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_1082",
+         "country": "US",
+         "region": "US Eastern",
+         "audience": "New workspaces preparing a first announcement for two channels",
+         "platform": "Fanout",
+         "channel": "workspace_prompt",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 135.0
+        },
+        {
+         "scope_id": "scope_1083",
+         "country": "US",
+         "region": "US Pacific",
+         "audience": "New workspaces preparing a first announcement for two channels",
+         "platform": "Fanout",
+         "channel": "workspace_prompt",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_162",
+         "brand": "Fanout",
+         "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_163",
+         "brand": "Fanout",
+         "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+         "cta": "Learn More",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_58",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the calendar",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_59",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_60",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_61",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_62",
+         "brand": "Fanout",
+         "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "two_channel_publication_failure_rate <= 12.0%",
+       "budget_usd": 135.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_58",
+          "scope": {
+           "scope_id": "scope_1081"
+          },
+          "spend_usd": 292.9,
+          "qualifying_outcomes": null,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "unavailable",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_1963"
+         ],
+         "source_ids": [],
+         "flags": [],
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": null,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "primary unavailable",
+          "secondary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_58",
+          "scope": {
+           "scope_id": "scope_1082"
+          },
+          "spend_usd": 310.15,
+          "qualifying_outcomes": 75,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.14,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 10.42,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 25,
+           "denominator": 240
+          }
+         },
+         "delivery_ids": [
+          "delivery_1960"
+         ],
+         "source_ids": [
+          "outcome-report_4120",
+          "secondary-report_2029"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 24.18,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.14,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_61",
+          "scope": {
+           "scope_id": "scope_1082"
+          },
+          "spend_usd": 310.15,
+          "qualifying_outcomes": 55,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.64,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 9.8,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 25,
+           "denominator": 255
+          }
+         },
+         "delivery_ids": [
+          "delivery_1961"
+         ],
+         "source_ids": [
+          "outcome-report_4122",
+          "secondary-report_2030"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 17.73,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.64,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_61",
+          "scope": {
+           "scope_id": "scope_1083"
+          },
+          "spend_usd": 365.25,
+          "qualifying_outcomes": 125,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.92,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 9.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 24,
+           "denominator": 254
+          }
+         },
+         "delivery_ids": [
+          "delivery_1962"
+         ],
+         "source_ids": [
+          "outcome-report_4124",
+          "secondary-report_2031"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 34.22,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.92,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_58",
+          "scope": {
+           "scope_id": "scope_1082"
+          },
+          "allocation_usd": 135.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2838242122448328223",
+       "name": "query_performance",
+       "arguments": "{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1081\",\"include_peers\":false}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {
+       "ad_id": "ad_58",
+       "scope_id": "scope_1081",
+       "include_peers": false
+      },
+      "output": {
+       "as_of": "2026-04-11",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_1963",
+         "scope_id": "scope_1081",
+         "delivery_date": "2026-03-10",
+         "impressions": 28315,
+         "clicks": 1415,
+         "interactions": 1765,
+         "video_starts": null,
+         "spend_usd": 292.9,
+         "ad_id": "ad_58",
+         "ctr_pct": 5.0,
+         "scope_summary": "US Eastern | New workspaces preparing a first announcement for two channels | Fanout/web | lang=en-US | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "unavailable",
+          "count": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4126",
+           "delivery_id": "delivery_1963",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 1415,
+           "reported_on": "2026-03-11",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-04 through 2026-03-10."
+          }
+         ],
+         "all_visible_secondary_reports": []
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16463079392037184521",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_58\",\"allocation_usd\":135,\"scope\":{\"scope_id\":\"scope_1082\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_58",
+         "allocation_usd": 135,
+         "scope": {
+          "scope_id": "scope_1082"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 135.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4779106007933710899",
+       "name": "submit_plan",
+       "arguments": "{\"evidence_refs\":[{\"detail\":\"Case budget and secondary limit\",\"source_id\":\"case_46\"},{\"detail\":\"Scope 1081 is ineligible (eligible=0)\",\"source_id\":\"scope_1081\"},{\"detail\":\"Scope 1082 cap ($135.0) and eligibility (eligible=1)\",\"source_id\":\"scope_1082\"},{\"detail\":\"Delivery 1963 on scope 1081 with unavailable success metrics\",\"source_id\":\"delivery_1963\"},{\"detail\":\"Outcome report for ad_58 on scope_1082 (75 outcomes)\",\"source_id\":\"outcome-report_4120\"},{\"detail\":\"Secondary report for ad_58 on scope_1082 (10.42% failure rate)\",\"source_id\":\"secondary-report_2029\"},{\"detail\":\"Outcome report for ad_61 on scope_1082 (55 outcomes)\",\"source_id\":\"outcome-report_4122\"},{\"source_id\":\"secondary-report_2030\",\"detail\":\"Secondary report for ad_61 on scope_1082 (9.8% failure rate)\"}],\"rationale\":\"The past campaign extract delivery_1963 does not provide a usable benchmark for this client because it ran on scope_1081, which is ineligible (eligible=0) for funding in this campaign and has no confirmed success metrics visible by as_of. Within the eligible scope_1082 (capped at $135.0), ad_58 outperforms ad_61 with a lower cost per outcome ($4.14 vs $5.64) while comfortably meeting the secondary failure rate limit (10.42% \\u003c= 12.0%). We allocate the entire $135.0 budget to ad_58 in scope_1082, leaving $0.0 unallocated.\",\"allocations\":[{\"scope\":{\"scope_id\":\"scope_1082\"},\"allocation_usd\":135,\"ad_variant_id\":\"ad_58\"}],\"creative_recommendations\":[],\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3011,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 5267,
+    "output_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3755,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2017
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2345,
+    "output_tokens": 518,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4034
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {
+     "ad_id": "ad_58",
+     "scope_id": "scope_1081",
+     "include_peers": false
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_58",
+       "allocation_usd": 135,
+       "scope": {
+        "scope_id": "scope_1082"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:42:34",
+  "cost_usd": 0.0
+ }
+}

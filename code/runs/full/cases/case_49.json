@@ -1,0 +1,564 @@
+{
+ "row": {
+  "case_id": "case_49",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_666"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_666"
+    },
+    "spend_usd": 382.88,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_668"
+    },
+    "spend_usd": 382.88,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 6.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_49",
+    "detail": "Case 49 budget $150.0 and secondary limit invalid_campaign_code_rate <= 10.0%"
+   },
+   {
+    "source_id": "scope_666",
+    "detail": "Scope 666 eligible in Parbhani with max spend $150.0"
+   },
+   {
+    "source_id": "scope_668",
+    "detail": "Scope 668 eligible in Nashik with max spend $150.0"
+   },
+   {
+    "source_id": "outcome-report_2811",
+    "detail": "Outcome report 2811 for ad 72 in scope 666 showing CPO $5.98"
+   },
+   {
+    "source_id": "secondary-report_1404",
+    "detail": "Secondary report 1404 for ad 72 in scope 666 showing invalid campaign code rate 7.59%"
+   },
+   {
+    "source_id": "outcome-report_2815",
+    "detail": "Outcome report 2815 for ad 71 in scope 668 showing CPO $8.70"
+   },
+   {
+    "source_id": "secondary-report_1406",
+    "detail": "Secondary report 1406 for ad 71 in scope 668 showing invalid campaign code rate 6.76%"
+   }
+  ],
+  "rationale": "The next spend is allocated entirely to ad_72 in Parbhani (scope_666), as it yields the most efficient qualified delivery with a cost per verified in-store purchase of $5.98, well within the secondary invalid campaign code rate limit of 7.59% <= 10.0%. Nashik (scope_668) is less efficient at $8.70 CPO. The regional and device breakdown matters most, identifying Parbhani mobile iOS users as the top performing segment. All $150.0 of the campaign budget is fully allocated to scope_666 up to its scope cap."
+ },
+ "trace": {
+  "case_id": "case_49",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:43:30",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5691577633183874916",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_5691577633183871747",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_49",
+        "campaign_id": "campaign_16",
+        "question": "Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+        "as_of": "2026-05-22",
+        "decision_deadline": "2026-05-24",
+        "budget_usd": 150.0,
+        "objective": "cost_per_outcome",
+        "success_event": "verified_eligible_in_store_purchase",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "invalid_campaign_code_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_666",
+         "country": "IN",
+         "region": "Parbhani",
+         "audience": "Nearby customers who opened the Amul parlour menu",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-IN",
+         "age_band": "25-34",
+         "eligible": 1,
+         "max_spend_usd": 150.0
+        },
+        {
+         "scope_id": "scope_667",
+         "country": "IN",
+         "region": "Parbhani",
+         "audience": "Nearby customers who opened the Amul parlour menu",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-IN",
+         "age_band": "25-34",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_668",
+         "country": "IN",
+         "region": "Nashik",
+         "audience": "Nearby customers who opened the Amul parlour menu",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-IN",
+         "age_band": "25-34",
+         "eligible": 1,
+         "max_spend_usd": 150.0
+        },
+        {
+         "scope_id": "scope_669",
+         "country": "IN",
+         "region": "Nashik",
+         "audience": "Nearby customers who opened the Amul parlour menu",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-IN",
+         "age_band": "25-34",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_167",
+         "brand": "Amul",
+         "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_188",
+         "brand": "Amul",
+         "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_71",
+         "brand": "Amul",
+         "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_72",
+         "brand": "Amul",
+         "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+         "cta": "Learn more",
+         "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+        },
+        {
+         "ad_id": "ad_73",
+         "brand": "Amul",
+         "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+         "cta": "Learn more",
+         "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+        },
+        {
+         "ad_id": "ad_74",
+         "brand": "Amul",
+         "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "invalid_campaign_code_rate <= 10.0%",
+       "budget_usd": 150.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_666"
+          },
+          "spend_usd": 382.88,
+          "qualifying_outcomes": 64,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.98,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "invalid_campaign_code_rate",
+           "value": 7.59,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 24,
+           "denominator": 316
+          }
+         },
+         "delivery_ids": [
+          "delivery_1335"
+         ],
+         "source_ids": [
+          "outcome-report_2811",
+          "secondary-report_1404"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 16.72,
+         "scope_eligible": true,
+         "scope_cap_usd": 150.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.98,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_667"
+          },
+          "spend_usd": 382.88,
+          "qualifying_outcomes": 32,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 11.96,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "invalid_campaign_code_rate",
+           "value": 8.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 28,
+           "denominator": 344
+          }
+         },
+         "delivery_ids": [
+          "delivery_1336"
+         ],
+         "source_ids": [
+          "outcome-report_2813",
+          "secondary-report_1405"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 8.36,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 11.96,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_668"
+          },
+          "spend_usd": 382.88,
+          "qualifying_outcomes": 44,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 8.7,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "invalid_campaign_code_rate",
+           "value": 6.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 20,
+           "denominator": 296
+          }
+         },
+         "delivery_ids": [
+          "delivery_1337"
+         ],
+         "source_ids": [
+          "outcome-report_2815",
+          "secondary-report_1406"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 11.49,
+         "scope_eligible": true,
+         "scope_cap_usd": 150.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.7,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_669"
+          },
+          "spend_usd": 382.88,
+          "qualifying_outcomes": 56,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.84,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "invalid_campaign_code_rate",
+           "value": 7.84,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 48,
+           "denominator": 612
+          }
+         },
+         "delivery_ids": [
+          "delivery_1338"
+         ],
+         "source_ids": [
+          "outcome-report_2817",
+          "secondary-report_1407"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 14.63,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.84,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_666"
+          },
+          "allocation_usd": 150.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3790641654498467658",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150,\"ad_variant_id\":\"ad_72\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_666"
+         },
+         "allocation_usd": 150,
+         "ad_variant_id": "ad_72"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 150.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12613364380541838848",
+       "name": "submit_plan",
+       "arguments": "{\"comparisons\":[],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150,\"ad_variant_id\":\"ad_72\"}],\"rationale\":\"The next spend is allocated entirely to ad_72 in Parbhani (scope_666), as it yields the most efficient qualified delivery with a cost per verified in-store purchase of $5.98, well within the secondary invalid campaign code rate limit of 7.59% \\u003c= 10.0%. Nashik (scope_668) is less efficient at $8.70 CPO. The regional and device breakdown matters most, identifying Parbhani mobile iOS users as the top performing segment. All $150.0 of the campaign budget is fully allocated to scope_666 up to its scope cap.\",\"evidence_refs\":[{\"source_id\":\"case_49\",\"detail\":\"Case 49 budget $150.0 and secondary limit invalid_campaign_code_rate \\u003c= 10.0%\"},{\"detail\":\"Scope 666 eligible in Parbhani with max spend $150.0\",\"source_id\":\"scope_666\"},{\"detail\":\"Scope 668 eligible in Nashik with max spend $150.0\",\"source_id\":\"scope_668\"},{\"detail\":\"Outcome report 2811 for ad 72 in scope 666 showing CPO $5.98\",\"source_id\":\"outcome-report_2811\"},{\"detail\":\"Secondary report 1404 for ad 72 in scope 666 showing invalid campaign code rate 7.59%\",\"source_id\":\"secondary-report_1404\"},{\"source_id\":\"outcome-report_2815\",\"detail\":\"Outcome report 2815 for ad 71 in scope 668 showing CPO $8.70\"},{\"detail\":\"Secondary report 1406 for ad 71 in scope 668 showing invalid campaign code rate 6.76%\",\"source_id\":\"secondary-report_1406\"}],\"creative_recommendations\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2988,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 5550,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3027,
+    "output_tokens": 513,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3570
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_666"
+       },
+       "allocation_usd": 150,
+       "ad_variant_id": "ad_72"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:43:37",
+  "cost_usd": 0.0
+ }
+}

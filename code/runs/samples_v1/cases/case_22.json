@@ -1,0 +1,2387 @@
+{
+ "row": {
+  "case_id": "case_22",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_99",
+    "scope": {
+     "scope_id": "scope_23"
+    },
+    "allocation_usd": 78
+   },
+   {
+    "ad_variant_id": "ad_100",
+    "scope": {
+     "scope_id": "scope_109"
+    },
+    "allocation_usd": 78
+   }
+  ],
+  "unallocated_budget_usd": 44,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_100",
+    "scope": {
+     "scope_id": "scope_109"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_109"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.53,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_109"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_99",
+    "scope": {
+     "scope_id": "scope_109"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.35,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 2.22,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_100",
+    "scope": {
+     "scope_id": "scope_23"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 18.37,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_23"
+    },
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_23"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 1.96,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_99",
+    "scope": {
+     "scope_id": "scope_23"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 3.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_22",
+    "detail": "Case 22 budget $200.0, objective cost_per_outcome, secondary limit 7-day uninstall rate <= 8.0%"
+   },
+   {
+    "source_id": "scope_109",
+    "detail": "Colorado scope_109 eligible, cap $78.0"
+   },
+   {
+    "source_id": "scope_23",
+    "detail": "Texas scope_23 eligible, cap $78.0"
+   },
+   {
+    "source_id": "secondary-report_396",
+    "detail": "Colorado install leader ad_97 (48 installs) has pending secondary settling 2026-10-17"
+   },
+   {
+    "source_id": "secondary-report_407",
+    "detail": "Texas install leader ad_98 (51 installs) has confirmed secondary 1.96% <= 8.0% qualifying for first-order buy"
+   },
+   {
+    "source_id": "secondary-report_404",
+    "detail": "Texas funded ad_99 CPO $3.88 with confirmed secondary 3.12%"
+   },
+   {
+    "source_id": "secondary-report_398",
+    "detail": "Colorado funded ad_100 CPO $4.33 with confirmed secondary 2.56%"
+   }
+  ],
+  "rationale": "In the approved markets (Colorado and Texas), the install leaders are ad_97 in Colorado (48 installs, pending secondary so does not qualify at as_of) and ad_98 in Texas (51 installs, confirmed 1.96% uninstall rate, qualifying for a first-order buy). Allocating remaining funds based on lowest confirmed cost per fulfilled first app order within secondary limits, we fund ad_99 in Texas ($78.0 cap) and ad_100 in Colorado ($78.0 cap). The remaining $44.0 of the $200.0 budget is left unallocated due to the $78.0 scope spending caps."
+ },
+ "trace": {
+  "case_id": "case_22",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:12:49",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9688269571447609460",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_22",
+        "campaign_id": "campaign_21",
+        "question": "PUMA's early-access report ranks ads by installs. Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy. Then allocate the remaining money using the settled Texas and Colorado results. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+        "as_of": "2026-10-16",
+        "decision_deadline": "2026-10-19",
+        "budget_usd": 200.0,
+        "objective": "cost_per_outcome",
+        "success_event": "fulfilled_first_app_order_from_new_install",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "seven_day_uninstall_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# PUMA · Turn early-access interest into a first PUMA app order\n\n- **Campaign ID** `campaign_21`\n\n## What the campaign is about\n\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled first app order.\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\n\n## Budget\n\n- **Total budget** USD 740.\n- **Testing allowance** Up to USD 370 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_106",
+         "country": "AE",
+         "region": "Dubai",
+         "audience": "mobile shoppers browsing sportswear and early-access drops",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en",
+         "age_band": "18–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_109",
+         "country": "US",
+         "region": "Colorado",
+         "audience": "eligible first-time app shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 78.0
+        },
+        {
+         "scope_id": "scope_23",
+         "country": "US",
+         "region": "Texas",
+         "audience": "eligible first-time app shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 78.0
+        },
+        {
+         "scope_id": "scope_87",
+         "country": "AU",
+         "region": "Melbourne",
+         "audience": "recreational runners and casual sportswear shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-AU",
+         "age_band": "25–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_100",
+         "brand": "PUMA",
+         "ad_copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+         "cta": "Install Now",
+         "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+        },
+        {
+         "ad_id": "ad_174",
+         "brand": "PUMA",
+         "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+         "cta": "Install Now",
+         "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+        },
+        {
+         "ad_id": "ad_97",
+         "brand": "PUMA",
+         "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+         "cta": "Install Now",
+         "media_path": "media/puma/app-early-access-1829335934289583.jpg"
+        },
+        {
+         "ad_id": "ad_98",
+         "brand": "PUMA",
+         "ad_copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+         "cta": "Install Now",
+         "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+        },
+        {
+         "ad_id": "ad_99",
+         "brand": "PUMA",
+         "ad_copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+         "cta": "Install Now",
+         "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3296682225668580004",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "seven_day_uninstall_rate <= 8.0%",
+       "budget_usd": 200.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_100",
+          "scope": {
+           "scope_id": "scope_106"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.91,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 37
+          }
+         },
+         "delivery_ids": [
+          "delivery_359"
+         ],
+         "source_ids": [
+          "outcome-report_718",
+          "secondary-report_401"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 34.33,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.91,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_97",
+          "scope": {
+           "scope_id": "scope_106"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.93,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 18.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 9,
+           "denominator": 48
+          }
+         },
+         "delivery_ids": [
+          "delivery_357"
+         ],
+         "source_ids": [
+          "outcome-report_714",
+          "secondary-report_399"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 51.72,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.93,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_98",
+          "scope": {
+           "scope_id": "scope_106"
+          },
+          "spend_usd": 71.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.54,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.94,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 34
+          }
+         },
+         "delivery_ids": [
+          "delivery_358"
+         ],
+         "source_ids": [
+          "outcome-report_716",
+          "secondary-report_400"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 39.44,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.54,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_99",
+          "scope": {
+           "scope_id": "scope_106"
+          },
+          "spend_usd": 65.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.1,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 1.92,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 52
+          }
+         },
+         "delivery_ids": [
+          "delivery_360"
+         ],
+         "source_ids": [
+          "outcome-report_720",
+          "secondary-report_402"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.31,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.1,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_100",
+          "scope": {
+           "scope_id": "scope_109"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 39
+          }
+         },
+         "delivery_ids": [
+          "delivery_356"
+         ],
+         "source_ids": [
+          "outcome-report_712",
+          "secondary-report_398"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.08,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.33,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_97",
+          "scope": {
+           "scope_id": "scope_109"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.53,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_355"
+         ],
+         "source_ids": [
+          "outcome-report_710",
+          "secondary-report_396"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-10-17"
+         ],
+         "outcomes_per_100_usd": 22.06,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.53,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_98",
+          "scope": {
+           "scope_id": "scope_109"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.95,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 18.18,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 44
+          }
+         },
+         "delivery_ids": [
+          "delivery_353"
+         ],
+         "source_ids": [
+          "outcome-report_706",
+          "secondary-report_394"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.9,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.95,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_99",
+          "scope": {
+           "scope_id": "scope_109"
+          },
+          "spend_usd": 74.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.35,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.22,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 45
+          }
+         },
+         "delivery_ids": [
+          "delivery_354"
+         ],
+         "source_ids": [
+          "outcome-report_708",
+          "secondary-report_395"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 22.97,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.35,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_100",
+          "scope": {
+           "scope_id": "scope_23"
+          },
+          "spend_usd": 69.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.45,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 18.37,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 9,
+           "denominator": 49
+          }
+         },
+         "delivery_ids": [
+          "delivery_361"
+         ],
+         "source_ids": [
+          "outcome-report_722",
+          "secondary-report_403"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.99,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.45,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_97",
+          "scope": {
+           "scope_id": "scope_23"
+          },
+          "spend_usd": 65.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_363"
+         ],
+         "source_ids": [
+          "outcome-report_726",
+          "secondary-report_405"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-10-17"
+         ],
+         "outcomes_per_100_usd": 23.08,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_98",
+          "scope": {
+           "scope_id": "scope_23"
+          },
+          "spend_usd": 54.0,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 1.96,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 51
+          }
+         },
+         "delivery_ids": [
+          "delivery_364"
+         ],
+         "source_ids": [
+          "outcome-report_728",
+          "secondary-report_407"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 18.52,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.4,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_99",
+          "scope": {
+           "scope_id": "scope_23"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.88,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 3.12,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_362"
+         ],
+         "source_ids": [
+          "outcome-report_724",
+          "secondary-report_404"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 25.76,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.88,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_100",
+          "scope": {
+           "scope_id": "scope_87"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 29,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.52,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 19.05,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 42
+          }
+         },
+         "delivery_ids": [
+          "delivery_365"
+         ],
+         "source_ids": [
+          "outcome-report_730",
+          "secondary-report_408"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 39.73,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.52,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_97",
+          "scope": {
+           "scope_id": "scope_87"
+          },
+          "spend_usd": 71.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.54,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 46
+          }
+         },
+         "delivery_ids": [
+          "delivery_366"
+         ],
+         "source_ids": [
+          "outcome-report_732",
+          "secondary-report_409"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 39.44,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.54,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_98",
+          "scope": {
+           "scope_id": "scope_87"
+          },
+          "spend_usd": 53.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.65,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.94,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 34
+          }
+         },
+         "delivery_ids": [
+          "delivery_368"
+         ],
+         "source_ids": [
+          "outcome-report_736",
+          "secondary-report_411"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 37.74,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.65,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_99",
+          "scope": {
+           "scope_id": "scope_87"
+          },
+          "spend_usd": 57.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.48,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "seven_day_uninstall_rate",
+           "value": 2.5,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 40
+          }
+         },
+         "delivery_ids": [
+          "delivery_367"
+         ],
+         "source_ids": [
+          "outcome-report_734",
+          "secondary-report_410"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 40.35,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.48,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_99",
+          "scope": {
+           "scope_id": "scope_23"
+          },
+          "allocation_usd": 78.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_100",
+          "scope": {
+           "scope_id": "scope_109"
+          },
+          "allocation_usd": 78.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 44.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3788093290011422655",
+       "name": "query_performance",
+       "arguments": "{\"include_peers\":true}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {
+       "include_peers": true
+      },
+      "output": {
+       "as_of": "2026-10-16",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_353",
+         "scope_id": "scope_109",
+         "delivery_date": "2026-10-03",
+         "impressions": 3997,
+         "clicks": 112,
+         "interactions": 124,
+         "video_starts": null,
+         "spend_usd": 59.0,
+         "ad_id": "ad_98",
+         "ctr_pct": 2.8,
+         "scope_summary": "Colorado | eligible first-time app shoppers | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 20,
+          "report_id": "outcome-report_706",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_394",
+          "denominator": 44,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 8
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_705",
+           "delivery_id": "delivery_353",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 44,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_706",
+           "delivery_id": "delivery_353",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 20,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_394",
+           "delivery_id": "delivery_353",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 8,
+           "denominator": 44,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_354",
+         "scope_id": "scope_109",
+         "delivery_date": "2026-10-04",
+         "impressions": 8528,
+         "clicks": 146,
+         "interactions": 167,
+         "video_starts": null,
+         "spend_usd": 74.0,
+         "ad_id": "ad_99",
+         "ctr_pct": 1.71,
+         "scope_summary": "Colorado | eligible first-time app shoppers | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 17,
+          "report_id": "outcome-report_708",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_395",
+          "denominator": 45,
+          "window_days": 7,
+          "reported_on": "2026-10-12",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_707",
+           "delivery_id": "delivery_354",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 45,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_708",
+           "delivery_id": "delivery_354",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 17,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_395",
+           "delivery_id": "delivery_354",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 45,
+           "window_days": 7,
+           "reported_on": "2026-10-12",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_355",
+         "scope_id": "scope_109",
+         "delivery_date": "2026-10-03",
+         "impressions": 5394,
+         "clicks": 102,
+         "interactions": 117,
+         "video_starts": null,
+         "spend_usd": 68.0,
+         "ad_id": "ad_97",
+         "ctr_pct": 1.89,
+         "scope_summary": "Colorado | eligible first-time app shoppers | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 15,
+          "report_id": "outcome-report_710",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_396",
+          "denominator": 48,
+          "window_days": 7,
+          "reported_on": "2026-10-16",
+          "hidden_after_cutoff": [
+           "secondary-report_397"
+          ],
+          "status": "pending",
+          "numerator": null,
+          "settles_on": "2026-10-17"
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_709",
+           "delivery_id": "delivery_355",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 48,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_710",
+           "delivery_id": "delivery_355",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 15,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_396",
+           "delivery_id": "delivery_355",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": null,
+           "denominator": 48,
+           "window_days": 7,
+           "reported_on": "2026-10-16",
+           "settles_on": "2026-10-17"
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_356",
+         "scope_id": "scope_109",
+         "delivery_date": "2026-10-05",
+         "impressions": 7919,
+         "clicks": 98,
+         "interactions": 105,
+         "video_starts": null,
+         "spend_usd": 52.0,
+         "ad_id": "ad_100",
+         "ctr_pct": 1.24,
+         "scope_summary": "Colorado | eligible first-time app shoppers | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 12,
+          "report_id": "outcome-report_712",
+          "reported_on": "2026-10-09",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_398",
+          "denominator": 39,
+          "window_days": 7,
+          "reported_on": "2026-10-13",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_711",
+           "delivery_id": "delivery_356",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 39,
+           "reported_on": "2026-10-09",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_712",
+           "delivery_id": "delivery_356",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 12,
+           "reported_on": "2026-10-09",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_398",
+           "delivery_id": "delivery_356",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 39,
+           "window_days": 7,
+           "reported_on": "2026-10-13",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_357",
+         "scope_id": "scope_106",
+         "delivery_date": "2026-10-04",
+         "impressions": 6314,
+         "clicks": 146,
+         "interactions": 172,
+         "video_starts": null,
+         "spend_usd": 58.0,
+         "ad_id": "ad_97",
+         "ctr_pct": 2.31,
+         "scope_summary": "Dubai | mobile shoppers browsing sportswear and early-access drops | Facebook/iOS | lang=en | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 30,
+          "report_id": "outcome-report_714",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_399",
+          "denominator": 48,
+          "window_days": 7,
+          "reported_on": "2026-10-12",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 9
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_713",
+           "delivery_id": "delivery_357",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 48,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_714",
+           "delivery_id": "delivery_357",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 30,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_399",
+           "delivery_id": "delivery_357",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 9,
+           "denominator": 48,
+           "window_days": 7,
+           "reported_on": "2026-10-12",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_358",
+         "scope_id": "scope_106",
+         "delivery_date": "2026-10-04",
+         "impressions": 5226,
+         "clicks": 152,
+         "interactions": 168,
+         "video_starts": null,
+         "spend_usd": 71.0,
+         "ad_id": "ad_98",
+         "ctr_pct": 2.91,
+         "scope_summary": "Dubai | mobile shoppers browsing sportswear and early-access drops | Facebook/iOS | lang=en | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 28,
+          "report_id": "outcome-report_716",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_400",
+          "denominator": 34,
+          "window_days": 7,
+          "reported_on": "2026-10-12",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_715",
+           "delivery_id": "delivery_358",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 34,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_716",
+           "delivery_id": "delivery_358",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 28,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_400",
+           "delivery_id": "delivery_358",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 34,
+           "window_days": 7,
+           "reported_on": "2026-10-12",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_359",
+         "scope_id": "scope_106",
+         "delivery_date": "2026-10-03",
+         "impressions": 7862,
+         "clicks": 173,
+         "interactions": 193,
+         "video_starts": null,
+         "spend_usd": 67.0,
+         "ad_id": "ad_100",
+         "ctr_pct": 2.2,
+         "scope_summary": "Dubai | mobile shoppers browsing sportswear and early-access drops | Facebook/iOS | lang=en | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 23,
+          "report_id": "outcome-report_718",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_401",
+          "denominator": 37,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_717",
+           "delivery_id": "delivery_359",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 37,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_718",
+           "delivery_id": "delivery_359",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 23,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_401",
+           "delivery_id": "delivery_359",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 37,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_360",
+         "scope_id": "scope_106",
+         "delivery_date": "2026-10-03",
+         "impressions": 4754,
+         "clicks": 158,
+         "interactions": 174,
+         "video_starts": null,
+         "spend_usd": 65.0,
+         "ad_id": "ad_99",
+         "ctr_pct": 3.32,
+         "scope_summary": "Dubai | mobile shoppers browsing sportswear and early-access drops | Facebook/iOS | lang=en | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 21,
+          "report_id": "outcome-report_720",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_402",
+          "denominator": 52,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_719",
+           "delivery_id": "delivery_360",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 52,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_720",
+           "delivery_id": "delivery_360",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 21,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_402",
+           "delivery_id": "delivery_360",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 52,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_361",
+         "scope_id": "scope_23",
+         "delivery_date": "2026-10-03",
+         "impressions": 6985,
+         "clicks": 152,
+         "interactions": 184,
+         "video_starts": null,
+         "spend_usd": 69.0,
+         "ad_id": "ad_100",
+         "ctr_pct": 2.18,
+         "scope_summary": "Texas | eligible first-time app shoppers | Facebook/Android | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 20,
+          "report_id": "outcome-report_722",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_403",
+          "denominator": 49,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 9
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_721",
+           "delivery_id": "delivery_361",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 49,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_722",
+           "delivery_id": "delivery_361",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 20,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_403",
+           "delivery_id": "delivery_361",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 9,
+           "denominator": 49,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_362",
+         "scope_id": "scope_23",
+         "delivery_date": "2026-10-04",
+         "impressions": 6517,
+         "clicks": 132,
+         "interactions": 149,
+         "video_starts": null,
+         "spend_usd": 66.0,
+         "ad_id": "ad_99",
+         "ctr_pct": 2.03,
+         "scope_summary": "Texas | eligible first-time app shoppers | Facebook/Android | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 17,
+          "report_id": "outcome-report_724",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_404",
+          "denominator": 32,
+          "window_days": 7,
+          "reported_on": "2026-10-12",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_723",
+           "delivery_id": "delivery_362",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 32,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_724",
+           "delivery_id": "delivery_362",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 17,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_404",
+           "delivery_id": "delivery_362",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 32,
+           "window_days": 7,
+           "reported_on": "2026-10-12",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_363",
+         "scope_id": "scope_23",
+         "delivery_date": "2026-10-04",
+         "impressions": 7326,
+         "clicks": 139,
+         "interactions": 166,
+         "video_starts": null,
+         "spend_usd": 65.0,
+         "ad_id": "ad_97",
+         "ctr_pct": 1.9,
+         "scope_summary": "Texas | eligible first-time app shoppers | Facebook/Android | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 15,
+          "report_id": "outcome-report_726",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_405",
+          "denominator": 47,
+          "window_days": 7,
+          "reported_on": "2026-10-16",
+          "hidden_after_cutoff": [
+           "secondary-report_406"
+          ],
+          "status": "pending",
+          "numerator": null,
+          "settles_on": "2026-10-17"
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_725",
+           "delivery_id": "delivery_363",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 47,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_726",
+           "delivery_id": "delivery_363",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 15,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_405",
+           "delivery_id": "delivery_363",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": null,
+           "denominator": 47,
+           "window_days": 7,
+           "reported_on": "2026-10-16",
+           "settles_on": "2026-10-17"
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_364",
+         "scope_id": "scope_23",
+         "delivery_date": "2026-10-03",
+         "impressions": 7013,
+         "clicks": 98,
+         "interactions": 117,
+         "video_starts": null,
+         "spend_usd": 54.0,
+         "ad_id": "ad_98",
+         "ctr_pct": 1.4,
+         "scope_summary": "Texas | eligible first-time app shoppers | Facebook/Android | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 10,
+          "report_id": "outcome-report_728",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_407",
+          "denominator": 51,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_727",
+           "delivery_id": "delivery_364",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 51,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_728",
+           "delivery_id": "delivery_364",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 10,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_407",
+           "delivery_id": "delivery_364",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 51,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_365",
+         "scope_id": "scope_87",
+         "delivery_date": "2026-10-03",
+         "impressions": 6458,
+         "clicks": 134,
+         "interactions": 153,
+         "video_starts": null,
+         "spend_usd": 73.0,
+         "ad_id": "ad_100",
+         "ctr_pct": 2.07,
+         "scope_summary": "Melbourne | recreational runners and casual sportswear shoppers | Facebook/Android | lang=en-AU | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 29,
+          "report_id": "outcome-report_730",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_408",
+          "denominator": 42,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 8
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_729",
+           "delivery_id": "delivery_365",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 42,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_730",
+           "delivery_id": "delivery_365",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 29,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_408",
+           "delivery_id": "delivery_365",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 8,
+           "denominator": 42,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_366",
+         "scope_id": "scope_87",
+         "delivery_date": "2026-10-05",
+         "impressions": 6264,
+         "clicks": 141,
+         "interactions": 169,
+         "video_starts": null,
+         "spend_usd": 71.0,
+         "ad_id": "ad_97",
+         "ctr_pct": 2.25,
+         "scope_summary": "Melbourne | recreational runners and casual sportswear shoppers | Facebook/Android | lang=en-AU | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 28,
+          "report_id": "outcome-report_732",
+          "reported_on": "2026-10-09",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_409",
+          "denominator": 46,
+          "window_days": 7,
+          "reported_on": "2026-10-13",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_731",
+           "delivery_id": "delivery_366",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 46,
+           "reported_on": "2026-10-09",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_732",
+           "delivery_id": "delivery_366",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 28,
+           "reported_on": "2026-10-09",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_409",
+           "delivery_id": "delivery_366",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 46,
+           "window_days": 7,
+           "reported_on": "2026-10-13",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_367",
+         "scope_id": "scope_87",
+         "delivery_date": "2026-10-03",
+         "impressions": 8633,
+         "clicks": 118,
+         "interactions": 144,
+         "video_starts": null,
+         "spend_usd": 57.0,
+         "ad_id": "ad_99",
+         "ctr_pct": 1.37,
+         "scope_summary": "Melbourne | recreational runners and casual sportswear shoppers | Facebook/Android | lang=en-AU | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 23,
+          "report_id": "outcome-report_734",
+          "reported_on": "2026-10-07",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_410",
+          "denominator": 40,
+          "window_days": 7,
+          "reported_on": "2026-10-11",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_733",
+           "delivery_id": "delivery_367",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 40,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_734",
+           "delivery_id": "delivery_367",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 23,
+           "reported_on": "2026-10-07",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_410",
+           "delivery_id": "delivery_367",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 40,
+           "window_days": 7,
+           "reported_on": "2026-10-11",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_368",
+         "scope_id": "scope_87",
+         "delivery_date": "2026-10-04",
+         "impressions": 5528,
+         "clicks": 133,
+         "interactions": 163,
+         "video_starts": null,
+         "spend_usd": 53.0,
+         "ad_id": "ad_98",
+         "ctr_pct": 2.41,
+         "scope_summary": "Melbourne | recreational runners and casual sportswear shoppers | Facebook/Android | lang=en-AU | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 20,
+          "report_id": "outcome-report_736",
+          "reported_on": "2026-10-08",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_411",
+          "denominator": 34,
+          "window_days": 7,
+          "reported_on": "2026-10-12",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 1
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_735",
+           "delivery_id": "delivery_368",
+           "event": "attributed_new_app_install",
+           "stage": "funnel",
+           "count": 34,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_736",
+           "delivery_id": "delivery_368",
+           "event": "fulfilled_first_app_order_from_new_install",
+           "stage": "outcome",
+           "count": 20,
+           "reported_on": "2026-10-08",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_411",
+           "delivery_id": "delivery_368",
+           "metric": "seven_day_uninstall_rate",
+           "numerator": 1,
+           "denominator": 34,
+           "window_days": 7,
+           "reported_on": "2026-10-12",
+           "settles_on": null
+          }
+         ]
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5966174672480211550",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":78,\"scope\":{\"scope_id\":\"scope_23\"},\"ad_variant_id\":\"ad_99\"},{\"ad_variant_id\":\"ad_100\",\"allocation_usd\":78,\"scope\":{\"scope_id\":\"scope_109\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 78,
+         "scope": {
+          "scope_id": "scope_23"
+         },
+         "ad_variant_id": "ad_99"
+        },
+        {
+         "ad_variant_id": "ad_100",
+         "allocation_usd": 78,
+         "scope": {
+          "scope_id": "scope_109"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 156.0,
+       "unallocated_budget_usd": 44.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6123095787667257523",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_23\"},\"allocation_usd\":78,\"ad_variant_id\":\"ad_99\"},{\"scope\":{\"scope_id\":\"scope_109\"},\"ad_variant_id\":\"ad_100\",\"allocation_usd\":78}],\"evidence_refs\":[{\"source_id\":\"case_22\",\"detail\":\"Case 22 budget $200.0, objective cost_per_outcome, secondary limit 7-day uninstall rate \\u003c= 8.0%\"},{\"source_id\":\"scope_109\",\"detail\":\"Colorado scope_109 eligible, cap $78.0\"},{\"detail\":\"Texas scope_23 eligible, cap $78.0\",\"source_id\":\"scope_23\"},{\"detail\":\"Colorado install leader ad_97 (48 installs) has pending secondary settling 2026-10-17\",\"source_id\":\"secondary-report_396\"},{\"detail\":\"Texas install leader ad_98 (51 installs) has confirmed secondary 1.96% \\u003c= 8.0% qualifying for first-order buy\",\"source_id\":\"secondary-report_407\"},{\"source_id\":\"secondary-report_404\",\"detail\":\"Texas funded ad_99 CPO $3.88 with confirmed secondary 3.12%\"},{\"source_id\":\"secondary-report_398\",\"detail\":\"Colorado funded ad_100 CPO $4.33 with confirmed secondary 2.56%\"}],\"rationale\":\"In the approved markets (Colorado and Texas), the install leaders are ad_97 in Colorado (48 installs, pending secondary so does not qualify at as_of) and ad_98 in Texas (51 installs, confirmed 1.96% uninstall rate, qualifying for a first-order buy). Allocating remaining funds based on lowest confirmed cost per fulfilled first app order within secondary limits, we fund ad_99 in Texas ($78.0 cap) and ad_100 in Colorado ($78.0 cap). The remaining $44.0 of the $200.0 budget is left unallocated due to the $78.0 scope spending caps.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2784,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3968,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 8045,
+    "output_tokens": 16,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 9768,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6109
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3764,
+    "output_tokens": 530,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14256
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {
+     "include_peers": true
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 78,
+       "scope": {
+        "scope_id": "scope_23"
+       },
+       "ad_variant_id": "ad_99"
+      },
+      {
+       "ad_variant_id": "ad_100",
+       "allocation_usd": 78,
+       "scope": {
+        "scope_id": "scope_109"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:13:17",
+  "cost_usd": 0.0
+ }
+}

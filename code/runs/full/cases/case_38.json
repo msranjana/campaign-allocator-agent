@@ -1,0 +1,604 @@
+{
+ "row": {
+  "case_id": "case_38",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_329"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_329"
+    },
+    "spend_usd": 1007.36,
+    "qualifying_outcomes": 384,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_329"
+    },
+    "spend_usd": 1007.36,
+    "qualifying_outcomes": 304,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_38",
+    "detail": "case_38 budget USD 145.0 and stock-related cancellation rate limit <= 8.0%"
+   },
+   {
+    "source_id": "scope_329",
+    "detail": "scope_329 eligibility and Greater London region"
+   },
+   {
+    "source_id": "ad_67",
+    "detail": "ad_67 cost per outcome of USD 2.62 and stock-related cancellation rate of 8.0% meeting the limit"
+   },
+   {
+    "source_id": "delivery_814",
+    "detail": "delivery_814 delivery data for ad_67 in scope_329"
+   },
+   {
+    "source_id": "outcome-report_1628",
+    "detail": "outcome-report_1628 qualifying outcomes for ad_67 in scope_329"
+   },
+   {
+    "source_id": "secondary-report_883",
+    "detail": "secondary-report_883 secondary metric report for ad_67 in scope_329"
+   },
+   {
+    "source_id": "outcome-report_1630",
+    "detail": "ad_68 in scope_329: 304 qualifying outcomes on $1007.36"
+   },
+   {
+    "source_id": "secondary-report_884",
+    "detail": "ad_68 in scope_329: stock_related_cancellation_rate 48/800 = 6.0%"
+   }
+  ],
+  "rationale": "To maximize fulfilled featured multipack orders within the $145 budget while keeping the stock-related cancellation rate at or below 8%, the entire budget is allocated to ad_67 in Greater London (scope_329). Ad_67 achieves the lowest cost per outcome at $2.62 while satisfying the secondary cancellation rate limit at exactly 8.0%. Ad_68 has a higher cost per outcome of $3.31, and scope_330 is ineligible. No budget remains unallocated."
+ },
+ "trace": {
+  "case_id": "case_38",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:41:17",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2328838699080125697",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_38",
+        "campaign_id": "campaign_15",
+        "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+        "as_of": "2026-12-20",
+        "decision_deadline": "2026-12-23",
+        "budget_usd": 145.0,
+        "objective": "cost_per_outcome",
+        "success_event": "fulfilled_featured_multipack_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "stock_related_cancellation_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# Red Bull · Get Red Bull into the festive shop\n\n- **Campaign ID** `campaign_15`\n\n## What the campaign is about\n\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\n\n## Success criteria\n\n- **Primary metric** Cost per verified multipack order.\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\n\n## Budget\n\n- **Total budget** USD 720.\n- **Testing allowance** Up to USD 360 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_329",
+         "country": "GB",
+         "region": "Greater London",
+         "audience": "Shoppers adding drinks to a festive grocery order",
+         "platform": "YouTube",
+         "channel": "youtube_in_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-GB",
+         "age_band": "18-24",
+         "eligible": 1,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_330",
+         "country": "GB",
+         "region": "West Midlands",
+         "audience": "Shoppers adding drinks to a festive grocery order",
+         "platform": "YouTube",
+         "channel": "youtube_in_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-GB",
+         "age_band": "18-24",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_166",
+         "brand": "Red Bull",
+         "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+         "cta": "Learn more",
+         "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        },
+        {
+         "ad_id": "ad_67",
+         "brand": "Red Bull",
+         "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+         "cta": "Learn more",
+         "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        },
+        {
+         "ad_id": "ad_68",
+         "brand": "Red Bull",
+         "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+         "cta": "Learn more",
+         "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+        },
+        {
+         "ad_id": "ad_69",
+         "brand": "Red Bull",
+         "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+         "cta": "Learn more",
+         "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+        },
+        {
+         "ad_id": "ad_70",
+         "brand": "Red Bull",
+         "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+         "cta": "Learn more",
+         "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2298369613673247730",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "stock_related_cancellation_rate <= 8.0%",
+       "budget_usd": 145.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_67",
+          "scope": {
+           "scope_id": "scope_329"
+          },
+          "spend_usd": 1007.36,
+          "qualifying_outcomes": 384,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.62,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "stock_related_cancellation_rate",
+           "value": 8.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 82,
+           "denominator": 1025
+          }
+         },
+         "delivery_ids": [
+          "delivery_814"
+         ],
+         "source_ids": [
+          "outcome-report_1628",
+          "secondary-report_883"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.12,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.62,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_68",
+          "scope": {
+           "scope_id": "scope_329"
+          },
+          "spend_usd": 1007.36,
+          "qualifying_outcomes": 304,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.31,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "stock_related_cancellation_rate",
+           "value": 6.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 48,
+           "denominator": 800
+          }
+         },
+         "delivery_ids": [
+          "delivery_815"
+         ],
+         "source_ids": [
+          "outcome-report_1630",
+          "secondary-report_884"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.18,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.31,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_67",
+          "scope": {
+           "scope_id": "scope_330"
+          },
+          "spend_usd": 1259.2,
+          "qualifying_outcomes": 480,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.62,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "stock_related_cancellation_rate",
+           "value": 7.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 49,
+           "denominator": 700
+          }
+         },
+         "delivery_ids": [
+          "delivery_816"
+         ],
+         "source_ids": [
+          "outcome-report_1632",
+          "secondary-report_885"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.12,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.62,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_67",
+          "scope": {
+           "scope_id": "scope_329"
+          },
+          "allocation_usd": 145.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12114599473981487491",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_67\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_67"
+      },
+      "output": {
+       "ad_id": "ad_67",
+       "brand": "Red Bull",
+       "ad_source": "campaign",
+       "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+       "cta": "Learn more",
+       "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+       "vision": {
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "duration_s": 6.0,
+        "description": "(1) Opening scene (00:00.00): Illustrated cartoon characters—two people with angel wings, a reindeer in a skirt, and a reindeer with sunglasses—dancing under holiday lights against a white background.\n\n(2) First product appearance: 00:02.00 (Red Bull can visible in reindeer's paw).\n\n(3) On-screen text verbatim with timestamps:\n- 00:04.00: \"Red Bull\"\n- 00:05.00: \"Red Bull gives you wiiings.\"\n\n(4) People, objects, background, framing: Illustrated video showing two people and two reindeers dancing at a holiday party. Later frames zoom in on a reindeer from behind, ending with an image of two Red Bull cans (Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits) sitting in a pink sleigh. Single main subject/product focus at the end.\n\n(5) Call to action, price, incentive, place, or market name: None shown."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5349848225922819724",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_68\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_68"
+      },
+      "output": {
+       "ad_id": "ad_68",
+       "brand": "Red Bull",
+       "ad_source": "campaign",
+       "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+       "cta": "Learn more",
+       "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+       "vision": {
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "duration_s": 6.0,
+        "description": "(1) Opening scene (00:00.00): Illustrated cartoon party with dancing reindeer, people with reindeer antlers and angel wings, and string lights against a white background.\n\n(2) Product/Offer first appears at 00:02.00 (a Red Bull can held in the scene).\n\n(3) On-screen text verbatim:\n- \"Red Bull g...\" at 00:04.00\n- \"Red Bull gives you wiiings.\" at 00:05.00\n\n(4) People, objects, background, framing:\n- People: Two cartoon humans (one woman with red jacket/antlers, one man in yellow sweater) and two cartoon reindeer dancing.\n- Objects: Red Bull cans, Christmas string lights, festive clothes, sleigh.\n- Background: Plain white background.\n- Framing: Animated cartoon sequence ending with product shot.\n\n(5) Call to action, price, incentive, place:\n- Call to action/Slogan: \"Red Bull gives you wiiings.\"\n- No prices, incentives, or specific store names are shown."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14272412997589033718",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_67\",\"allocation_usd\":145,\"scope\":{\"scope_id\":\"scope_329\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_67",
+         "allocation_usd": 145,
+         "scope": {
+          "scope_id": "scope_329"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 145.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 5,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_8640272899123383051",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":145,\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_329\"}}],\"evidence_refs\":[{\"source_id\":\"case_38\",\"detail\":\"case_38 budget USD 145.0 and stock-related cancellation rate limit \\u003c= 8.0%\"},{\"source_id\":\"scope_329\",\"detail\":\"scope_329 eligibility and Greater London region\"},{\"source_id\":\"ad_67\",\"detail\":\"ad_67 cost per outcome of USD 2.62 and stock-related cancellation rate of 8.0% meeting the limit\"},{\"source_id\":\"delivery_814\",\"detail\":\"delivery_814 delivery data for ad_67 in scope_329\"},{\"detail\":\"outcome-report_1628 qualifying outcomes for ad_67 in scope_329\",\"source_id\":\"outcome-report_1628\"},{\"source_id\":\"secondary-report_883\",\"detail\":\"secondary-report_883 secondary metric report for ad_67 in scope_329\"}],\"rationale\":\"To maximize fulfilled featured multipack orders within the $145 budget while keeping the stock-related cancellation rate at or below 8%, the entire budget is allocated to ad_67 in Greater London (scope_329). Ad_67 achieves the lowest cost per outcome at $2.62 while satisfying the secondary cancellation rate limit at exactly 8.0%. Ad_68 has a higher cost per outcome of $3.31, and scope_330 is ineligible. No budget remains unallocated.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2990,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4050,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2999,
+    "output_tokens": 21,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2015
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3786,
+    "output_tokens": 21,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2208,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4031
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2487,
+    "output_tokens": 400,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4027
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_67"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_68"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_67",
+       "allocation_usd": 145,
+       "scope": {
+        "scope_id": "scope_329"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:41:31",
+  "cost_usd": 0.0
+ }
+}

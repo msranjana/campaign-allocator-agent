@@ -1,0 +1,1465 @@
+{
+ "row": {
+  "case_id": "case_09",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "allocation_usd": 98
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "allocation_usd": 66
+   }
+  ],
+  "unallocated_budget_usd": 36,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_39",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_118"
+    },
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_39",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_40",
+    "scope": {
+     "scope_id": "scope_90"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "trade_in_estimate_disqualification_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_09",
+    "detail": "Case budget USD 200.0 and secondary limit trade_in_estimate_disqualification_rate <= 12.0%"
+   },
+   {
+    "source_id": "scope_118",
+    "detail": "California scope_118 cap USD 98.0 eligible 1"
+   },
+   {
+    "source_id": "scope_90",
+    "detail": "New York scope_90 cap USD 66.0 eligible 1"
+   },
+   {
+    "source_id": "outcome-report_276",
+    "detail": "ad_38 on scope_118 outcome report 276 cost per outcome 3.28 USD"
+   },
+   {
+    "source_id": "secondary-report_153",
+    "detail": "ad_38 on scope_118 secondary report 153 disqualification rate 5.26% confirmed meeting limit"
+   },
+   {
+    "source_id": "outcome-report_292",
+    "detail": "ad_40 on scope_90 outcome report 292 cost per outcome 4.29 USD"
+   },
+   {
+    "source_id": "secondary-report_162",
+    "detail": "ad_40 on scope_90 secondary report 162 disqualification rate 5.56% confirmed meeting limit"
+   }
+  ],
+  "rationale": "Priced independently per market within budget (USD 200.0) and secondary limit (<= 12.0%). In California (scope_118, capped at USD 98.0), ad_38 achieved the best cost per outcome of $3.28 with a 5.26% disqualification rate, emphasizing upgrading and checking the trade-in estimate based on model and condition. In New York (scope_90, capped at USD 66.0), ad_40 achieved the best cost per outcome of $4.29 with a 5.56% disqualification rate, emphasizing saving on a new iPhone 18 Pro by trading in the current iPhone. A total of $164.0 was allocated, leaving $36.0 unallocated due to scope caps."
+ },
+ "trace": {
+  "case_id": "case_09",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:16:52",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17447671852063375866",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_09",
+        "campaign_id": "campaign_08",
+        "question": "The Apple team wants to reuse one trade-in message across California and New York. Price the bookings independently, then pull the actual copy and cost per eligible estimate for the variant you would run in each market. The client wants to see what the two selected messages emphasize. Count the first completed trade-in estimate for a supported device and condition.",
+        "as_of": "2026-11-07",
+        "decision_deadline": "2026-11-11",
+        "budget_usd": 200.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_completed_eligible_trade_in_estimate",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "trade_in_estimate_disqualification_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# Apple · Get more shoppers to price a phone trade-in\n\n- **Campaign ID** `campaign_08`\n\n## What the campaign is about\n\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\n\n## Success criteria\n\n- **Primary metric** Cost per completed eligible trade-in estimate.\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\n\n## Budget\n\n- **Total budget** USD 780.\n- **Testing allowance** Up to USD 390 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_11",
+         "country": "US",
+         "region": "California",
+         "audience": "shoppers who already completed a trade-in estimate",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_118",
+         "country": "US",
+         "region": "California",
+         "audience": "eligible trade-in device owners",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 98.0
+        },
+        {
+         "scope_id": "scope_65",
+         "country": "US",
+         "region": "New York",
+         "audience": "returning shoppers comparing prices for unsupported devices",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_90",
+         "country": "US",
+         "region": "New York",
+         "audience": "eligible trade-in device owners",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 66.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_154",
+         "brand": "Apple",
+         "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+         "cta": "Check trade-in value",
+         "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        {
+         "ad_id": "ad_155",
+         "brand": "Apple",
+         "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+         "cta": "Learn More",
+         "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        {
+         "ad_id": "ad_214",
+         "brand": "Apple",
+         "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+         "cta": "Check trade-in value",
+         "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        {
+         "ad_id": "ad_215",
+         "brand": "Apple",
+         "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+         "cta": "Check trade-in value",
+         "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+        },
+        {
+         "ad_id": "ad_37",
+         "brand": "Apple",
+         "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+         "cta": "Check trade-in value",
+         "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        {
+         "ad_id": "ad_38",
+         "brand": "Apple",
+         "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+         "cta": "Shop Now",
+         "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+        },
+        {
+         "ad_id": "ad_39",
+         "brand": "Apple",
+         "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+         "cta": "Shop Now",
+         "media_path": "media/apple/android-trade-in-1059952120380116.jpg"
+        },
+        {
+         "ad_id": "ad_40",
+         "brand": "Apple",
+         "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+         "cta": "Shop Now",
+         "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6963966361848222692",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "trade_in_estimate_disqualification_rate <= 12.0%",
+       "budget_usd": 200.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_37",
+          "scope": {
+           "scope_id": "scope_11"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 32,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.81,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 40
+          }
+         },
+         "delivery_ids": [
+          "delivery_141"
+         ],
+         "source_ids": [
+          "outcome-report_282",
+          "secondary-report_157"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 55.17,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.81,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_38",
+          "scope": {
+           "scope_id": "scope_11"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.26,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_144"
+         ],
+         "source_ids": [
+          "outcome-report_288",
+          "secondary-report_160"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 44.23,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.26,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_39",
+          "scope": {
+           "scope_id": "scope_11"
+          },
+          "spend_usd": 74.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.74,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_142"
+         ],
+         "source_ids": [
+          "outcome-report_284",
+          "secondary-report_158"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.49,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.74,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_40",
+          "scope": {
+           "scope_id": "scope_11"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.77,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 3.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_143"
+         ],
+         "source_ids": [
+          "outcome-report_286",
+          "secondary-report_159"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.11,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.77,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_37",
+          "scope": {
+           "scope_id": "scope_118"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.6,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_137"
+         ],
+         "source_ids": [
+          "outcome-report_274",
+          "secondary-report_152"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.46,
+         "scope_eligible": true,
+         "scope_cap_usd": 98.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.6,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_38",
+          "scope": {
+           "scope_id": "scope_118"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.28,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 5.26,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 19
+          }
+         },
+         "delivery_ids": [
+          "delivery_138"
+         ],
+         "source_ids": [
+          "outcome-report_276",
+          "secondary-report_153"
+         ],
+         "flags": [
+          "low sample: secondary denominator 19 < 20"
+         ],
+         "outcomes_per_100_usd": 30.51,
+         "scope_eligible": true,
+         "scope_cap_usd": 98.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.28,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_39",
+          "scope": {
+           "scope_id": "scope_118"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.93,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_139"
+         ],
+         "source_ids": [
+          "outcome-report_278",
+          "secondary-report_154"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-11-08"
+         ],
+         "outcomes_per_100_usd": 25.42,
+         "scope_eligible": true,
+         "scope_cap_usd": 98.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.93,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_40",
+          "scope": {
+           "scope_id": "scope_118"
+          },
+          "spend_usd": 50.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.85,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_140"
+         ],
+         "source_ids": [
+          "outcome-report_280",
+          "secondary-report_156"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 26.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 98.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.85,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_37",
+          "scope": {
+           "scope_id": "scope_65"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 3.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 29
+          }
+         },
+         "delivery_ids": [
+          "delivery_150"
+         ],
+         "source_ids": [
+          "outcome-report_300",
+          "secondary-report_167"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.89,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_38",
+          "scope": {
+           "scope_id": "scope_65"
+          },
+          "spend_usd": 65.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.83,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_152"
+         ],
+         "source_ids": [
+          "outcome-report_304",
+          "secondary-report_169"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 35.38,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.83,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_39",
+          "scope": {
+           "scope_id": "scope_65"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.68,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_151"
+         ],
+         "source_ids": [
+          "outcome-report_302",
+          "secondary-report_168"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 37.31,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.68,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_40",
+          "scope": {
+           "scope_id": "scope_65"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 31,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.42,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 18.42,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 38
+          }
+         },
+         "delivery_ids": [
+          "delivery_149"
+         ],
+         "source_ids": [
+          "outcome-report_298",
+          "secondary-report_166"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.33,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.42,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_37",
+          "scope": {
+           "scope_id": "scope_90"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.8,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_145"
+         ],
+         "source_ids": [
+          "outcome-report_290",
+          "secondary-report_161"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 35.71,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.8,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_38",
+          "scope": {
+           "scope_id": "scope_90"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.46,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_148"
+         ],
+         "source_ids": [
+          "outcome-report_296",
+          "secondary-report_165"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 22.41,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.46,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_39",
+          "scope": {
+           "scope_id": "scope_90"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.27,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_147"
+         ],
+         "source_ids": [
+          "outcome-report_294",
+          "secondary-report_163"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-11-08"
+         ],
+         "outcomes_per_100_usd": 23.44,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.27,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_40",
+          "scope": {
+           "scope_id": "scope_90"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.29,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "trade_in_estimate_disqualification_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_146"
+         ],
+         "source_ids": [
+          "outcome-report_292",
+          "secondary-report_162"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 23.29,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.29,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_38",
+          "scope": {
+           "scope_id": "scope_118"
+          },
+          "allocation_usd": 98.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_40",
+          "scope": {
+           "scope_id": "scope_90"
+          },
+          "allocation_usd": 66.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 36.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_13341146253481350088",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_38\"}"
+      },
+      {
+       "id": "call_13341146253481349663",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_40\"}"
+      },
+      {
+       "id": "call_13341146253481349238",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_37\"}"
+      },
+      {
+       "id": "call_13341146253481352909",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_39\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_38"
+      },
+      "output": {
+       "ad_id": "ad_38",
+       "brand": "Apple",
+       "ad_source": "campaign",
+       "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+       "cta": "Shop Now",
+       "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+       "vision": {
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "description": "Based on the provided image, here is the factual report:\n\n1. **Opening Scene:** A white studio product shot showing two silver/white smartphones standing upright side-by-side, with the left phone showing its back and the right phone showing its front screen.\n2. **Product, Demo, Offer, or App UI Appearance:** The product appears immediately in the opening frame (0:00).\n3. **On-Screen Text Verbatim:** No text is present in the image.\n4. **People, Objects, Background, Framing:** Two smartphones are shown against a plain white background. The left phone displays the rear panel featuring a raised camera module housing three lenses and a flash, alongside the Apple logo centered below. The right phone displays the front screen with a dynamic island and an abstract white background graphic. Framed centrally as a single paired product showcase.\n5. **Call to Action, Price, Incentive, Place, or Market Name:** None visible in the image."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_40"
+      },
+      "output": {
+       "ad_id": "ad_40",
+       "brand": "Apple",
+       "ad_source": "campaign",
+       "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+       "cta": "Shop Now",
+       "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+       "vision": {
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "description": "Based on the provided image, here is the factual report:\n\n1. **Opening Scene:** A white studio product shot showing two silver/white smartphones standing upright side-by-side, with the left phone showing its back and the right phone showing its front screen.\n2. **Product, Demo, Offer, or App UI Appearance:** The product appears immediately in the opening frame (0:00).\n3. **On-Screen Text Verbatim:** No text is present in the image.\n4. **People, Objects, Background, Framing:** Two smartphones are shown against a plain white background. The left phone displays the rear panel featuring a raised camera module housing three lenses and a flash, alongside the Apple logo centered below. The right phone displays the front screen with a dynamic island and an abstract white background graphic. Framed centrally as a single paired product showcase.\n5. **Call to Action, Price, Incentive, Place, or Market Name:** None visible in the image.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_37"
+      },
+      "output": {
+       "ad_id": "ad_37",
+       "brand": "Apple",
+       "ad_source": "campaign",
+       "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+       "cta": "Check trade-in value",
+       "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+       "vision": {
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "description": "1. **Opening scene**: A black smartphone is shown against a plain white background, positioned vertically with both its back and front screens visible.\n\n2. **Product, demo, offer, or app UI appearance**: The product is visible immediately at 0:00.\n\n3. **On-screen text verbatim**: None visible in the image.\n\n4. **People, objects, background, framing**: \n   - **Objects**: One black smartphone shown from two angles simultaneously (back view on the left, front view with a screen graphic on the right). The back features a raised rectangular camera module with three lenses, a flash, and a sensor, along with an Apple logo centered lower down. The front shows a bezel-less display with a top cutout (\"Dynamic Island\") and a dark abstract wallpaper.\n   - **Background**: Solid white.\n   - **Framing**: Single central product render.\n\n5. **Call to action, price, incentive, place, or market name**: None visible in the image."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_39"
+      },
+      "output": {
+       "ad_id": "ad_39",
+       "brand": "Apple",
+       "ad_source": "campaign",
+       "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+       "cta": "Shop Now",
+       "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+       "vision": {
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "description": "1. **Opening scene**: A black smartphone is shown against a plain white background, positioned vertically with both its back and front screens visible.\n\n2. **Product, demo, offer, or app UI appearance**: The product is visible immediately at 0:00.\n\n3. **On-screen text verbatim**: None visible in the image.\n\n4. **People, objects, background, framing**: \n   - **Objects**: One black smartphone shown from two angles simultaneously (back view on the left, front view with a screen graphic on the right). The back features a raised rectangular camera module with three lenses, a flash, and a sensor, along with an Apple logo centered lower down. The front shows a bezel-less display with a top cutout (\"Dynamic Island\") and a dark abstract wallpaper.\n   - **Background**: Solid white.\n   - **Framing**: Single central product render.\n\n5. **Call to action, price, incentive, place, or market name**: None visible in the image.",
+        "cached": true
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17829096464277990456",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"allocation_usd\":98,\"scope\":{\"scope_id\":\"scope_118\"}},{\"ad_variant_id\":\"ad_40\",\"scope\":{\"scope_id\":\"scope_90\"},\"allocation_usd\":66}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_38",
+         "allocation_usd": 98,
+         "scope": {
+          "scope_id": "scope_118"
+         }
+        },
+        {
+         "ad_variant_id": "ad_40",
+         "scope": {
+          "scope_id": "scope_90"
+         },
+         "allocation_usd": 66
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 164.0,
+       "unallocated_budget_usd": 36.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17117285939791968350",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"Priced independently per market within budget (USD 200.0) and secondary limit (\\u003c= 12.0%). In California (scope_118, capped at USD 98.0), ad_38 achieved the best cost per outcome of $3.28 with a 5.26% disqualification rate, emphasizing upgrading and checking the trade-in estimate based on model and condition. In New York (scope_90, capped at USD 66.0), ad_40 achieved the best cost per outcome of $4.29 with a 5.56% disqualification rate, emphasizing saving on a new iPhone 18 Pro by trading in the current iPhone. A total of $164.0 was allocated, leaving $36.0 unallocated due to scope caps.\",\"creative_recommendations\":[],\"comparisons\":[],\"evidence_refs\":[{\"source_id\":\"case_09\",\"detail\":\"Case budget USD 200.0 and secondary limit trade_in_estimate_disqualification_rate \\u003c= 12.0%\"},{\"source_id\":\"scope_118\",\"detail\":\"California scope_118 cap USD 98.0 eligible 1\"},{\"source_id\":\"scope_90\",\"detail\":\"New York scope_90 cap USD 66.0 eligible 1\"},{\"detail\":\"ad_38 on scope_118 outcome report 276 cost per outcome 3.28 USD\",\"source_id\":\"outcome-report_276\"},{\"detail\":\"ad_38 on scope_118 secondary report 153 disqualification rate 5.26% confirmed meeting limit\",\"source_id\":\"secondary-report_153\"},{\"source_id\":\"outcome-report_292\",\"detail\":\"ad_40 on scope_90 outcome report 292 cost per outcome 4.29 USD\"},{\"source_id\":\"secondary-report_162\",\"detail\":\"ad_40 on scope_90 secondary report 162 disqualification rate 5.56% confirmed meeting limit\"}],\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"allocation_usd\":98,\"scope\":{\"scope_id\":\"scope_118\"}},{\"scope\":{\"scope_id\":\"scope_90\"},\"allocation_usd\":66,\"ad_variant_id\":\"ad_40\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2784,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4250,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4374,
+    "output_tokens": 84,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4057
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2308,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8105
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3230,
+    "output_tokens": 571,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8105
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_38"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_40"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_37"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_39"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_38",
+       "allocation_usd": 98,
+       "scope": {
+        "scope_id": "scope_118"
+       }
+      },
+      {
+       "ad_variant_id": "ad_40",
+       "scope": {
+        "scope_id": "scope_90"
+       },
+       "allocation_usd": 66
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:17:06",
+  "cost_usd": 0.0
+ }
+}

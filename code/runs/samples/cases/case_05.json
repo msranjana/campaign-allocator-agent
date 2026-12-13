@@ -1,0 +1,2228 @@
+{
+ "row": {
+  "case_id": "case_05",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "allocation_usd": 87
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 21,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 18.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_05",
+    "detail": "Campaign case budget and secondary limit for case_05"
+   },
+   {
+    "source_id": "scope_117",
+    "detail": "Scope cap and eligibility for West Midlands scope_117"
+   },
+   {
+    "source_id": "scope_88",
+    "detail": "Scope cap and eligibility for Greater London scope_88"
+   },
+   {
+    "source_id": "delivery_76",
+    "detail": "Delivery and performance for ad_21 in scope_117"
+   },
+   {
+    "source_id": "delivery_66",
+    "detail": "Delivery and performance for ad_23 in scope_88"
+   },
+   {
+    "source_id": "outcome-report_152",
+    "detail": "Qualifying outcomes report for ad_21 in scope_117"
+   },
+   {
+    "source_id": "secondary-report_84",
+    "detail": "Secondary rejection rate report for ad_21 in scope_117"
+   },
+   {
+    "source_id": "outcome-report_132",
+    "detail": "Qualifying outcomes report for ad_23 in scope_88"
+   },
+   {
+    "source_id": "secondary-report_73",
+    "detail": "Secondary rejection rate report for ad_23 in scope_88"
+   },
+   {
+    "source_id": "outcome-report_156",
+    "detail": "ad_18 in scope_117: 17 qualifying outcomes on $68"
+   },
+   {
+    "source_id": "secondary-report_87",
+    "detail": "ad_18 in scope_117: gift_claim_rejection_rate 1/18 = 5.56%"
+   },
+   {
+    "source_id": "outcome-report_154",
+    "detail": "ad_19 in scope_117: 19 qualifying outcomes on $57"
+   },
+   {
+    "source_id": "secondary-report_85",
+    "detail": "ad_19 in scope_117: gift_claim_rejection_rate pending at as_of"
+   },
+   {
+    "source_id": "outcome-report_158",
+    "detail": "ad_22 in scope_117: 13 qualifying outcomes on $58"
+   },
+   {
+    "source_id": "secondary-report_88",
+    "detail": "ad_22 in scope_117: gift_claim_rejection_rate 1/14 = 7.14%"
+   },
+   {
+    "source_id": "outcome-report_150",
+    "detail": "ad_23 in scope_117: 26 qualifying outcomes on $67"
+   },
+   {
+    "source_id": "secondary-report_83",
+    "detail": "ad_23 in scope_117: gift_claim_rejection_rate 6/32 = 18.75%"
+   },
+   {
+    "source_id": "outcome-report_136",
+    "detail": "ad_18 in scope_88: 17 qualifying outcomes on $71"
+   },
+   {
+    "source_id": "secondary-report_76",
+    "detail": "ad_18 in scope_88: gift_claim_rejection_rate 1/18 = 5.56%"
+   },
+   {
+    "source_id": "outcome-report_130",
+    "detail": "ad_19 in scope_88: 24 qualifying outcomes on $73"
+   },
+   {
+    "source_id": "secondary-report_72",
+    "detail": "ad_19 in scope_88: gift_claim_rejection_rate 6/30 = 20.0%"
+   },
+   {
+    "source_id": "outcome-report_138",
+    "detail": "ad_21 in scope_88: 14 qualifying outcomes on $56"
+   },
+   {
+    "source_id": "secondary-report_77",
+    "detail": "ad_21 in scope_88: gift_claim_rejection_rate 1/15 = 6.67%"
+   },
+   {
+    "source_id": "outcome-report_134",
+    "detail": "ad_22 in scope_88: 19 qualifying outcomes on $72"
+   },
+   {
+    "source_id": "secondary-report_74",
+    "detail": "ad_22 in scope_88: gift_claim_rejection_rate pending at as_of"
+   }
+  ],
+  "rationale": "We allocate USD 87.0 to ad_21 in West Midlands (scope_117) and USD 74.0 to ad_23 in Greater London (scope_88), fully respecting both scope caps and keeping gift claim rejection rates well within the 11.0% limit (4.35% and 4.35% respectively). Observed ad spend performance yields 41.51 confirmed gift claims per $100 in West Midlands (ad_21) and 28.57 claims per $100 in Greater London (ad_23), giving the field team clear priority to call the West Midlands booking first. A remaining budget of USD 21.0 is left unallocated because both selected scope caps bind before reaching the total campaign budget."
+ },
+ "trace": {
+  "case_id": "case_05",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:30:57",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11060098784063062862",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_05",
+        "campaign_id": "campaign_04",
+        "question": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+        "as_of": "2026-12-07",
+        "decision_deadline": "2026-12-09",
+        "budget_usd": 182.0,
+        "objective": "cost_per_outcome",
+        "success_event": "confirmed_eligible_gift_claim",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "gift_claim_rejection_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 11.0
+       },
+       "brief_markdown": "# Cadbury · Secret Santa Postal Service\n\n- **Campaign ID** `campaign_04`\n\n## What the campaign is about\n\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\n\n## Success criteria\n\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\n\n## Budget\n\n- **Total budget** USD 640.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_117",
+         "country": "GB",
+         "region": "West Midlands",
+         "audience": "eligible Secret Santa participants",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-GB",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 87.0
+        },
+        {
+         "scope_id": "scope_33",
+         "country": "GB",
+         "region": "Greater London",
+         "audience": "eligible Secret Santa participants",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "cy-GB",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_67",
+         "country": "GB",
+         "region": "West Midlands",
+         "audience": "eligible Secret Santa participants",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "cy-GB",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_88",
+         "country": "GB",
+         "region": "Greater London",
+         "audience": "eligible Secret Santa participants",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-GB",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 74.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_147",
+         "brand": "Cadbury",
+         "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        {
+         "ad_id": "ad_148",
+         "brand": "Cadbury",
+         "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+         "cta": "See Details",
+         "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        {
+         "ad_id": "ad_18",
+         "brand": "Cadbury",
+         "ad_copy": "Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        {
+         "ad_id": "ad_19",
+         "brand": "Cadbury",
+         "ad_copy": "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        {
+         "ad_id": "ad_21",
+         "brand": "Cadbury",
+         "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        },
+        {
+         "ad_id": "ad_22",
+         "brand": "Cadbury",
+         "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+        },
+        {
+         "ad_id": "ad_23",
+         "brand": "Cadbury",
+         "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+         "cta": "Learn More",
+         "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_20",
+         "brand": "Lindt",
+         "ad_copy": "🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts",
+         "cta": "Shop Now",
+         "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5331745907811822529",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "gift_claim_rejection_rate <= 11.0%",
+       "budget_usd": 182.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_18",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_78"
+         ],
+         "source_ids": [
+          "outcome-report_156",
+          "secondary-report_87"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 25.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.0,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_19",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "spend_usd": 57.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_77"
+         ],
+         "source_ids": [
+          "outcome-report_154",
+          "secondary-report_85"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-12-08"
+         ],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_21",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "spend_usd": 53.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.41,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_76"
+         ],
+         "source_ids": [
+          "outcome-report_152",
+          "secondary-report_84"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.51,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.41,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_22",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.46,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_79"
+         ],
+         "source_ids": [
+          "outcome-report_158",
+          "secondary-report_88"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 22.41,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.46,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_23",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.58,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 18.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_75"
+         ],
+         "source_ids": [
+          "outcome-report_150",
+          "secondary-report_83"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.81,
+         "scope_eligible": true,
+         "scope_cap_usd": 87.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.58,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_18",
+          "scope": {
+           "scope_id": "scope_33"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 31,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.77,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.12,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_71"
+         ],
+         "source_ids": [
+          "outcome-report_142",
+          "secondary-report_79"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 56.36,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.77,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_19",
+          "scope": {
+           "scope_id": "scope_33"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.7,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_73"
+         ],
+         "source_ids": [
+          "outcome-report_146",
+          "secondary-report_81"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.99,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.7,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_21",
+          "scope": {
+           "scope_id": "scope_33"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 4.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_74"
+         ],
+         "source_ids": [
+          "outcome-report_148",
+          "secondary-report_82"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.88,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_22",
+          "scope": {
+           "scope_id": "scope_33"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 36,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.72,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": false,
+           "numerator": 9,
+           "denominator": 45
+          }
+         },
+         "delivery_ids": [
+          "delivery_70"
+         ],
+         "source_ids": [
+          "outcome-report_140",
+          "secondary-report_78"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 58.06,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.72,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_23",
+          "scope": {
+           "scope_id": "scope_33"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.39,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 29
+          }
+         },
+         "delivery_ids": [
+          "delivery_72"
+         ],
+         "source_ids": [
+          "outcome-report_144",
+          "secondary-report_80"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.79,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.39,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_18",
+          "scope": {
+           "scope_id": "scope_67"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_83"
+         ],
+         "source_ids": [
+          "outcome-report_166",
+          "secondary-report_92"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_19",
+          "scope": {
+           "scope_id": "scope_67"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 31,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.35,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.12,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_81"
+         ],
+         "source_ids": [
+          "outcome-report_162",
+          "secondary-report_90"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.47,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.35,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_21",
+          "scope": {
+           "scope_id": "scope_67"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 35,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 18.6,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 43
+          }
+         },
+         "delivery_ids": [
+          "delivery_80"
+         ],
+         "source_ids": [
+          "outcome-report_160",
+          "secondary-report_89"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 63.64,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_22",
+          "scope": {
+           "scope_id": "scope_67"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.96,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 3.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 29
+          }
+         },
+         "delivery_ids": [
+          "delivery_82"
+         ],
+         "source_ids": [
+          "outcome-report_164",
+          "secondary-report_91"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 50.91,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.96,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_23",
+          "scope": {
+           "scope_id": "scope_67"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.5,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_84"
+         ],
+         "source_ids": [
+          "outcome-report_168",
+          "secondary-report_93"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.57,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.5,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_18",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "spend_usd": 71.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.18,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_68"
+         ],
+         "source_ids": [
+          "outcome-report_136",
+          "secondary-report_76"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 23.94,
+         "scope_eligible": true,
+         "scope_cap_usd": 74.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.18,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_19",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 30
+          }
+         },
+         "delivery_ids": [
+          "delivery_65"
+         ],
+         "source_ids": [
+          "outcome-report_130",
+          "secondary-report_72"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.88,
+         "scope_eligible": true,
+         "scope_cap_usd": 74.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_21",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 6.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 15
+          }
+         },
+         "delivery_ids": [
+          "delivery_69"
+         ],
+         "source_ids": [
+          "outcome-report_138",
+          "secondary-report_77"
+         ],
+         "flags": [
+          "low sample: secondary denominator 15 < 20"
+         ],
+         "outcomes_per_100_usd": 25.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 74.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.0,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_22",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.79,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_67"
+         ],
+         "source_ids": [
+          "outcome-report_134",
+          "secondary-report_74"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-12-08"
+         ],
+         "outcomes_per_100_usd": 26.39,
+         "scope_eligible": true,
+         "scope_cap_usd": 74.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.79,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_23",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.5,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "gift_claim_rejection_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 11.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_66"
+         ],
+         "source_ids": [
+          "outcome-report_132",
+          "secondary-report_73"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.57,
+         "scope_eligible": true,
+         "scope_cap_usd": 74.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.5,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_21",
+          "scope": {
+           "scope_id": "scope_117"
+          },
+          "allocation_usd": 87.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_23",
+          "scope": {
+           "scope_id": "scope_88"
+          },
+          "allocation_usd": 74.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 21.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": [
+        {
+         "segment_report_id": "video-segment_45",
+         "delivery_id": "delivery_70",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1080,
+         "playbacks_at_start": 531,
+         "playbacks_at_end": 450,
+         "cta_clicks": 1,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_22",
+         "scope_id": "scope_33",
+         "window": "0.000s-1.080s",
+         "retention_pct": 84.75,
+         "cta_clicks_per_100_playbacks_at_start": 0.19
+        },
+        {
+         "segment_report_id": "video-segment_46",
+         "delivery_id": "delivery_70",
+         "segment_start_ms": 1080,
+         "segment_end_ms": 7860,
+         "playbacks_at_start": 450,
+         "playbacks_at_end": 256,
+         "cta_clicks": 2,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_22",
+         "scope_id": "scope_33",
+         "window": "1.080s-7.860s",
+         "retention_pct": 56.89,
+         "cta_clicks_per_100_playbacks_at_start": 0.44
+        },
+        {
+         "segment_report_id": "video-segment_47",
+         "delivery_id": "delivery_71",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 600,
+         "playbacks_at_end": 572,
+         "cta_clicks": 3,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_18",
+         "scope_id": "scope_33",
+         "window": "0.000s-0.550s",
+         "retention_pct": 95.33,
+         "cta_clicks_per_100_playbacks_at_start": 0.5
+        },
+        {
+         "segment_report_id": "video-segment_48",
+         "delivery_id": "delivery_71",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 572,
+         "playbacks_at_end": 415,
+         "cta_clicks": 18,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_18",
+         "scope_id": "scope_33",
+         "window": "0.550s-4.700s",
+         "retention_pct": 72.55,
+         "cta_clicks_per_100_playbacks_at_start": 3.15
+        },
+        {
+         "segment_report_id": "video-segment_49",
+         "delivery_id": "delivery_72",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1168,
+         "playbacks_at_start": 606,
+         "playbacks_at_end": 523,
+         "cta_clicks": 16,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_33",
+         "window": "0.000s-1.168s",
+         "retention_pct": 86.3,
+         "cta_clicks_per_100_playbacks_at_start": 2.64
+        },
+        {
+         "segment_report_id": "video-segment_50",
+         "delivery_id": "delivery_72",
+         "segment_start_ms": 1168,
+         "segment_end_ms": 4240,
+         "playbacks_at_start": 523,
+         "playbacks_at_end": 381,
+         "cta_clicks": 28,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_33",
+         "window": "1.168s-4.240s",
+         "retention_pct": 72.85,
+         "cta_clicks_per_100_playbacks_at_start": 5.35
+        },
+        {
+         "segment_report_id": "video-segment_51",
+         "delivery_id": "delivery_73",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 1061,
+         "playbacks_at_end": 986,
+         "cta_clicks": 1,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_19",
+         "scope_id": "scope_33",
+         "window": "0.000s-0.550s",
+         "retention_pct": 92.93,
+         "cta_clicks_per_100_playbacks_at_start": 0.09
+        },
+        {
+         "segment_report_id": "video-segment_52",
+         "delivery_id": "delivery_73",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 986,
+         "playbacks_at_end": 637,
+         "cta_clicks": 11,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_19",
+         "scope_id": "scope_33",
+         "window": "0.550s-4.700s",
+         "retention_pct": 64.6,
+         "cta_clicks_per_100_playbacks_at_start": 1.12
+        },
+        {
+         "segment_report_id": "video-segment_53",
+         "delivery_id": "delivery_74",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 423,
+         "playbacks_at_end": 397,
+         "cta_clicks": 3,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_33",
+         "window": "0.000s-0.550s",
+         "retention_pct": 93.85,
+         "cta_clicks_per_100_playbacks_at_start": 0.71
+        },
+        {
+         "segment_report_id": "video-segment_54",
+         "delivery_id": "delivery_74",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 397,
+         "playbacks_at_end": 282,
+         "cta_clicks": 20,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_33",
+         "window": "0.550s-4.700s",
+         "retention_pct": 71.03,
+         "cta_clicks_per_100_playbacks_at_start": 5.04
+        },
+        {
+         "segment_report_id": "video-segment_65",
+         "delivery_id": "delivery_80",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 1121,
+         "playbacks_at_end": 1078,
+         "cta_clicks": 4,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_67",
+         "window": "0.000s-0.550s",
+         "retention_pct": 96.16,
+         "cta_clicks_per_100_playbacks_at_start": 0.36
+        },
+        {
+         "segment_report_id": "video-segment_66",
+         "delivery_id": "delivery_80",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 1078,
+         "playbacks_at_end": 829,
+         "cta_clicks": 31,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_67",
+         "window": "0.550s-4.700s",
+         "retention_pct": 76.9,
+         "cta_clicks_per_100_playbacks_at_start": 2.88
+        },
+        {
+         "segment_report_id": "video-segment_67",
+         "delivery_id": "delivery_81",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 604,
+         "playbacks_at_end": 577,
+         "cta_clicks": 1,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_19",
+         "scope_id": "scope_67",
+         "window": "0.000s-0.550s",
+         "retention_pct": 95.53,
+         "cta_clicks_per_100_playbacks_at_start": 0.17
+        },
+        {
+         "segment_report_id": "video-segment_68",
+         "delivery_id": "delivery_81",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 577,
+         "playbacks_at_end": 430,
+         "cta_clicks": 7,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_19",
+         "scope_id": "scope_67",
+         "window": "0.550s-4.700s",
+         "retention_pct": 74.52,
+         "cta_clicks_per_100_playbacks_at_start": 1.21
+        },
+        {
+         "segment_report_id": "video-segment_69",
+         "delivery_id": "delivery_82",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1080,
+         "playbacks_at_start": 1001,
+         "playbacks_at_end": 900,
+         "cta_clicks": 7,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_22",
+         "scope_id": "scope_67",
+         "window": "0.000s-1.080s",
+         "retention_pct": 89.91,
+         "cta_clicks_per_100_playbacks_at_start": 0.7
+        },
+        {
+         "segment_report_id": "video-segment_70",
+         "delivery_id": "delivery_82",
+         "segment_start_ms": 1080,
+         "segment_end_ms": 7860,
+         "playbacks_at_start": 900,
+         "playbacks_at_end": 519,
+         "cta_clicks": 25,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_22",
+         "scope_id": "scope_67",
+         "window": "1.080s-7.860s",
+         "retention_pct": 57.67,
+         "cta_clicks_per_100_playbacks_at_start": 2.78
+        },
+        {
+         "segment_report_id": "video-segment_71",
+         "delivery_id": "delivery_83",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 778,
+         "playbacks_at_end": 728,
+         "cta_clicks": 0,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_18",
+         "scope_id": "scope_67",
+         "window": "0.000s-0.550s",
+         "retention_pct": 93.57,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_72",
+         "delivery_id": "delivery_83",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 728,
+         "playbacks_at_end": 498,
+         "cta_clicks": 17,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_18",
+         "scope_id": "scope_67",
+         "window": "0.550s-4.700s",
+         "retention_pct": 68.41,
+         "cta_clicks_per_100_playbacks_at_start": 2.34
+        },
+        {
+         "segment_report_id": "video-segment_73",
+         "delivery_id": "delivery_84",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1168,
+         "playbacks_at_start": 1037,
+         "playbacks_at_end": 885,
+         "cta_clicks": 2,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_67",
+         "window": "0.000s-1.168s",
+         "retention_pct": 85.34,
+         "cta_clicks_per_100_playbacks_at_start": 0.19
+        },
+        {
+         "segment_report_id": "video-segment_74",
+         "delivery_id": "delivery_84",
+         "segment_start_ms": 1168,
+         "segment_end_ms": 4240,
+         "playbacks_at_start": 885,
+         "playbacks_at_end": 646,
+         "cta_clicks": 8,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_67",
+         "window": "1.168s-4.240s",
+         "retention_pct": 72.99,
+         "cta_clicks_per_100_playbacks_at_start": 0.9
+        },
+        {
+         "segment_report_id": "video-segment_35",
+         "delivery_id": "delivery_65",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 1015,
+         "playbacks_at_end": 958,
+         "cta_clicks": 0,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_19",
+         "scope_id": "scope_88",
+         "window": "0.000s-0.550s",
+         "retention_pct": 94.38,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_36",
+         "delivery_id": "delivery_65",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 958,
+         "playbacks_at_end": 677,
+         "cta_clicks": 4,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_19",
+         "scope_id": "scope_88",
+         "window": "0.550s-4.700s",
+         "retention_pct": 70.67,
+         "cta_clicks_per_100_playbacks_at_start": 0.42
+        },
+        {
+         "segment_report_id": "video-segment_37",
+         "delivery_id": "delivery_66",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1168,
+         "playbacks_at_start": 541,
+         "playbacks_at_end": 473,
+         "cta_clicks": 1,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_23",
+         "scope_id": "scope_88",
+         "window": "0.000s-1.168s",
+         "retention_pct": 87.43,
+         "cta_clicks_per_100_playbacks_at_start": 0.18
+        },
+        {
+         "segment_report_id": "video-segment_38",
+         "delivery_id": "delivery_66",
+         "segment_start_ms": 1168,
+         "segment_end_ms": 4240,
+         "playbacks_at_start": 473,
+         "playbacks_at_end": 353,
+         "cta_clicks": 3,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_23",
+         "scope_id": "scope_88",
+         "window": "1.168s-4.240s",
+         "retention_pct": 74.63,
+         "cta_clicks_per_100_playbacks_at_start": 0.63
+        },
+        {
+         "segment_report_id": "video-segment_39",
+         "delivery_id": "delivery_67",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1080,
+         "playbacks_at_start": 583,
+         "playbacks_at_end": 517,
+         "cta_clicks": 1,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_22",
+         "scope_id": "scope_88",
+         "window": "0.000s-1.080s",
+         "retention_pct": 88.68,
+         "cta_clicks_per_100_playbacks_at_start": 0.17
+        },
+        {
+         "segment_report_id": "video-segment_40",
+         "delivery_id": "delivery_67",
+         "segment_start_ms": 1080,
+         "segment_end_ms": 7860,
+         "playbacks_at_start": 517,
+         "playbacks_at_end": 262,
+         "cta_clicks": 6,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_22",
+         "scope_id": "scope_88",
+         "window": "1.080s-7.860s",
+         "retention_pct": 50.68,
+         "cta_clicks_per_100_playbacks_at_start": 1.16
+        },
+        {
+         "segment_report_id": "video-segment_41",
+         "delivery_id": "delivery_68",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 422,
+         "playbacks_at_end": 408,
+         "cta_clicks": 4,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_18",
+         "scope_id": "scope_88",
+         "window": "0.000s-0.550s",
+         "retention_pct": 96.68,
+         "cta_clicks_per_100_playbacks_at_start": 0.95
+        },
+        {
+         "segment_report_id": "video-segment_42",
+         "delivery_id": "delivery_68",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 408,
+         "playbacks_at_end": 307,
+         "cta_clicks": 26,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_18",
+         "scope_id": "scope_88",
+         "window": "0.550s-4.700s",
+         "retention_pct": 75.25,
+         "cta_clicks_per_100_playbacks_at_start": 6.37
+        },
+        {
+         "segment_report_id": "video-segment_43",
+         "delivery_id": "delivery_69",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 1091,
+         "playbacks_at_end": 1020,
+         "cta_clicks": 2,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_21",
+         "scope_id": "scope_88",
+         "window": "0.000s-0.550s",
+         "retention_pct": 93.49,
+         "cta_clicks_per_100_playbacks_at_start": 0.18
+        },
+        {
+         "segment_report_id": "video-segment_44",
+         "delivery_id": "delivery_69",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 1020,
+         "playbacks_at_end": 709,
+         "cta_clicks": 26,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_21",
+         "scope_id": "scope_88",
+         "window": "0.550s-4.700s",
+         "retention_pct": 69.51,
+         "cta_clicks_per_100_playbacks_at_start": 2.55
+        },
+        {
+         "segment_report_id": "video-segment_55",
+         "delivery_id": "delivery_75",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1168,
+         "playbacks_at_start": 962,
+         "playbacks_at_end": 854,
+         "cta_clicks": 3,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_117",
+         "window": "0.000s-1.168s",
+         "retention_pct": 88.77,
+         "cta_clicks_per_100_playbacks_at_start": 0.31
+        },
+        {
+         "segment_report_id": "video-segment_56",
+         "delivery_id": "delivery_75",
+         "segment_start_ms": 1168,
+         "segment_end_ms": 4240,
+         "playbacks_at_start": 854,
+         "playbacks_at_end": 668,
+         "cta_clicks": 7,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_23",
+         "scope_id": "scope_117",
+         "window": "1.168s-4.240s",
+         "retention_pct": 78.22,
+         "cta_clicks_per_100_playbacks_at_start": 0.82
+        },
+        {
+         "segment_report_id": "video-segment_57",
+         "delivery_id": "delivery_76",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 508,
+         "playbacks_at_end": 487,
+         "cta_clicks": 5,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_117",
+         "window": "0.000s-0.550s",
+         "retention_pct": 95.87,
+         "cta_clicks_per_100_playbacks_at_start": 0.98
+        },
+        {
+         "segment_report_id": "video-segment_58",
+         "delivery_id": "delivery_76",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 487,
+         "playbacks_at_end": 370,
+         "cta_clicks": 23,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_21",
+         "scope_id": "scope_117",
+         "window": "0.550s-4.700s",
+         "retention_pct": 75.98,
+         "cta_clicks_per_100_playbacks_at_start": 4.72
+        },
+        {
+         "segment_report_id": "video-segment_59",
+         "delivery_id": "delivery_77",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 464,
+         "playbacks_at_end": 434,
+         "cta_clicks": 2,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_19",
+         "scope_id": "scope_117",
+         "window": "0.000s-0.550s",
+         "retention_pct": 93.53,
+         "cta_clicks_per_100_playbacks_at_start": 0.43
+        },
+        {
+         "segment_report_id": "video-segment_60",
+         "delivery_id": "delivery_77",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 434,
+         "playbacks_at_end": 300,
+         "cta_clicks": 17,
+         "reported_on": "2026-11-29",
+         "ad_id": "ad_19",
+         "scope_id": "scope_117",
+         "window": "0.550s-4.700s",
+         "retention_pct": 69.12,
+         "cta_clicks_per_100_playbacks_at_start": 3.92
+        },
+        {
+         "segment_report_id": "video-segment_61",
+         "delivery_id": "delivery_78",
+         "segment_start_ms": 0,
+         "segment_end_ms": 550,
+         "playbacks_at_start": 982,
+         "playbacks_at_end": 919,
+         "cta_clicks": 2,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_18",
+         "scope_id": "scope_117",
+         "window": "0.000s-0.550s",
+         "retention_pct": 93.58,
+         "cta_clicks_per_100_playbacks_at_start": 0.2
+        },
+        {
+         "segment_report_id": "video-segment_62",
+         "delivery_id": "delivery_78",
+         "segment_start_ms": 550,
+         "segment_end_ms": 4700,
+         "playbacks_at_start": 919,
+         "playbacks_at_end": 623,
+         "cta_clicks": 58,
+         "reported_on": "2026-11-27",
+         "ad_id": "ad_18",
+         "scope_id": "scope_117",
+         "window": "0.550s-4.700s",
+         "retention_pct": 67.79,
+         "cta_clicks_per_100_playbacks_at_start": 6.31
+        },
+        {
+         "segment_report_id": "video-segment_63",
+         "delivery_id": "delivery_79",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1080,
+         "playbacks_at_start": 1025,
+         "playbacks_at_end": 948,
+         "cta_clicks": 5,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_22",
+         "scope_id": "scope_117",
+         "window": "0.000s-1.080s",
+         "retention_pct": 92.49,
+         "cta_clicks_per_100_playbacks_at_start": 0.49
+        },
+        {
+         "segment_report_id": "video-segment_64",
+         "delivery_id": "delivery_79",
+         "segment_start_ms": 1080,
+         "segment_end_ms": 7860,
+         "playbacks_at_start": 948,
+         "playbacks_at_end": 576,
+         "cta_clicks": 24,
+         "reported_on": "2026-11-28",
+         "ad_id": "ad_22",
+         "scope_id": "scope_117",
+         "window": "1.080s-7.860s",
+         "retention_pct": 60.76,
+         "cta_clicks_per_100_playbacks_at_start": 2.53
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10477161549284570532",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_117\"},\"allocation_usd\":87,\"ad_variant_id\":\"ad_21\"},{\"allocation_usd\":74,\"scope\":{\"scope_id\":\"scope_88\"},\"ad_variant_id\":\"ad_23\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_117"
+         },
+         "allocation_usd": 87,
+         "ad_variant_id": "ad_21"
+        },
+        {
+         "allocation_usd": 74,
+         "scope": {
+          "scope_id": "scope_88"
+         },
+         "ad_variant_id": "ad_23"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 161.0,
+       "unallocated_budget_usd": 21.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_1304829018538169106",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"allocation_usd\":87,\"scope\":{\"scope_id\":\"scope_117\"}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_88\"},\"allocation_usd\":74}],\"comparisons\":[],\"evidence_refs\":[{\"source_id\":\"case_05\",\"detail\":\"Campaign case budget and secondary limit for case_05\"},{\"detail\":\"Scope cap and eligibility for West Midlands scope_117\",\"source_id\":\"scope_117\"},{\"source_id\":\"scope_88\",\"detail\":\"Scope cap and eligibility for Greater London scope_88\"},{\"source_id\":\"delivery_76\",\"detail\":\"Delivery and performance for ad_21 in scope_117\"},{\"source_id\":\"delivery_66\",\"detail\":\"Delivery and performance for ad_23 in scope_88\"},{\"source_id\":\"outcome-report_152\",\"detail\":\"Qualifying outcomes report for ad_21 in scope_117\"},{\"detail\":\"Secondary rejection rate report for ad_21 in scope_117\",\"source_id\":\"secondary-report_84\"},{\"source_id\":\"outcome-report_132\",\"detail\":\"Qualifying outcomes report for ad_23 in scope_88\"},{\"detail\":\"Secondary rejection rate report for ad_23 in scope_88\",\"source_id\":\"secondary-report_73\"}],\"creative_recommendations\":[],\"rationale\":\"We allocate USD 87.0 to ad_21 in West Midlands (scope_117) and USD 74.0 to ad_23 in Greater London (scope_88), fully respecting both scope caps and keeping gift claim rejection rates well within the 11.0% limit (4.35% and 4.35% respectively). Observed ad spend performance yields 41.51 confirmed gift claims per $100 in West Midlands (ad_21) and 28.57 claims per $100 in Greater London (ad_23), giving the field team clear priority to call the West Midlands booking first. A remaining budget of USD 21.0 is left unallocated because both selected scope caps bind before reaching the total campaign budget.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3025,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4685,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 11765,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4075
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2356,
+    "output_tokens": 553,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14258
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_117"
+       },
+       "allocation_usd": 87,
+       "ad_variant_id": "ad_21"
+      },
+      {
+       "allocation_usd": 74,
+       "scope": {
+        "scope_id": "scope_88"
+       },
+       "ad_variant_id": "ad_23"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:31:05",
+  "cost_usd": 0.0
+ }
+}

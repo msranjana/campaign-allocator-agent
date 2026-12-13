@@ -1,0 +1,1633 @@
+{
+ "row": {
+  "case_id": "case_07",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "allocation_usd": 65
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "allocation_usd": 78
+   }
+  ],
+  "unallocated_budget_usd": 57,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 16.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_07",
+    "detail": "case_07 budget and secondary limit"
+   },
+   {
+    "source_id": "scope_92",
+    "detail": "scope_92 eligibility and cap"
+   },
+   {
+    "source_id": "scope_48",
+    "detail": "scope_48 eligibility and cap"
+   },
+   {
+    "source_id": "outcome-report_204",
+    "detail": "ad_31 outcome report in scope_92"
+   },
+   {
+    "source_id": "secondary-report_113",
+    "detail": "ad_31 secondary report in scope_92"
+   },
+   {
+    "source_id": "outcome-report_220",
+    "detail": "ad_28 outcome report in scope_48"
+   },
+   {
+    "source_id": "secondary-report_122",
+    "detail": "ad_28 secondary report in scope_48"
+   },
+   {
+    "source_id": "outcome-report_218",
+    "detail": "ad_29 in scope_48: 14 qualifying outcomes on $73"
+   },
+   {
+    "source_id": "secondary-report_121",
+    "detail": "ad_29 in scope_48: port_completion_failure_rate 3/17 = 17.65%"
+   },
+   {
+    "source_id": "outcome-report_224",
+    "detail": "ad_30 in scope_48: 5 qualifying outcomes on $62"
+   },
+   {
+    "source_id": "secondary-report_125",
+    "detail": "ad_30 in scope_48: port_completion_failure_rate 1/6 = 16.67%"
+   },
+   {
+    "source_id": "outcome-report_222",
+    "detail": "ad_31 in scope_48: 10 qualifying outcomes on $70"
+   },
+   {
+    "source_id": "secondary-report_123",
+    "detail": "ad_31 in scope_48: port_completion_failure_rate pending at as_of"
+   },
+   {
+    "source_id": "outcome-report_202",
+    "detail": "ad_28 in scope_92: 14 qualifying outcomes on $66"
+   },
+   {
+    "source_id": "secondary-report_112",
+    "detail": "ad_28 in scope_92: port_completion_failure_rate 3/17 = 17.65%"
+   },
+   {
+    "source_id": "outcome-report_206",
+    "detail": "ad_29 in scope_92: 8 qualifying outcomes on $73"
+   },
+   {
+    "source_id": "secondary-report_114",
+    "detail": "ad_29 in scope_92: port_completion_failure_rate pending at as_of"
+   },
+   {
+    "source_id": "outcome-report_208",
+    "detail": "ad_30 in scope_92: 7 qualifying outcomes on $69"
+   },
+   {
+    "source_id": "secondary-report_116",
+    "detail": "ad_30 in scope_92: port_completion_failure_rate 1/8 = 12.5%"
+   }
+  ],
+  "rationale": "The plan optimizes cost_per_outcome by funding ad_31 in Dallas–Fort Worth (scope_92, allocated $65.00 up to its scope cap) and ad_28 in Houston (scope_48, allocated $78.00 up to its scope cap), totaling $143.00 within the $200.00 budget. The remaining $57.00 is left unallocated due to scope caps and other variants failing or pending secondary limits. For billing, the combined historical household count across booked ads is 26 qualifying households, and the transfer failure rate across their reviewed cohorts is 7.14% (2 failures out of 28 reviewed ports). Pending variants settling on 2026-03-11 would not change today's allocations."
+ },
+ "trace": {
+  "case_id": "case_07",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:31:15",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11542119370485233235",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_07",
+        "campaign_id": "campaign_06",
+        "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+        "as_of": "2026-03-10",
+        "decision_deadline": "2026-03-14",
+        "budget_usd": 200.0,
+        "objective": "cost_per_outcome",
+        "success_event": "four_distinct_lines_active_and_ports_complete",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "port_completion_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 14.0
+       },
+       "brief_markdown": "# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_31",
+         "country": "US",
+         "region": "Dallas–Fort Worth",
+         "audience": "eligible four-line households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18–24",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_48",
+         "country": "US",
+         "region": "Houston",
+         "audience": "eligible four-line households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 78.0
+        },
+        {
+         "scope_id": "scope_52",
+         "country": "US",
+         "region": "Houston",
+         "audience": "eligible four-line households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18–24",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_92",
+         "country": "US",
+         "region": "Dallas–Fort Worth",
+         "audience": "eligible four-line households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 65.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_151",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_152",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_196",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_197",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_28",
+         "brand": "AT&T",
+         "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_29",
+         "brand": "AT&T",
+         "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_30",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_31",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9709443575275045807",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "port_completion_failure_rate <= 14.0%",
+       "budget_usd": 200.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_31"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.29,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_108"
+         ],
+         "source_ids": [
+          "outcome-report_216",
+          "secondary-report_120"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 30.36,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.29,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_31"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.24,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_106"
+         ],
+         "source_ids": [
+          "outcome-report_212",
+          "secondary-report_118"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.88,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.24,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_30",
+          "scope": {
+           "scope_id": "scope_31"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.95,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 5.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_107"
+         ],
+         "source_ids": [
+          "outcome-report_214",
+          "secondary-report_119"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.93,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.95,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_31",
+          "scope": {
+           "scope_id": "scope_31"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.08,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 19.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 31
+          }
+         },
+         "delivery_ids": [
+          "delivery_105"
+         ],
+         "source_ids": [
+          "outcome-report_210",
+          "secondary-report_117"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 48.08,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.08,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_48"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.62,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_110"
+         ],
+         "source_ids": [
+          "outcome-report_220",
+          "secondary-report_122"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 17.81,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.62,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_48"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.21,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 17.65,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": false,
+           "numerator": 3,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_109"
+         ],
+         "source_ids": [
+          "outcome-report_218",
+          "secondary-report_121"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 19.18,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.21,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_30",
+          "scope": {
+           "scope_id": "scope_48"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 5,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 12.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 16.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 6
+          }
+         },
+         "delivery_ids": [
+          "delivery_112"
+         ],
+         "source_ids": [
+          "outcome-report_224",
+          "secondary-report_125"
+         ],
+         "flags": [
+          "low sample: secondary denominator 6 < 20",
+          "low sample: 5 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 8.06,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 12.4,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_31",
+          "scope": {
+           "scope_id": "scope_48"
+          },
+          "spend_usd": 70.0,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_111"
+         ],
+         "source_ids": [
+          "outcome-report_222",
+          "secondary-report_123"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-03-11"
+         ],
+         "outcomes_per_100_usd": 14.29,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_52"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.48,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 19.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 31
+          }
+         },
+         "delivery_ids": [
+          "delivery_113"
+         ],
+         "source_ids": [
+          "outcome-report_226",
+          "secondary-report_126"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 40.32,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.48,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_52"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.81,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_114"
+         ],
+         "source_ids": [
+          "outcome-report_228",
+          "secondary-report_127"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 35.59,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.81,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_30",
+          "scope": {
+           "scope_id": "scope_52"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.28,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 5.26,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 19
+          }
+         },
+         "delivery_ids": [
+          "delivery_115"
+         ],
+         "source_ids": [
+          "outcome-report_230",
+          "secondary-report_128"
+         ],
+         "flags": [
+          "low sample: secondary denominator 19 < 20"
+         ],
+         "outcomes_per_100_usd": 30.51,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.28,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_31",
+          "scope": {
+           "scope_id": "scope_52"
+          },
+          "spend_usd": 50.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 6.25,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_116"
+         ],
+         "source_ids": [
+          "outcome-report_232",
+          "secondary-report_129"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_100_usd": 30.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_92"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.71,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 17.65,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": false,
+           "numerator": 3,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_101"
+         ],
+         "source_ids": [
+          "outcome-report_202",
+          "secondary-report_112"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 21.21,
+         "scope_eligible": true,
+         "scope_cap_usd": 65.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.71,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_92"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 8,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 9.12,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_103"
+         ],
+         "source_ids": [
+          "outcome-report_206",
+          "secondary-report_114"
+         ],
+         "flags": [
+          "low sample: 8 outcomes < 10"
+         ],
+         "secondary_settles_on": [
+          "2026-03-11"
+         ],
+         "outcomes_per_100_usd": 10.96,
+         "scope_eligible": true,
+         "scope_cap_usd": 65.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 9.12,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_30",
+          "scope": {
+           "scope_id": "scope_92"
+          },
+          "spend_usd": 69.0,
+          "qualifying_outcomes": 7,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 9.86,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 12.5,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 8
+          }
+         },
+         "delivery_ids": [
+          "delivery_104"
+         ],
+         "source_ids": [
+          "outcome-report_208",
+          "secondary-report_116"
+         ],
+         "flags": [
+          "low sample: secondary denominator 8 < 20",
+          "low sample: 7 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 10.14,
+         "scope_eligible": true,
+         "scope_cap_usd": 65.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 9.86,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_31",
+          "scope": {
+           "scope_id": "scope_92"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.08,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "port_completion_failure_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 14.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_102"
+         ],
+         "source_ids": [
+          "outcome-report_204",
+          "secondary-report_113"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 19.7,
+         "scope_eligible": true,
+         "scope_cap_usd": 65.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.08,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_31",
+          "scope": {
+           "scope_id": "scope_92"
+          },
+          "allocation_usd": 65.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_48"
+          },
+          "allocation_usd": 78.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 57.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": [
+        {
+         "segment_report_id": "video-segment_79",
+         "delivery_id": "delivery_106",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 840,
+         "playbacks_at_end": 763,
+         "cta_clicks": 18,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_29",
+         "scope_id": "scope_31",
+         "window": "0.000s-1.267s",
+         "retention_pct": 90.83,
+         "cta_clicks_per_100_playbacks_at_start": 2.14
+        },
+        {
+         "segment_report_id": "video-segment_80",
+         "delivery_id": "delivery_106",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 763,
+         "playbacks_at_end": 639,
+         "cta_clicks": 46,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_29",
+         "scope_id": "scope_31",
+         "window": "1.267s-4.133s",
+         "retention_pct": 83.75,
+         "cta_clicks_per_100_playbacks_at_start": 6.03
+        },
+        {
+         "segment_report_id": "video-segment_81",
+         "delivery_id": "delivery_107",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 484,
+         "playbacks_at_end": 429,
+         "cta_clicks": 6,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_30",
+         "scope_id": "scope_31",
+         "window": "0.000s-1.267s",
+         "retention_pct": 88.64,
+         "cta_clicks_per_100_playbacks_at_start": 1.24
+        },
+        {
+         "segment_report_id": "video-segment_82",
+         "delivery_id": "delivery_107",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 429,
+         "playbacks_at_end": 342,
+         "cta_clicks": 15,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_30",
+         "scope_id": "scope_31",
+         "window": "1.267s-4.133s",
+         "retention_pct": 79.72,
+         "cta_clicks_per_100_playbacks_at_start": 3.5
+        },
+        {
+         "segment_report_id": "video-segment_83",
+         "delivery_id": "delivery_109",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 1004,
+         "playbacks_at_end": 916,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-04",
+         "ad_id": "ad_29",
+         "scope_id": "scope_48",
+         "window": "0.000s-1.267s",
+         "retention_pct": 91.24,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_84",
+         "delivery_id": "delivery_109",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 916,
+         "playbacks_at_end": 746,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-04",
+         "ad_id": "ad_29",
+         "scope_id": "scope_48",
+         "window": "1.267s-4.133s",
+         "retention_pct": 81.44,
+         "cta_clicks_per_100_playbacks_at_start": 0.22
+        },
+        {
+         "segment_report_id": "video-segment_85",
+         "delivery_id": "delivery_112",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 1056,
+         "playbacks_at_end": 965,
+         "cta_clicks": 4,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_30",
+         "scope_id": "scope_48",
+         "window": "0.000s-1.267s",
+         "retention_pct": 91.38,
+         "cta_clicks_per_100_playbacks_at_start": 0.38
+        },
+        {
+         "segment_report_id": "video-segment_86",
+         "delivery_id": "delivery_112",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 965,
+         "playbacks_at_end": 780,
+         "cta_clicks": 12,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_30",
+         "scope_id": "scope_48",
+         "window": "1.267s-4.133s",
+         "retention_pct": 80.83,
+         "cta_clicks_per_100_playbacks_at_start": 1.24
+        },
+        {
+         "segment_report_id": "video-segment_87",
+         "delivery_id": "delivery_114",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 1073,
+         "playbacks_at_end": 998,
+         "cta_clicks": 1,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_29",
+         "scope_id": "scope_52",
+         "window": "0.000s-1.267s",
+         "retention_pct": 93.01,
+         "cta_clicks_per_100_playbacks_at_start": 0.09
+        },
+        {
+         "segment_report_id": "video-segment_88",
+         "delivery_id": "delivery_114",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 998,
+         "playbacks_at_end": 829,
+         "cta_clicks": 7,
+         "reported_on": "2026-03-05",
+         "ad_id": "ad_29",
+         "scope_id": "scope_52",
+         "window": "1.267s-4.133s",
+         "retention_pct": 83.07,
+         "cta_clicks_per_100_playbacks_at_start": 0.7
+        },
+        {
+         "segment_report_id": "video-segment_89",
+         "delivery_id": "delivery_115",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 1115,
+         "playbacks_at_end": 965,
+         "cta_clicks": 1,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_30",
+         "scope_id": "scope_52",
+         "window": "0.000s-1.267s",
+         "retention_pct": 86.55,
+         "cta_clicks_per_100_playbacks_at_start": 0.09
+        },
+        {
+         "segment_report_id": "video-segment_90",
+         "delivery_id": "delivery_115",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 965,
+         "playbacks_at_end": 722,
+         "cta_clicks": 3,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_30",
+         "scope_id": "scope_52",
+         "window": "1.267s-4.133s",
+         "retention_pct": 74.82,
+         "cta_clicks_per_100_playbacks_at_start": 0.31
+        },
+        {
+         "segment_report_id": "video-segment_75",
+         "delivery_id": "delivery_103",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 591,
+         "playbacks_at_end": 520,
+         "cta_clicks": 12,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_29",
+         "scope_id": "scope_92",
+         "window": "0.000s-1.267s",
+         "retention_pct": 87.99,
+         "cta_clicks_per_100_playbacks_at_start": 2.03
+        },
+        {
+         "segment_report_id": "video-segment_76",
+         "delivery_id": "delivery_103",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 520,
+         "playbacks_at_end": 406,
+         "cta_clicks": 23,
+         "reported_on": "2026-03-06",
+         "ad_id": "ad_29",
+         "scope_id": "scope_92",
+         "window": "1.267s-4.133s",
+         "retention_pct": 78.08,
+         "cta_clicks_per_100_playbacks_at_start": 4.42
+        },
+        {
+         "segment_report_id": "video-segment_77",
+         "delivery_id": "delivery_104",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1267,
+         "playbacks_at_start": 871,
+         "playbacks_at_end": 800,
+         "cta_clicks": 3,
+         "reported_on": "2026-03-04",
+         "ad_id": "ad_30",
+         "scope_id": "scope_92",
+         "window": "0.000s-1.267s",
+         "retention_pct": 91.85,
+         "cta_clicks_per_100_playbacks_at_start": 0.34
+        },
+        {
+         "segment_report_id": "video-segment_78",
+         "delivery_id": "delivery_104",
+         "segment_start_ms": 1267,
+         "segment_end_ms": 4133,
+         "playbacks_at_start": 800,
+         "playbacks_at_end": 643,
+         "cta_clicks": 14,
+         "reported_on": "2026-03-04",
+         "ad_id": "ad_30",
+         "scope_id": "scope_92",
+         "window": "1.267s-4.133s",
+         "retention_pct": 80.38,
+         "cta_clicks_per_100_playbacks_at_start": 1.75
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17235284584908295863",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":65,\"scope\":{\"scope_id\":\"scope_92\"},\"ad_variant_id\":\"ad_31\"},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_48\"},\"allocation_usd\":78}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 65,
+         "scope": {
+          "scope_id": "scope_92"
+         },
+         "ad_variant_id": "ad_31"
+        },
+        {
+         "ad_variant_id": "ad_28",
+         "scope": {
+          "scope_id": "scope_48"
+         },
+         "allocation_usd": 78
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 143.0,
+       "unallocated_budget_usd": 57.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17355308763488163692",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"The plan optimizes cost_per_outcome by funding ad_31 in Dallas–Fort Worth (scope_92, allocated $65.00 up to its scope cap) and ad_28 in Houston (scope_48, allocated $78.00 up to its scope cap), totaling $143.00 within the $200.00 budget. The remaining $57.00 is left unallocated due to scope caps and other variants failing or pending secondary limits. For billing, the combined historical household count across booked ads is 26 qualifying households, and the transfer failure rate across their reviewed cohorts is 7.14% (2 failures out of 28 reviewed ports). Pending variants settling on 2026-03-11 would not change today's allocations.\",\"allocations\":[{\"ad_variant_id\":\"ad_31\",\"allocation_usd\":65,\"scope\":{\"scope_id\":\"scope_92\"}},{\"ad_variant_id\":\"ad_28\",\"allocation_usd\":78,\"scope\":{\"scope_id\":\"scope_48\"}}],\"creative_recommendations\":[],\"comparisons\":[],\"evidence_refs\":[{\"detail\":\"case_07 budget and secondary limit\",\"source_id\":\"case_07\"},{\"source_id\":\"scope_92\",\"detail\":\"scope_92 eligibility and cap\"},{\"source_id\":\"scope_48\",\"detail\":\"scope_48 eligibility and cap\"},{\"detail\":\"ad_31 outcome report in scope_92\",\"source_id\":\"outcome-report_204\"},{\"source_id\":\"secondary-report_113\",\"detail\":\"ad_31 secondary report in scope_92\"},{\"source_id\":\"outcome-report_220\",\"detail\":\"ad_28 outcome report in scope_48\"},{\"source_id\":\"secondary-report_122\",\"detail\":\"ad_28 secondary report in scope_48\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3038,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4673,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 7312,
+    "output_tokens": 86,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4067
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2326,
+    "output_tokens": 469,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 10166
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 65,
+       "scope": {
+        "scope_id": "scope_92"
+       },
+       "ad_variant_id": "ad_31"
+      },
+      {
+       "ad_variant_id": "ad_28",
+       "scope": {
+        "scope_id": "scope_48"
+       },
+       "allocation_usd": 78
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:31:24",
+  "cost_usd": 0.0
+ }
+}

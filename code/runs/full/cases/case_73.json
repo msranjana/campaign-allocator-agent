@@ -1,0 +1,874 @@
+{
+ "row": {
+  "case_id": "case_73",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 76,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_73",
+    "detail": "Case 73 budget is $125.0 with secondary failure rate limit <= 12.0%"
+   },
+   {
+    "source_id": "scope_1100",
+    "detail": "Scope 1100 is eligible with a $125.0 spend cap"
+   },
+   {
+    "source_id": "delivery_1985",
+    "detail": "Delivery 1985 for ad_135 in scope 1100 achieved confirmed cost per outcome of $4.91"
+   },
+   {
+    "source_id": "outcome-report_4172",
+    "detail": "Outcome report 4172 confirmed 76 outcomes for delivery 1985"
+   },
+   {
+    "source_id": "secondary-report_2050",
+    "detail": "Secondary report 2050 confirmed 10.0% failure rate for delivery 1985, meeting the 12.0% limit"
+   },
+   {
+    "source_id": "delivery_1988",
+    "detail": "Delivery 1988 in scope 1099 has unavailable outcome and secondary reports by as_of and cannot serve as a usable benchmark"
+   },
+   {
+    "source_id": "outcome-report_4174",
+    "detail": "ad_136 in scope_1100: 60 qualifying outcomes on $373.04"
+   },
+   {
+    "source_id": "secondary-report_2051",
+    "detail": "ad_136 in scope_1100: first_exercise_test_failure_rate 20/204 = 9.8%"
+   }
+  ],
+  "rationale": "Delivery 1988 in scope 1099 has unavailable primary and secondary results by the as_of cutoff, making it ineligible and an unusable benchmark for this campaign. The full $125.0 budget is allocated to ad_135 in eligible scope scope_1100, which yields the lowest cost per outcome ($4.91) while maintaining a passing secondary test failure rate of 10.0% (below the 12.0% limit). Zero budget remains unallocated."
+ },
+ "trace": {
+  "case_id": "case_73",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:59:41",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16363647409044368041",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_73",
+        "campaign_id": "campaign_29",
+        "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_1988 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+        "as_of": "2026-10-10",
+        "decision_deadline": "2026-10-13",
+        "budget_usd": 125.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_submitted_review_of_passing_agent_change",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "first_exercise_test_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# Cursor · Get developers to review their first Cursor agent change\n\n- **Campaign ID** `campaign_29`\n\n## What the campaign is about\n\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified agent-change review.\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\n\n## Budget\n\n- **Total budget** USD 660.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1099",
+         "country": "US",
+         "region": "Northeast",
+         "audience": "Developers preparing their first tested agent change",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_1100",
+         "country": "US",
+         "region": "Northeast",
+         "audience": "Developers preparing their first tested agent change",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 125.0
+        },
+        {
+         "scope_id": "scope_1101",
+         "country": "US",
+         "region": "West Coast",
+         "audience": "Developers preparing their first tested agent change",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_135",
+         "brand": "Cursor",
+         "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+         "cta": "Open the starter exercise",
+         "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        {
+         "ad_id": "ad_136",
+         "brand": "Cursor",
+         "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+         "cta": "Sign Up",
+         "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        },
+        {
+         "ad_id": "ad_137",
+         "brand": "Cursor",
+         "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+         "cta": "Sign Up",
+         "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        },
+        {
+         "ad_id": "ad_138",
+         "brand": "Cursor",
+         "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+         "cta": "Sign Up",
+         "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        {
+         "ad_id": "ad_185",
+         "brand": "Cursor",
+         "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+         "cta": "Open the starter exercise",
+         "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        {
+         "ad_id": "ad_186",
+         "brand": "Cursor",
+         "ad_copy": "Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+         "cta": "Learn More",
+         "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        {
+         "ad_id": "ad_206",
+         "brand": "Cursor",
+         "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+         "cta": "Open the starter exercise",
+         "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+        },
+        {
+         "ad_id": "ad_207",
+         "brand": "Cursor",
+         "ad_copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+         "cta": "Sign Up",
+         "media_path": "media/cursor/demo-first-review-1533986461599660.mp4"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14381837209465845185",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "first_exercise_test_failure_rate <= 12.0%",
+       "budget_usd": 125.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_135",
+          "scope": {
+           "scope_id": "scope_1099"
+          },
+          "spend_usd": 352.28,
+          "qualifying_outcomes": null,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "first_exercise_test_failure_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "unavailable",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_1988"
+         ],
+         "source_ids": [],
+         "flags": [],
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": null,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "primary unavailable",
+          "secondary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_135",
+          "scope": {
+           "scope_id": "scope_1100"
+          },
+          "spend_usd": 373.04,
+          "qualifying_outcomes": 76,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.91,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_exercise_test_failure_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 16,
+           "denominator": 160
+          }
+         },
+         "delivery_ids": [
+          "delivery_1985"
+         ],
+         "source_ids": [
+          "outcome-report_4172",
+          "secondary-report_2050"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 20.37,
+         "scope_eligible": true,
+         "scope_cap_usd": 125.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.91,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_136",
+          "scope": {
+           "scope_id": "scope_1100"
+          },
+          "spend_usd": 373.04,
+          "qualifying_outcomes": 60,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.22,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_exercise_test_failure_rate",
+           "value": 9.8,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 20,
+           "denominator": 204
+          }
+         },
+         "delivery_ids": [
+          "delivery_1986"
+         ],
+         "source_ids": [
+          "outcome-report_4174",
+          "secondary-report_2051"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 16.08,
+         "scope_eligible": true,
+         "scope_cap_usd": 125.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.22,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_136",
+          "scope": {
+           "scope_id": "scope_1101"
+          },
+          "spend_usd": 439.32,
+          "qualifying_outcomes": 116,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.79,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_exercise_test_failure_rate",
+           "value": 9.24,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 44,
+           "denominator": 476
+          }
+         },
+         "delivery_ids": [
+          "delivery_1987"
+         ],
+         "source_ids": [
+          "outcome-report_4176",
+          "secondary-report_2052"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 26.4,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.79,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_135",
+          "scope": {
+           "scope_id": "scope_1100"
+          },
+          "allocation_usd": 125.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_8803718885225267049",
+       "name": "query_performance",
+       "arguments": "{\"include_peers\":true}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {
+       "include_peers": true
+      },
+      "output": {
+       "as_of": "2026-10-10",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_1985",
+         "scope_id": "scope_1100",
+         "delivery_date": "2026-09-29",
+         "impressions": 36416,
+         "clicks": 744,
+         "interactions": 1044,
+         "video_starts": 11884,
+         "spend_usd": 373.04,
+         "ad_id": "ad_135",
+         "ctr_pct": 2.04,
+         "scope_summary": "Northeast | Developers preparing their first tested agent change | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 76,
+          "report_id": "outcome-report_4172",
+          "reported_on": "2026-10-03",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2050",
+          "denominator": 160,
+          "window_days": 3,
+          "reported_on": "2026-10-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 16
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4171",
+           "delivery_id": "delivery_1985",
+           "event": "starter_review_opened",
+           "stage": "funnel",
+           "count": 160,
+           "reported_on": "2026-09-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4172",
+           "delivery_id": "delivery_1985",
+           "event": "first_submitted_review_of_passing_agent_change",
+           "stage": "outcome",
+           "count": 76,
+           "reported_on": "2026-10-03",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4177",
+           "delivery_id": "delivery_1985",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 744,
+           "reported_on": "2026-09-30",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-09-23 through 2026-09-29."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2050",
+           "delivery_id": "delivery_1985",
+           "metric": "first_exercise_test_failure_rate",
+           "numerator": 16,
+           "denominator": 160,
+           "window_days": 3,
+           "reported_on": "2026-10-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1986",
+         "scope_id": "scope_1100",
+         "delivery_date": "2026-09-29",
+         "impressions": 23618,
+         "clicks": 643,
+         "interactions": 840,
+         "video_starts": 6376,
+         "spend_usd": 373.04,
+         "ad_id": "ad_136",
+         "ctr_pct": 2.72,
+         "scope_summary": "Northeast | Developers preparing their first tested agent change | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 60,
+          "report_id": "outcome-report_4174",
+          "reported_on": "2026-10-03",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2051",
+          "denominator": 204,
+          "window_days": 3,
+          "reported_on": "2026-10-02",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 20
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4173",
+           "delivery_id": "delivery_1986",
+           "event": "starter_review_opened",
+           "stage": "funnel",
+           "count": 204,
+           "reported_on": "2026-09-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4174",
+           "delivery_id": "delivery_1986",
+           "event": "first_submitted_review_of_passing_agent_change",
+           "stage": "outcome",
+           "count": 60,
+           "reported_on": "2026-10-03",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2051",
+           "delivery_id": "delivery_1986",
+           "metric": "first_exercise_test_failure_rate",
+           "numerator": 20,
+           "denominator": 204,
+           "window_days": 3,
+           "reported_on": "2026-10-02",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1987",
+         "scope_id": "scope_1101",
+         "delivery_date": "2026-09-01",
+         "impressions": 39068,
+         "clicks": 1362,
+         "interactions": 1798,
+         "video_starts": 14468,
+         "spend_usd": 439.32,
+         "ad_id": "ad_136",
+         "ctr_pct": 3.49,
+         "scope_summary": "West Coast | Developers preparing their first tested agent change | Facebook/web | lang=en-US | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 116,
+          "report_id": "outcome-report_4176",
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2052",
+          "denominator": 476,
+          "window_days": 3,
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 44
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4175",
+           "delivery_id": "delivery_1987",
+           "event": "starter_review_opened",
+           "stage": "funnel",
+           "count": 476,
+           "reported_on": "2026-09-02",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4176",
+           "delivery_id": "delivery_1987",
+           "event": "first_submitted_review_of_passing_agent_change",
+           "stage": "outcome",
+           "count": 116,
+           "reported_on": "2026-09-05",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2052",
+           "delivery_id": "delivery_1987",
+           "metric": "first_exercise_test_failure_rate",
+           "numerator": 44,
+           "denominator": 476,
+           "window_days": 3,
+           "reported_on": "2026-09-05",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1988",
+         "scope_id": "scope_1099",
+         "delivery_date": "2026-09-08",
+         "impressions": 31320,
+         "clicks": 888,
+         "interactions": 1224,
+         "video_starts": 5196,
+         "spend_usd": 352.28,
+         "ad_id": "ad_135",
+         "ctr_pct": 2.84,
+         "scope_summary": "Northeast | Developers preparing their first tested agent change | Facebook/web | lang=en-US | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "unavailable",
+          "count": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4178",
+           "delivery_id": "delivery_1988",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 888,
+           "reported_on": "2026-09-09",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08."
+          }
+         ],
+         "all_visible_secondary_reports": []
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10076403071142752797",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":125,\"scope\":{\"scope_id\":\"scope_1100\"},\"ad_variant_id\":\"ad_135\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 125,
+         "scope": {
+          "scope_id": "scope_1100"
+         },
+         "ad_variant_id": "ad_135"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 125.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9462544632625605156",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"Delivery 1988 in scope 1099 has unavailable primary and secondary results by the as_of cutoff, making it ineligible and an unusable benchmark for this campaign. The full $125.0 budget is allocated to ad_135 in eligible scope scope_1100, which yields the lowest cost per outcome ($4.91) while maintaining a passing secondary test failure rate of 10.0% (below the 12.0% limit). Zero budget remains unallocated.\",\"allocations\":[{\"allocation_usd\":125,\"scope\":{\"scope_id\":\"scope_1100\"},\"ad_variant_id\":\"ad_135\"}],\"evidence_refs\":[{\"source_id\":\"case_73\",\"detail\":\"Case 73 budget is $125.0 with secondary failure rate limit \\u003c= 12.0%\"},{\"detail\":\"Scope 1100 is eligible with a $125.0 spend cap\",\"source_id\":\"scope_1100\"},{\"detail\":\"Delivery 1985 for ad_135 in scope 1100 achieved confirmed cost per outcome of $4.91\",\"source_id\":\"delivery_1985\"},{\"source_id\":\"outcome-report_4172\",\"detail\":\"Outcome report 4172 confirmed 76 outcomes for delivery 1985\"},{\"source_id\":\"secondary-report_2050\",\"detail\":\"Secondary report 2050 confirmed 10.0% failure rate for delivery 1985, meeting the 12.0% limit\"},{\"detail\":\"Delivery 1988 in scope 1099 has unavailable outcome and secondary reports by as_of and cannot serve as a usable benchmark\",\"source_id\":\"delivery_1988\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3016,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4487,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3664,
+    "output_tokens": 16,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2019
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4145,
+    "output_tokens": 54,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4051
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2515,
+    "output_tokens": 436,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6073
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {
+     "include_peers": true
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 125,
+       "scope": {
+        "scope_id": "scope_1100"
+       },
+       "ad_variant_id": "ad_135"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T15:00:02",
+  "cost_usd": 0.0
+ }
+}

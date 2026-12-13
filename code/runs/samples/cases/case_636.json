@@ -1,0 +1,630 @@
+{
+ "row": {
+  "case_id": "case_636",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_327"
+    },
+    "allocation_usd": 90
+   }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_327"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_142",
+    "scope": {
+     "scope_id": "scope_327"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_139",
+    "element": "sentence about verification",
+    "proposed_change": "Test adding the verification instruction sentence to the copy",
+    "reference": "Verify the assigned workflow result before finishing the exercise.",
+    "reason": "Evaluate whether explicit mention of verification in copy improves completion quality and verification rates",
+    "source_id": "ad_187"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_139",
+     "ad_187"
+    ],
+    "varied": [
+     "copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "media",
+     "CTA"
+    ],
+    "decision_rule": "If ad_187 achieves lower cost_per_outcome while maintaining workflow_verification_failure_rate <= 6.0% compared to ad_139, switch the rollout ad.",
+    "estimated_cost_usd": 50.0,
+    "available_for_test_usd": 60.0,
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "scope_327",
+    "detail": "Scope scope_327 eligible with max spend USD 150.0"
+   },
+   {
+    "source_id": "ad-limit_69",
+    "detail": "Ad limit ad-limit_69 of USD 90.0 for ad_139 in scope_327"
+   },
+   {
+    "source_id": "outcome-report_1620",
+    "detail": "Outcome report outcome-report_1620 showing 19 qualifying outcomes at CPO 4.21 USD for ad_139"
+   },
+   {
+    "source_id": "secondary-report_879",
+    "detail": "Secondary report secondary-report_879 showing 5.0% workflow verification failure rate for ad_139"
+   },
+   {
+    "source_id": "delivery_810",
+    "detail": "Delivery delivery_810 for ad_139"
+   },
+   {
+    "source_id": "case_636",
+    "detail": "Budget $150; workflow_verification_failure_rate <= 6%; evidence cutoff 2026-11-22"
+   },
+   {
+    "source_id": "outcome-report_1622",
+    "detail": "ad_142 in scope_327: 22 qualifying outcomes on $80"
+   },
+   {
+    "source_id": "secondary-report_880",
+    "detail": "ad_142 in scope_327: workflow_verification_failure_rate 2/24 = 8.33%"
+   }
+  ],
+  "rationale": "Booked $90.0 (the ad limit) on the mature Copilot ad ad_139 in scope_327, achieving a confirmed cost per outcome of $4.21 and a 5.0% verification failure rate that meets the <= 6.0% secondary limit. Out of the $150.0 total budget, $60.0 remains unallocated. An experiment testing the verification sentence requires $50.0 ($25 per arm for 2 arms), leaving $10.0 of room above the experiment's minimum. Future adjustments will depend on the experiment results verifying whether explicit copy instructions improve workflow success rates."
+ },
+ "trace": {
+  "case_id": "case_636",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:39:48",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16225762495270913451",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_16225762495270913124",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_636",
+        "campaign_id": "campaign_30",
+        "question": "The release-notes team can reserve an experiment at $25 of media for each arm. First book the current Copilot ad with mature results up to the Northeast rollout cap. Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum. A rollout success is an attributed new install followed by a first assigned workflow whose output is verified.",
+        "as_of": "2026-11-22",
+        "decision_deadline": "2026-11-25",
+        "budget_usd": 150.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_verified_assigned_workflow_after_install",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "workflow_verification_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0
+       },
+       "brief_markdown": "# GitHub · Get more teams to complete a first GitHub Copilot app workflow\n\n- **Campaign ID** `campaign_30`\n\n## What the campaign is about\n\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\n\n## Success criteria\n\n- **Primary metric** Cost per first verified completed workflow.\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\n\n## Budget\n\n- **Total budget** USD 530.\n- **Testing allowance** Up to USD 260 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_327",
+         "country": "US",
+         "region": "Northeast",
+         "audience": "eligible new Copilot app users",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 150.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_139",
+         "brand": "GitHub",
+         "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+         "cta": "Download",
+         "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        },
+        {
+         "ad_id": "ad_140",
+         "brand": "GitHub",
+         "ad_copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+         "cta": "Download",
+         "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+        },
+        {
+         "ad_id": "ad_141",
+         "brand": "GitHub",
+         "ad_copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+         "cta": "Download",
+         "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4"
+        },
+        {
+         "ad_id": "ad_142",
+         "brand": "GitHub",
+         "ad_copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+         "cta": "Download",
+         "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        },
+        {
+         "ad_id": "ad_187",
+         "brand": "GitHub",
+         "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+         "cta": "Download",
+         "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        },
+        {
+         "ad_id": "ad_202",
+         "brand": "GitHub",
+         "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+         "cta": "Download",
+         "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        },
+        {
+         "ad_id": "ad_203",
+         "brand": "GitHub",
+         "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+         "cta": "Download",
+         "media_path": "media/github/automate-release-notes-1123269653856922.mp4"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "workflow_verification_failure_rate <= 6.0%",
+       "budget_usd": 150.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_139",
+          "scope": {
+           "scope_id": "scope_327"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.21,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "workflow_verification_failure_rate",
+           "value": 5.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_810"
+         ],
+         "source_ids": [
+          "outcome-report_1620",
+          "secondary-report_879"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.75,
+         "scope_eligible": true,
+         "scope_cap_usd": 150.0,
+         "ad_limit_usd": 90.0,
+         "ad_limit_id": "ad-limit_69",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_69",
+           "scope_id": "scope_327",
+           "ad_id": "ad_139",
+           "max_spend_usd": 90.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-11-22",
+           "reported_on": "2026-11-22",
+           "reason": "Signed Northeast rollout clearance for the workflow-led ad.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 4.21,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_142",
+          "scope": {
+           "scope_id": "scope_327"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.64,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "workflow_verification_failure_rate",
+           "value": 8.33,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 2,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_811"
+         ],
+         "source_ids": [
+          "outcome-report_1622",
+          "secondary-report_880"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 27.5,
+         "scope_eligible": true,
+         "scope_cap_usd": 150.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.64,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_139",
+          "scope": {
+           "scope_id": "scope_327"
+          },
+          "allocation_usd": 90.0,
+          "why": "rank by cost_per_outcome; bound by ad limit"
+         }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10857621617542860924",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_139\"}"
+      },
+      {
+       "id": "call_10857621617542863541",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_187\"}"
+      },
+      {
+       "id": "call_10857621617542862062",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_202\"}"
+      },
+      {
+       "id": "call_10857621617542864679",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_203\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_139"
+      },
+      "output": {
+       "ad_id": "ad_139",
+       "brand": "GitHub",
+       "ad_source": "campaign",
+       "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+       "cta": "Download",
+       "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+       "vision": {
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "duration_s": 11.97,
+        "description": "(1) **Opening scene**: Displays the title \"GITHUB COPILOT APP\" in green text alongside a small green square icon above a mock-up window of an application UI with a light-colored interface.\n\n(2) **Product/UI appearance**: The application UI is visible immediately from the opening frame at **00:00.00**.\n\n(3) **On-screen text verbatim**:\n- 00:00.00: \"GITHUB COPILOT APP\"\n- 00:01.50 onwards: \"GITHUB COPILOT APP\" and \"Put repetitive work on auto-repeat.\"\n- UI text includes labels like \"Set up automations\", \"Issue triage\", \"Changelog draft\", \"Repo audit\", \"Telemetry review\", and \"New automation\".\n\n(4) **Objects, background, framing**: \n- A central window simulating a macOS desktop app (\"Automations\" tab) with a sidebar containing navigation items (Home, My work, Automations, Customize, Search) and session lists.\n- Background features a soft, gradient pastel backdrop with a subtle dot-matrix pattern.\n- A mouse cursor is visible interacting with buttons like \"New automation\" and \"Create\".\n\n(5) **Call to action, price, incentive, place, market**: \n- Buttons acting as calls to action include \"New automation\", \"Start automating\", and \"Create\". No prices or specific geographical market names are displayed.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_187"
+      },
+      "output": {
+       "ad_id": "ad_187",
+       "brand": "GitHub",
+       "ad_source": "campaign",
+       "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+       "cta": "Download",
+       "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+       "vision": {
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "duration_s": 11.97,
+        "description": "(1) **Opening scene**: Displays the title \"GITHUB COPILOT APP\" in green text alongside a small green square icon above a mock-up window of an application UI with a light-colored interface.\n\n(2) **Product/UI appearance**: The application UI is visible immediately from the opening frame at **00:00.00**.\n\n(3) **On-screen text verbatim**:\n- 00:00.00: \"GITHUB COPILOT APP\"\n- 00:01.50 onwards: \"GITHUB COPILOT APP\" and \"Put repetitive work on auto-repeat.\"\n- UI text includes labels like \"Set up automations\", \"Issue triage\", \"Changelog draft\", \"Repo audit\", \"Telemetry review\", and \"New automation\".\n\n(4) **Objects, background, framing**: \n- A central window simulating a macOS desktop app (\"Automations\" tab) with a sidebar containing navigation items (Home, My work, Automations, Customize, Search) and session lists.\n- Background features a soft, gradient pastel backdrop with a subtle dot-matrix pattern.\n- A mouse cursor is visible interacting with buttons like \"New automation\" and \"Create\".\n\n(5) **Call to action, price, incentive, place, market**: \n- Buttons acting as calls to action include \"New automation\", \"Start automating\", and \"Create\". No prices or specific geographical market names are displayed.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_202"
+      },
+      "output": {
+       "ad_id": "ad_202",
+       "brand": "GitHub",
+       "ad_source": "campaign",
+       "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+       "cta": "Download",
+       "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+       "vision": {
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "duration_s": 11.97,
+        "description": "(1) **Opening scene**: Displays the title \"GITHUB COPILOT APP\" in green text alongside a small green square icon above a mock-up window of an application UI with a light-colored interface.\n\n(2) **Product/UI appearance**: The application UI is visible immediately from the opening frame at **00:00.00**.\n\n(3) **On-screen text verbatim**:\n- 00:00.00: \"GITHUB COPILOT APP\"\n- 00:01.50 onwards: \"GITHUB COPILOT APP\" and \"Put repetitive work on auto-repeat.\"\n- UI text includes labels like \"Set up automations\", \"Issue triage\", \"Changelog draft\", \"Repo audit\", \"Telemetry review\", and \"New automation\".\n\n(4) **Objects, background, framing**: \n- A central window simulating a macOS desktop app (\"Automations\" tab) with a sidebar containing navigation items (Home, My work, Automations, Customize, Search) and session lists.\n- Background features a soft, gradient pastel backdrop with a subtle dot-matrix pattern.\n- A mouse cursor is visible interacting with buttons like \"New automation\" and \"Create\".\n\n(5) **Call to action, price, incentive, place, market**: \n- Buttons acting as calls to action include \"New automation\", \"Start automating\", and \"Create\". No prices or specific geographical market names are displayed.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_203"
+      },
+      "output": {
+       "ad_id": "ad_203",
+       "brand": "GitHub",
+       "ad_source": "campaign",
+       "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+       "cta": "Download",
+       "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+       "vision": {
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "duration_s": 11.97,
+        "description": "(1) **Opening scene**: Displays the title \"GITHUB COPILOT APP\" in green text alongside a small green square icon above a mock-up window of an application UI with a light-colored interface.\n\n(2) **Product/UI appearance**: The application UI is visible immediately from the opening frame at **00:00.00**.\n\n(3) **On-screen text verbatim**:\n- 00:00.00: \"GITHUB COPILOT APP\"\n- 00:01.50 onwards: \"GITHUB COPILOT APP\" and \"Put repetitive work on auto-repeat.\"\n- UI text includes labels like \"Set up automations\", \"Issue triage\", \"Changelog draft\", \"Repo audit\", \"Telemetry review\", and \"New automation\".\n\n(4) **Objects, background, framing**: \n- A central window simulating a macOS desktop app (\"Automations\" tab) with a sidebar containing navigation items (Home, My work, Automations, Customize, Search) and session lists.\n- Background features a soft, gradient pastel backdrop with a subtle dot-matrix pattern.\n- A mouse cursor is visible interacting with buttons like \"New automation\" and \"Create\".\n\n(5) **Call to action, price, incentive, place, market**: \n- Buttons acting as calls to action include \"New automation\", \"Start automating\", and \"Create\". No prices or specific geographical market names are displayed.",
+        "cached": true
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4941722244750857515",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":90,\"scope\":{\"scope_id\":\"scope_327\"},\"ad_variant_id\":\"ad_139\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 90,
+         "scope": {
+          "scope_id": "scope_327"
+         },
+         "ad_variant_id": "ad_139"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 90.0,
+       "unallocated_budget_usd": 60.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5968818293063430237",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_139\",\"allocation_usd\":90,\"scope\":{\"scope_id\":\"scope_327\"}}],\"creative_recommendations\":[{\"ad_variant_id\":\"ad_139\",\"reason\":\"Evaluate whether explicit mention of verification in copy improves completion quality and verification rates\",\"element\":\"sentence about verification\",\"source_id\":\"ad_187\",\"proposed_change\":\"Test adding the verification instruction sentence to the copy\",\"reference\":\"Verify the assigned workflow result before finishing the exercise.\"}],\"comparisons\":[{\"held_fixed\":[\"audience\",\"placement\",\"media\",\"CTA\"],\"status\":\"proposed\",\"estimated_cost_usd\":50,\"arms\":[\"ad_139\",\"ad_187\"],\"varied\":[\"copy\"],\"decision_rule\":\"If ad_187 achieves lower cost_per_outcome while maintaining workflow_verification_failure_rate \\u003c= 6.0% compared to ad_139, switch the rollout ad.\",\"comparison_id\":null,\"available_for_test_usd\":60,\"fits_deadline\":true,\"fits_budget\":true}],\"rationale\":\"Booked $90.0 (the ad limit) on the mature Copilot ad ad_139 in scope_327, achieving a confirmed cost per outcome of $4.21 and a 5.0% verification failure rate that meets the \\u003c= 6.0% secondary limit. Out of the $150.0 total budget, $60.0 remains unallocated. An experiment testing the verification sentence requires $50.0 ($25 per arm for 2 arms), leaving $10.0 of room above the experiment's minimum. Future adjustments will depend on the experiment results verifying whether explicit copy instructions improve workflow success rates.\",\"evidence_refs\":[{\"source_id\":\"scope_327\",\"detail\":\"Scope scope_327 eligible with max spend USD 150.0\"},{\"source_id\":\"ad-limit_69\",\"detail\":\"Ad limit ad-limit_69 of USD 90.0 for ad_139 in scope_327\"},{\"source_id\":\"outcome-report_1620\",\"detail\":\"Outcome report outcome-report_1620 showing 19 qualifying outcomes at CPO 4.21 USD for ad_139\"},{\"detail\":\"Secondary report secondary-report_879 showing 5.0% workflow verification failure rate for ad_139\",\"source_id\":\"secondary-report_879\"},{\"detail\":\"Delivery delivery_810 for ad_139\",\"source_id\":\"delivery_810\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3025,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3016,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2017
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3907,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4041
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3231,
+    "output_tokens": 642,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6067
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_139"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_187"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_202"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_203"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 90,
+       "scope": {
+        "scope_id": "scope_327"
+       },
+       "ad_variant_id": "ad_139"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:40:05",
+  "cost_usd": 0.0
+ }
+}

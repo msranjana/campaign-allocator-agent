@@ -1,0 +1,843 @@
+{
+ "row": {
+  "case_id": "case_59",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "spend_usd": 1024.2,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "net_value",
+     "value": 271.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.19,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "spend_usd": 1024.2,
+    "qualifying_outcomes": 220,
+    "primary": {
+     "name": "net_value",
+     "value": 119.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_59",
+    "detail": "case_59 budget and limit terms"
+   },
+   {
+    "source_id": "scope_340",
+    "detail": "scope_340 eligibility and cap"
+   },
+   {
+    "source_id": "delivery_832",
+    "detail": "ad_101 delivery 832 performance"
+   },
+   {
+    "source_id": "outcome-report_1668",
+    "detail": "ad_101 outcome report 1668 historical outcomes"
+   },
+   {
+    "source_id": "secondary-report_901",
+    "detail": "ad_101 secondary report 901 cancellation rate 6.19%"
+   },
+   {
+    "source_id": "ad-limit_737",
+    "detail": "ad_101 ad-limit 737 finance terms and max spend 135"
+   },
+   {
+    "source_id": "ad-limit_739",
+    "detail": "ad_102 in scope_340 limited to $135"
+   },
+   {
+    "source_id": "outcome-report_1666",
+    "detail": "ad_102 in scope_340: 220 qualifying outcomes on $1024.2"
+   },
+   {
+    "source_id": "secondary-report_900",
+    "detail": "ad_102 in scope_340: paid_pickup_cancellation_rate 47/799 = 5.88%"
+   }
+  ],
+  "rationale": "Following the finance terms and projection rules for the full-budget alternatives, ad_101 projects 21 qualifying orders (135 * 160 / 1024.2 rounded down) with a net contribution of $8.65 per order ($9.20 contribution minus $0.55 incentive), yielding a total net value of $46.65 after subtracting the $135 reservation price. In comparison, ad_102 projects 28 qualifying orders with a net contribution of $5.75 per order ($6.30 minus $0.55), resulting in a lower net value of $26.00. Both ads meet the paid pickup cancellation rate ceiling of 8.0% (ad_101 at 6.19% and ad_102 at 5.88%), but ad_101 provides the superior economic booking. Consequently, the entire $135.0 budget is allocated to ad_101 in scope_340."
+ },
+ "trace": {
+  "case_id": "case_59",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:52:21",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12903986707668520835",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_59",
+        "campaign_id": "campaign_22",
+        "question": "CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling. Count each paid featured tiramisu drink order once, after fulfillment. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+        "as_of": "2026-07-24",
+        "decision_deadline": "2026-07-26",
+        "budget_usd": 135.0,
+        "objective": "net_value",
+        "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": 0.55,
+        "secondary_metric": "paid_pickup_cancellation_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_340",
+         "country": "US",
+         "region": "Los Angeles",
+         "audience": "Customers choosing between the oolong and matcha pickup drinks",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "25-44",
+         "eligible": 1,
+         "max_spend_usd": 135.0
+        },
+        {
+         "scope_id": "scope_341",
+         "country": "VN",
+         "region": "Ho Chi Minh City",
+         "audience": "Customers choosing between the oolong and matcha pickup drinks",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "25-44",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_101",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+        },
+        {
+         "ad_id": "ad_102",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_103",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_104",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_106",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+        },
+        {
+         "ad_id": "ad_175",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_176",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_105",
+         "brand": "Gong cha Vietnam",
+         "ad_copy": "🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+         "cta": null,
+         "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6163087680055275633",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "net_value",
+       "secondary_rule": "paid_pickup_cancellation_rate <= 8.0%",
+       "budget_usd": 135.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_340"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 160,
+          "primary": {
+           "name": "net_value",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 6.19,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 60,
+           "denominator": 970
+          }
+         },
+         "delivery_ids": [
+          "delivery_832"
+         ],
+         "source_ids": [
+          "outcome-report_1668",
+          "secondary-report_901"
+         ],
+         "flags": [
+          "primary undefined (zero outcomes or missing unit value)"
+         ],
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": 135.0,
+         "ad_limit_id": "ad-limit_737",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_737",
+           "scope_id": "scope_340",
+           "ad_id": "ad_101",
+           "max_spend_usd": 135.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-07-23",
+           "reported_on": "2026-07-23",
+           "reason": "Signed account finance terms for this full $135 booking. Contribution is $9.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 6.4,
+         "fundable": false,
+         "not_fundable_because": [
+          "primary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_340"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 220,
+          "primary": {
+           "name": "net_value",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 5.88,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 47,
+           "denominator": 799
+          }
+         },
+         "delivery_ids": [
+          "delivery_831"
+         ],
+         "source_ids": [
+          "outcome-report_1666",
+          "secondary-report_900"
+         ],
+         "flags": [
+          "primary undefined (zero outcomes or missing unit value)"
+         ],
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": 135.0,
+         "ad_limit_id": "ad-limit_739",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_739",
+           "scope_id": "scope_340",
+           "ad_id": "ad_102",
+           "max_spend_usd": 135.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-07-23",
+           "reported_on": "2026-07-23",
+           "reason": "Signed account finance terms for this full $135 booking. Contribution is $6.30 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 4.66,
+         "fundable": false,
+         "not_fundable_because": [
+          "primary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_341"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 270,
+          "primary": {
+           "name": "net_value",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 5.38,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 50,
+           "denominator": 930
+          }
+         },
+         "delivery_ids": [
+          "delivery_833"
+         ],
+         "source_ids": [
+          "outcome-report_1671",
+          "secondary-report_902"
+         ],
+         "flags": [
+          "primary undefined (zero outcomes or missing unit value)"
+         ],
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.79,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "primary unavailable"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [],
+        "unallocated_budget_usd": 135.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12719938933293528435",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_340\"},\"ad_variant_id\":\"ad_101\",\"allocation_usd\":135}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_340"
+         },
+         "ad_variant_id": "ad_101",
+         "allocation_usd": 135
+        }
+       ]
+      },
+      "output": {
+       "ok": false,
+       "violations": [
+        "ad_101@scope_340: primary metric is unavailable"
+       ],
+       "warnings": [],
+       "total_allocated_usd": 135.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_1500459051079369901",
+       "name": "compare_variants",
+       "arguments": "{\"value_per_outcome_by_ad\":{\"ad_101\":8.65,\"ad_102\":5.75}}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {
+       "value_per_outcome_by_ad": {
+        "ad_101": 8.65,
+        "ad_102": 5.75
+       }
+      },
+      "output": {
+       "objective": "net_value",
+       "secondary_rule": "paid_pickup_cancellation_rate <= 8.0%",
+       "budget_usd": 135.0,
+       "value_per_outcome_used": {
+        "ad_101": 8.65,
+        "ad_102": 5.75
+       },
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_340"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 160,
+          "primary": {
+           "name": "net_value",
+           "value": 271.8,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 6.19,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 60,
+           "denominator": 970
+          }
+         },
+         "delivery_ids": [
+          "delivery_832"
+         ],
+         "source_ids": [
+          "outcome-report_1668",
+          "secondary-report_901"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 0.27,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": 135.0,
+         "ad_limit_id": "ad-limit_737",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_737",
+           "scope_id": "scope_340",
+           "ad_id": "ad_101",
+           "max_spend_usd": 135.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-07-23",
+           "reported_on": "2026-07-23",
+           "reason": "Signed account finance terms for this full $135 booking. Contribution is $9.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 6.4,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_340"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 220,
+          "primary": {
+           "name": "net_value",
+           "value": 119.8,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 5.88,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 47,
+           "denominator": 799
+          }
+         },
+         "delivery_ids": [
+          "delivery_831"
+         ],
+         "source_ids": [
+          "outcome-report_1666",
+          "secondary-report_900"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 0.12,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": 135.0,
+         "ad_limit_id": "ad-limit_739",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_739",
+           "scope_id": "scope_340",
+           "ad_id": "ad_102",
+           "max_spend_usd": 135.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-07-23",
+           "reported_on": "2026-07-23",
+           "reason": "Signed account finance terms for this full $135 booking. Contribution is $6.30 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 4.66,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_341"
+          },
+          "spend_usd": 1024.2,
+          "qualifying_outcomes": 270,
+          "primary": {
+           "name": "net_value",
+           "value": 379.8,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 5.38,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 50,
+           "denominator": 930
+          }
+         },
+         "delivery_ids": [
+          "delivery_833"
+         ],
+         "source_ids": [
+          "outcome-report_1671",
+          "secondary-report_902"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 0.37,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.79,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_340"
+          },
+          "allocation_usd": 135.0,
+          "why": "rank by net_value; bound by ad limit"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10433384702077439117",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_101\",\"allocation_usd\":135,\"scope\":{\"scope_id\":\"scope_340\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_101",
+         "allocation_usd": 135,
+         "scope": {
+          "scope_id": "scope_340"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 135.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 5,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10390023831563417344",
+       "name": "submit_plan",
+       "arguments": "{\"creative_recommendations\":[],\"rationale\":\"Following the finance terms and projection rules for the full-budget alternatives, ad_101 projects 21 qualifying orders (135 * 160 / 1024.2 rounded down) with a net contribution of $8.65 per order ($9.20 contribution minus $0.55 incentive), yielding a total net value of $46.65 after subtracting the $135 reservation price. In comparison, ad_102 projects 28 qualifying orders with a net contribution of $5.75 per order ($6.30 minus $0.55), resulting in a lower net value of $26.00. Both ads meet the paid pickup cancellation rate ceiling of 8.0% (ad_101 at 6.19% and ad_102 at 5.88%), but ad_101 provides the superior economic booking. Consequently, the entire $135.0 budget is allocated to ad_101 in scope_340.\",\"allocations\":[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"allocation_usd\":135}],\"evidence_refs\":[{\"source_id\":\"case_59\",\"detail\":\"case_59 budget and limit terms\"},{\"detail\":\"scope_340 eligibility and cap\",\"source_id\":\"scope_340\"},{\"detail\":\"ad_101 delivery 832 performance\",\"source_id\":\"delivery_832\"},{\"source_id\":\"outcome-report_1668\",\"detail\":\"ad_101 outcome report 1668 historical outcomes\"},{\"source_id\":\"secondary-report_901\",\"detail\":\"ad_101 secondary report 901 cancellation rate 6.19%\"},{\"detail\":\"ad_101 ad-limit 737 finance terms and max spend 135\",\"source_id\":\"ad-limit_737\"}],\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3091,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4840,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3267,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2837
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 5083,
+    "output_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2842
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2029,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7633
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 7018,
+    "output_tokens": 485,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2843
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_340"
+       },
+       "ad_variant_id": "ad_101",
+       "allocation_usd": 135
+      }
+     ]
+    }
+   },
+   {
+    "tool": "compare_variants",
+    "args": {
+     "value_per_outcome_by_ad": {
+      "ad_101": 8.65,
+      "ad_102": 5.75
+     }
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_101",
+       "allocation_usd": 135,
+       "scope": {
+        "scope_id": "scope_340"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:53:24",
+  "cost_usd": 0.0
+ }
+}

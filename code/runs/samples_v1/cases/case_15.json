@@ -1,0 +1,1281 @@
+{
+ "row": {
+  "case_id": "case_15",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 101,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 19.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_65",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_66",
+    "scope": {
+     "scope_id": "scope_73"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_65",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_66",
+    "scope": {
+     "scope_id": "scope_99"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_session_eligibility_rejection_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_15",
+    "detail": "Case 15 request with budget USD 171.0 and secondary limit 5.0%"
+   },
+   {
+    "source_id": "scope_99",
+    "detail": "Scope 99 designated area B Android en-US eligible with cap USD 70.0"
+   },
+   {
+    "source_id": "scope_58",
+    "detail": "Scope 58 designated area B Android es-US ineligible archive"
+   },
+   {
+    "source_id": "scope_73",
+    "detail": "Scope 73 designated area A iOS en-US eligible with cap USD 0.0"
+   },
+   {
+    "source_id": "scope_39",
+    "detail": "Scope 39 designated area A iOS es-US ineligible"
+   },
+   {
+    "source_id": "delivery_246",
+    "detail": "Delivery 246 / outcome-report 492 / secondary-report 274 for ad_63 in scope 99 showing confirmed CPO USD 3.44 and rejection rate 4.0%"
+   }
+  ],
+  "rationale": "The plan funds ad_63 in scope_99 (designated area B, English Android audience) up to its maximum spend cap of USD 70.0, achieving an efficient cost per eligible attributed first app open of USD 3.44 while meeting the secondary rejection rate limit of 4.0% (<= 5.0%). Area B Spanish inventory (scope_58) and area A Spanish inventory (scope_39) are excluded due to zero eligibility, while area A English inventory (scope_73) is excluded because its scope cap is set to USD 0.0. The remaining USD 101.0 of the total USD 171.0 budget is left unallocated because other ads in eligible scopes fail secondary limits or have pending secondary metrics. Success is measured by counting one eligible first app open following a new install attributed to the ad."
+ },
+ "trace": {
+  "case_id": "case_15",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:17:14",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12793935430530590218",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_15",
+        "campaign_id": "campaign_14",
+        "question": "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B. A historic area B delivery looks stronger, and area A still shows eligible audiences. Check which area B audience is actually bookable. Explain the separate exclusion for the archive and for the area A inventory. Count one eligible first app open following a new install attributed to the ad.",
+        "as_of": "2026-09-20",
+        "decision_deadline": "2026-09-21",
+        "budget_usd": 171.0,
+        "objective": "cost_per_outcome",
+        "success_event": "eligible_attributed_first_app_open",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "first_session_eligibility_rejection_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 5.0
+       },
+       "brief_markdown": "# DraftKings · Get football fans through their first app session\n\n- **Campaign ID** `campaign_14`\n\n## What the campaign is about\n\nGet eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\n\n## Success criteria\n\n- **Primary metric** Cost per eligible first app open.\n- **Qualifying outcome** One attributed first app open after an eligible new install.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the designated game window.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_39",
+         "country": "US",
+         "region": "designated area A",
+         "audience": "eligible adult first-time app users",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "es-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_58",
+         "country": "US",
+         "region": "designated area B",
+         "audience": "eligible adult first-time app users",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "es-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_73",
+         "country": "US",
+         "region": "designated area A",
+         "audience": "eligible adult first-time app users",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 0.0
+        },
+        {
+         "scope_id": "scope_99",
+         "country": "US",
+         "region": "designated area B",
+         "audience": "eligible adult first-time app users",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 70.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_164",
+         "brand": "DraftKings",
+         "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+         "cta": "Install Now",
+         "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        },
+        {
+         "ad_id": "ad_165",
+         "brand": "DraftKings",
+         "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+         "cta": "Learn More",
+         "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        },
+        {
+         "ad_id": "ad_63",
+         "brand": "DraftKings",
+         "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+         "cta": "Install Now",
+         "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        },
+        {
+         "ad_id": "ad_64",
+         "brand": "DraftKings",
+         "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+         "cta": "Install Now",
+         "media_path": "media/draftkings/football-season-app-1321092556798997.jpg"
+        },
+        {
+         "ad_id": "ad_65",
+         "brand": "DraftKings",
+         "ad_copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+         "cta": "Install Now",
+         "media_path": "media/draftkings/football-season-app-1321092556798997.jpg"
+        },
+        {
+         "ad_id": "ad_66",
+         "brand": "DraftKings",
+         "ad_copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+         "cta": "Install Now",
+         "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2019003145405781568",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "first_session_eligibility_rejection_rate <= 5.0%",
+       "budget_usd": 171.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_63",
+          "scope": {
+           "scope_id": "scope_39"
+          },
+          "spend_usd": 78.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.25,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 4.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_243"
+         ],
+         "source_ids": [
+          "outcome-report_486",
+          "secondary-report_271"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.77,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.25,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_64",
+          "scope": {
+           "scope_id": "scope_39"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 29,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.76,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 3.33,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 30
+          }
+         },
+         "delivery_ids": [
+          "delivery_242"
+         ],
+         "source_ids": [
+          "outcome-report_484",
+          "secondary-report_270"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 56.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.76,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_65",
+          "scope": {
+           "scope_id": "scope_39"
+          },
+          "spend_usd": 82.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_244"
+         ],
+         "source_ids": [
+          "outcome-report_488",
+          "secondary-report_272"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.05,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_66",
+          "scope": {
+           "scope_id": "scope_39"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 32,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.41,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 20.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 40
+          }
+         },
+         "delivery_ids": [
+          "delivery_241"
+         ],
+         "source_ids": [
+          "outcome-report_482",
+          "secondary-report_269"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.56,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.41,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_63",
+          "scope": {
+           "scope_id": "scope_58"
+          },
+          "spend_usd": 57.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 3.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 29
+          }
+         },
+         "delivery_ids": [
+          "delivery_250"
+         ],
+         "source_ids": [
+          "outcome-report_500",
+          "secondary-report_279"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 49.12,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_64",
+          "scope": {
+           "scope_id": "scope_58"
+          },
+          "spend_usd": 61.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.03,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 18.92,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 37
+          }
+         },
+         "delivery_ids": [
+          "delivery_249"
+         ],
+         "source_ids": [
+          "outcome-report_498",
+          "secondary-report_278"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 49.18,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.03,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_65",
+          "scope": {
+           "scope_id": "scope_58"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_252"
+         ],
+         "source_ids": [
+          "outcome-report_504",
+          "secondary-report_281"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.84,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_66",
+          "scope": {
+           "scope_id": "scope_58"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.08,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_251"
+         ],
+         "source_ids": [
+          "outcome-report_502",
+          "secondary-report_280"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 48.08,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.08,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_63",
+          "scope": {
+           "scope_id": "scope_73"
+          },
+          "spend_usd": 74.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 13
+          }
+         },
+         "delivery_ids": [
+          "delivery_240"
+         ],
+         "source_ids": [
+          "outcome-report_480",
+          "secondary-report_268"
+         ],
+         "flags": [
+          "low sample: secondary denominator 13 < 20"
+         ],
+         "outcomes_per_100_usd": 16.22,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.17,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_64",
+          "scope": {
+           "scope_id": "scope_73"
+          },
+          "spend_usd": 54.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 19.23,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_237"
+         ],
+         "source_ids": [
+          "outcome-report_474",
+          "secondary-report_264"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.89,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_65",
+          "scope": {
+           "scope_id": "scope_73"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.58,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 5.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_238"
+         ],
+         "source_ids": [
+          "outcome-report_476",
+          "secondary-report_265"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 27.94,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.58,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_66",
+          "scope": {
+           "scope_id": "scope_73"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_239"
+         ],
+         "source_ids": [
+          "outcome-report_478",
+          "secondary-report_266"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-09-21"
+         ],
+         "outcomes_per_100_usd": 20.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_63",
+          "scope": {
+           "scope_id": "scope_99"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.44,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 4.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_246"
+         ],
+         "source_ids": [
+          "outcome-report_492",
+          "secondary-report_274"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 29.03,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.44,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_64",
+          "scope": {
+           "scope_id": "scope_99"
+          },
+          "spend_usd": 82.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.83,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 13
+          }
+         },
+         "delivery_ids": [
+          "delivery_248"
+         ],
+         "source_ids": [
+          "outcome-report_496",
+          "secondary-report_277"
+         ],
+         "flags": [
+          "low sample: secondary denominator 13 < 20"
+         ],
+         "outcomes_per_100_usd": 14.63,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.83,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_65",
+          "scope": {
+           "scope_id": "scope_99"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_247"
+         ],
+         "source_ids": [
+          "outcome-report_494",
+          "secondary-report_275"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-09-21"
+         ],
+         "outcomes_per_100_usd": 25.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_66",
+          "scope": {
+           "scope_id": "scope_99"
+          },
+          "spend_usd": 79.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.59,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_session_eligibility_rejection_rate",
+           "value": 18.52,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 5.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_245"
+         ],
+         "source_ids": [
+          "outcome-report_490",
+          "secondary-report_273"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 27.85,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.59,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_63",
+          "scope": {
+           "scope_id": "scope_99"
+          },
+          "allocation_usd": 70.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 101.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17411160894450958061",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_99\"},\"allocation_usd\":70}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_63",
+         "scope": {
+          "scope_id": "scope_99"
+         },
+         "allocation_usd": 70
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 70.0,
+       "unallocated_budget_usd": 101.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_1416405678468361145",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"The plan funds ad_63 in scope_99 (designated area B, English Android audience) up to its maximum spend cap of USD 70.0, achieving an efficient cost per eligible attributed first app open of USD 3.44 while meeting the secondary rejection rate limit of 4.0% (\\u003c= 5.0%). Area B Spanish inventory (scope_58) and area A Spanish inventory (scope_39) are excluded due to zero eligibility, while area A English inventory (scope_73) is excluded because its scope cap is set to USD 0.0. The remaining USD 101.0 of the total USD 171.0 budget is left unallocated because other ads in eligible scopes fail secondary limits or have pending secondary metrics. Success is measured by counting one eligible first app open following a new install attributed to the ad.\",\"evidence_refs\":[{\"detail\":\"Case 15 request with budget USD 171.0 and secondary limit 5.0%\",\"source_id\":\"case_15\"},{\"source_id\":\"scope_99\",\"detail\":\"Scope 99 designated area B Android en-US eligible with cap USD 70.0\"},{\"source_id\":\"scope_58\",\"detail\":\"Scope 58 designated area B Android es-US ineligible archive\"},{\"detail\":\"Scope 73 designated area A iOS en-US eligible with cap USD 0.0\",\"source_id\":\"scope_73\"},{\"source_id\":\"scope_39\",\"detail\":\"Scope 39 designated area A iOS es-US ineligible\"},{\"detail\":\"Delivery 246 / outcome-report 492 / secondary-report 274 for ad_63 in scope 99 showing confirmed CPO USD 3.44 and rejection rate 4.0%\",\"source_id\":\"delivery_246\"}],\"creative_recommendations\":[],\"allocations\":[{\"ad_variant_id\":\"ad_63\",\"allocation_usd\":70,\"scope\":{\"scope_id\":\"scope_99\"}}],\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2789,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4097,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4159,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4056
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3358,
+    "output_tokens": 485,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6085
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_63",
+       "scope": {
+        "scope_id": "scope_99"
+       },
+       "allocation_usd": 70
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:17:23",
+  "cost_usd": 0.0
+ }
+}

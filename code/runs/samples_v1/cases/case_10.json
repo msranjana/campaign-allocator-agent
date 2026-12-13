@@ -1,0 +1,1872 @@
+{
+ "row": {
+  "case_id": "case_10",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "allocation_usd": 103
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.06,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_10",
+    "detail": "Case 10 budget is USD 177.0 with secondary limit fold8_switcher_return_rate <= 8.0%"
+   },
+   {
+    "source_id": "scope_36",
+    "detail": "Texas scope_36 is eligible with a spend cap of USD 77.0"
+   },
+   {
+    "source_id": "scope_42",
+    "detail": "California scope_42 is eligible with a spend cap of USD 103.0"
+   },
+   {
+    "source_id": "outcome-report_308",
+    "detail": "ad_41 on scope_42 has confirmed CPO and secondary return rate meeting limit"
+   },
+   {
+    "source_id": "outcome-report_324",
+    "detail": "ad_41 on scope_36 has confirmed CPO and secondary return rate meeting limit"
+   }
+  ],
+  "rationale": "We allocate the USD 177.0 budget entirely to ad_41 across the two eligible US markets based on confirmed primary performance and satisfying the return rate limit. California (scope_42) receives USD 103.0, hitting its exact scope cap, while Texas (scope_36) receives the remaining USD 74.0. If finance released another dollar, the Texas placement (ad_41 on scope_36) would still have room, as its scope cap is USD 77.0 with USD 3.0 remaining unallocated."
+ },
+ "trace": {
+  "case_id": "case_10",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:10:48",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14361119586001764871",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_14361119586001765962",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_10",
+        "campaign_id": "campaign_09",
+        "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+        "as_of": "2026-03-21",
+        "decision_deadline": "2026-03-24",
+        "budget_usd": 177.0,
+        "objective": "cost_per_outcome",
+        "success_event": "retained_eligible_fold8_switcher_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "fold8_switcher_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_01",
+         "country": "KR",
+         "region": "Seoul",
+         "audience": "working professionals considering a foldable phone",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "ko-KR",
+         "age_band": "25–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_36",
+         "country": "US",
+         "region": "Texas",
+         "audience": "eligible phone switcher households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 77.0
+        },
+        {
+         "scope_id": "scope_42",
+         "country": "US",
+         "region": "California",
+         "audience": "eligible phone switcher households",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 103.0
+        },
+        {
+         "scope_id": "scope_45",
+         "country": "AU",
+         "region": "Sydney",
+         "audience": "mobile shoppers comparing foldable phones for work and travel",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-AU",
+         "age_band": "25–54",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_156",
+         "brand": "Samsung",
+         "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_194",
+         "brand": "Samsung",
+         "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_195",
+         "brand": "Samsung",
+         "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_41",
+         "brand": "Samsung",
+         "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_42",
+         "brand": "Samsung",
+         "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_43",
+         "brand": "Samsung",
+         "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_45",
+         "brand": "Samsung",
+         "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_44",
+         "brand": "Google Pixel",
+         "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+         "cta": "Learn more",
+         "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "fold8_switcher_return_rate <= 8.0%",
+       "budget_usd": 177.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_01"
+          },
+          "spend_usd": 61.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 4.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_159"
+         ],
+         "source_ids": [
+          "outcome-report_318",
+          "secondary-report_177"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.79,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_01"
+          },
+          "spend_usd": 54.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.18,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_160"
+         ],
+         "source_ids": [
+          "outcome-report_320",
+          "secondary-report_178"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 31.48,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.18,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_43",
+          "scope": {
+           "scope_id": "scope_01"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.09,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_158"
+         ],
+         "source_ids": [
+          "outcome-report_316",
+          "secondary-report_176"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.35,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.09,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_45",
+          "scope": {
+           "scope_id": "scope_01"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.27,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 18.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_157"
+         ],
+         "source_ids": [
+          "outcome-report_314",
+          "secondary-report_175"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 44.07,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.27,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_36"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.92,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_162"
+         ],
+         "source_ids": [
+          "outcome-report_324",
+          "secondary-report_180"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 20.31,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.92,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_36"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 7,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 8.43,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 12.5,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 8
+          }
+         },
+         "delivery_ids": [
+          "delivery_164"
+         ],
+         "source_ids": [
+          "outcome-report_328",
+          "secondary-report_183"
+         ],
+         "flags": [
+          "low sample: secondary denominator 8 < 20",
+          "low sample: 7 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 11.86,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.43,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_43",
+          "scope": {
+           "scope_id": "scope_36"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.65,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 19.05,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_161"
+         ],
+         "source_ids": [
+          "outcome-report_322",
+          "secondary-report_179"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 27.42,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.65,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_45",
+          "scope": {
+           "scope_id": "scope_36"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 9,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 8.56,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_163"
+         ],
+         "source_ids": [
+          "outcome-report_326",
+          "secondary-report_181"
+         ],
+         "flags": [
+          "low sample: 9 outcomes < 10"
+         ],
+         "secondary_settles_on": [
+          "2026-03-22"
+         ],
+         "outcomes_per_100_usd": 11.69,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.56,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_42"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 6.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 15
+          }
+         },
+         "delivery_ids": [
+          "delivery_154"
+         ],
+         "source_ids": [
+          "outcome-report_308",
+          "secondary-report_171"
+         ],
+         "flags": [
+          "low sample: secondary denominator 15 < 20"
+         ],
+         "outcomes_per_100_usd": 21.88,
+         "scope_eligible": true,
+         "scope_cap_usd": 103.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.57,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_42"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.06,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 19.05,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_153"
+         ],
+         "source_ids": [
+          "outcome-report_306",
+          "secondary-report_170"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.69,
+         "scope_eligible": true,
+         "scope_cap_usd": 103.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.06,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_43",
+          "scope": {
+           "scope_id": "scope_42"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 9,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_155"
+         ],
+         "source_ids": [
+          "outcome-report_310",
+          "secondary-report_172"
+         ],
+         "flags": [
+          "low sample: 9 outcomes < 10"
+         ],
+         "secondary_settles_on": [
+          "2026-03-22"
+         ],
+         "outcomes_per_100_usd": 13.64,
+         "scope_eligible": true,
+         "scope_cap_usd": 103.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_45",
+          "scope": {
+           "scope_id": "scope_42"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 6,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 10.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 14.29,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 7
+          }
+         },
+         "delivery_ids": [
+          "delivery_156"
+         ],
+         "source_ids": [
+          "outcome-report_312",
+          "secondary-report_174"
+         ],
+         "flags": [
+          "low sample: secondary denominator 7 < 20",
+          "low sample: 6 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 9.68,
+         "scope_eligible": true,
+         "scope_cap_usd": 103.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 10.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_45"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.07,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 18.18,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 33
+          }
+         },
+         "delivery_ids": [
+          "delivery_165"
+         ],
+         "source_ids": [
+          "outcome-report_330",
+          "secondary-report_184"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 48.21,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.07,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_45"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.22,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 5.26,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 19
+          }
+         },
+         "delivery_ids": [
+          "delivery_168"
+         ],
+         "source_ids": [
+          "outcome-report_336",
+          "secondary-report_187"
+         ],
+         "flags": [
+          "low sample: secondary denominator 19 < 20"
+         ],
+         "outcomes_per_100_usd": 31.03,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.22,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_43",
+          "scope": {
+           "scope_id": "scope_45"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.15,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 4.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_167"
+         ],
+         "source_ids": [
+          "outcome-report_334",
+          "secondary-report_186"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 31.75,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.15,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_45",
+          "scope": {
+           "scope_id": "scope_45"
+          },
+          "spend_usd": 67.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "fold8_switcher_return_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_166"
+         ],
+         "source_ids": [
+          "outcome-report_332",
+          "secondary-report_185"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.84,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_42"
+          },
+          "allocation_usd": 103.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_36"
+          },
+          "allocation_usd": 74.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": [
+        {
+         "segment_report_id": "video-segment_115",
+         "delivery_id": "delivery_157",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 947,
+         "playbacks_at_end": 722,
+         "cta_clicks": 9,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_45",
+         "scope_id": "scope_01",
+         "window": "0.000s-1.835s",
+         "retention_pct": 76.24,
+         "cta_clicks_per_100_playbacks_at_start": 0.95
+        },
+        {
+         "segment_report_id": "video-segment_116",
+         "delivery_id": "delivery_157",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 722,
+         "playbacks_at_end": 352,
+         "cta_clicks": 5,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_45",
+         "scope_id": "scope_01",
+         "window": "1.835s-7.799s",
+         "retention_pct": 48.75,
+         "cta_clicks_per_100_playbacks_at_start": 0.69
+        },
+        {
+         "segment_report_id": "video-segment_117",
+         "delivery_id": "delivery_158",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 1146,
+         "playbacks_at_end": 780,
+         "cta_clicks": 3,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_43",
+         "scope_id": "scope_01",
+         "window": "0.000s-3.462s",
+         "retention_pct": 68.06,
+         "cta_clicks_per_100_playbacks_at_start": 0.26
+        },
+        {
+         "segment_report_id": "video-segment_118",
+         "delivery_id": "delivery_158",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 780,
+         "playbacks_at_end": 653,
+         "cta_clicks": 1,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_43",
+         "scope_id": "scope_01",
+         "window": "3.462s-4.963s",
+         "retention_pct": 83.72,
+         "cta_clicks_per_100_playbacks_at_start": 0.13
+        },
+        {
+         "segment_report_id": "video-segment_119",
+         "delivery_id": "delivery_159",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 1036,
+         "playbacks_at_end": 713,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_41",
+         "scope_id": "scope_01",
+         "window": "0.000s-3.462s",
+         "retention_pct": 68.82,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_120",
+         "delivery_id": "delivery_159",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 713,
+         "playbacks_at_end": 621,
+         "cta_clicks": 1,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_41",
+         "scope_id": "scope_01",
+         "window": "3.462s-4.963s",
+         "retention_pct": 87.1,
+         "cta_clicks_per_100_playbacks_at_start": 0.14
+        },
+        {
+         "segment_report_id": "video-segment_121",
+         "delivery_id": "delivery_160",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 919,
+         "playbacks_at_end": 717,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_42",
+         "scope_id": "scope_01",
+         "window": "0.000s-1.835s",
+         "retention_pct": 78.02,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_122",
+         "delivery_id": "delivery_160",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 717,
+         "playbacks_at_end": 342,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_42",
+         "scope_id": "scope_01",
+         "window": "1.835s-7.799s",
+         "retention_pct": 47.7,
+         "cta_clicks_per_100_playbacks_at_start": 0.28
+        },
+        {
+         "segment_report_id": "video-segment_123",
+         "delivery_id": "delivery_161",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 1070,
+         "playbacks_at_end": 653,
+         "cta_clicks": 6,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_43",
+         "scope_id": "scope_36",
+         "window": "0.000s-3.462s",
+         "retention_pct": 61.03,
+         "cta_clicks_per_100_playbacks_at_start": 0.56
+        },
+        {
+         "segment_report_id": "video-segment_124",
+         "delivery_id": "delivery_161",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 653,
+         "playbacks_at_end": 600,
+         "cta_clicks": 21,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_43",
+         "scope_id": "scope_36",
+         "window": "3.462s-4.963s",
+         "retention_pct": 91.88,
+         "cta_clicks_per_100_playbacks_at_start": 3.22
+        },
+        {
+         "segment_report_id": "video-segment_125",
+         "delivery_id": "delivery_162",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 809,
+         "playbacks_at_end": 506,
+         "cta_clicks": 8,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_36",
+         "window": "0.000s-3.462s",
+         "retention_pct": 62.55,
+         "cta_clicks_per_100_playbacks_at_start": 0.99
+        },
+        {
+         "segment_report_id": "video-segment_126",
+         "delivery_id": "delivery_162",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 506,
+         "playbacks_at_end": 415,
+         "cta_clicks": 4,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_36",
+         "window": "3.462s-4.963s",
+         "retention_pct": 82.02,
+         "cta_clicks_per_100_playbacks_at_start": 0.79
+        },
+        {
+         "segment_report_id": "video-segment_127",
+         "delivery_id": "delivery_163",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 891,
+         "playbacks_at_end": 606,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_45",
+         "scope_id": "scope_36",
+         "window": "0.000s-1.835s",
+         "retention_pct": 68.01,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_128",
+         "delivery_id": "delivery_163",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 606,
+         "playbacks_at_end": 217,
+         "cta_clicks": 7,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_45",
+         "scope_id": "scope_36",
+         "window": "1.835s-7.799s",
+         "retention_pct": 35.81,
+         "cta_clicks_per_100_playbacks_at_start": 1.16
+        },
+        {
+         "segment_report_id": "video-segment_129",
+         "delivery_id": "delivery_164",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 667,
+         "playbacks_at_end": 555,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_42",
+         "scope_id": "scope_36",
+         "window": "0.000s-1.835s",
+         "retention_pct": 83.21,
+         "cta_clicks_per_100_playbacks_at_start": 0.3
+        },
+        {
+         "segment_report_id": "video-segment_130",
+         "delivery_id": "delivery_164",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 555,
+         "playbacks_at_end": 286,
+         "cta_clicks": 8,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_42",
+         "scope_id": "scope_36",
+         "window": "1.835s-7.799s",
+         "retention_pct": 51.53,
+         "cta_clicks_per_100_playbacks_at_start": 1.44
+        },
+        {
+         "segment_report_id": "video-segment_107",
+         "delivery_id": "delivery_153",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 516,
+         "playbacks_at_end": 362,
+         "cta_clicks": 3,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_42",
+         "scope_id": "scope_42",
+         "window": "0.000s-1.835s",
+         "retention_pct": 70.16,
+         "cta_clicks_per_100_playbacks_at_start": 0.58
+        },
+        {
+         "segment_report_id": "video-segment_108",
+         "delivery_id": "delivery_153",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 362,
+         "playbacks_at_end": 190,
+         "cta_clicks": 6,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_42",
+         "scope_id": "scope_42",
+         "window": "1.835s-7.799s",
+         "retention_pct": 52.49,
+         "cta_clicks_per_100_playbacks_at_start": 1.66
+        },
+        {
+         "segment_report_id": "video-segment_109",
+         "delivery_id": "delivery_154",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 606,
+         "playbacks_at_end": 382,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_42",
+         "window": "0.000s-3.462s",
+         "retention_pct": 63.04,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_110",
+         "delivery_id": "delivery_154",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 382,
+         "playbacks_at_end": 350,
+         "cta_clicks": 0,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_42",
+         "window": "3.462s-4.963s",
+         "retention_pct": 91.62,
+         "cta_clicks_per_100_playbacks_at_start": 0.0
+        },
+        {
+         "segment_report_id": "video-segment_111",
+         "delivery_id": "delivery_155",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 664,
+         "playbacks_at_end": 412,
+         "cta_clicks": 4,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_43",
+         "scope_id": "scope_42",
+         "window": "0.000s-3.462s",
+         "retention_pct": 62.05,
+         "cta_clicks_per_100_playbacks_at_start": 0.6
+        },
+        {
+         "segment_report_id": "video-segment_112",
+         "delivery_id": "delivery_155",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 412,
+         "playbacks_at_end": 349,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_43",
+         "scope_id": "scope_42",
+         "window": "3.462s-4.963s",
+         "retention_pct": 84.71,
+         "cta_clicks_per_100_playbacks_at_start": 0.49
+        },
+        {
+         "segment_report_id": "video-segment_113",
+         "delivery_id": "delivery_156",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 721,
+         "playbacks_at_end": 559,
+         "cta_clicks": 8,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_45",
+         "scope_id": "scope_42",
+         "window": "0.000s-1.835s",
+         "retention_pct": 77.53,
+         "cta_clicks_per_100_playbacks_at_start": 1.11
+        },
+        {
+         "segment_report_id": "video-segment_114",
+         "delivery_id": "delivery_156",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 559,
+         "playbacks_at_end": 314,
+         "cta_clicks": 40,
+         "reported_on": "2026-03-16",
+         "ad_id": "ad_45",
+         "scope_id": "scope_42",
+         "window": "1.835s-7.799s",
+         "retention_pct": 56.17,
+         "cta_clicks_per_100_playbacks_at_start": 7.16
+        },
+        {
+         "segment_report_id": "video-segment_131",
+         "delivery_id": "delivery_165",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 1089,
+         "playbacks_at_end": 640,
+         "cta_clicks": 22,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_45",
+         "window": "0.000s-3.462s",
+         "retention_pct": 58.77,
+         "cta_clicks_per_100_playbacks_at_start": 2.02
+        },
+        {
+         "segment_report_id": "video-segment_132",
+         "delivery_id": "delivery_165",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 640,
+         "playbacks_at_end": 544,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_41",
+         "scope_id": "scope_45",
+         "window": "3.462s-4.963s",
+         "retention_pct": 85.0,
+         "cta_clicks_per_100_playbacks_at_start": 0.31
+        },
+        {
+         "segment_report_id": "video-segment_133",
+         "delivery_id": "delivery_166",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 614,
+         "playbacks_at_end": 414,
+         "cta_clicks": 1,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_45",
+         "scope_id": "scope_45",
+         "window": "0.000s-1.835s",
+         "retention_pct": 67.43,
+         "cta_clicks_per_100_playbacks_at_start": 0.16
+        },
+        {
+         "segment_report_id": "video-segment_134",
+         "delivery_id": "delivery_166",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 414,
+         "playbacks_at_end": 152,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_45",
+         "scope_id": "scope_45",
+         "window": "1.835s-7.799s",
+         "retention_pct": 36.71,
+         "cta_clicks_per_100_playbacks_at_start": 0.48
+        },
+        {
+         "segment_report_id": "video-segment_135",
+         "delivery_id": "delivery_167",
+         "segment_start_ms": 0,
+         "segment_end_ms": 3462,
+         "playbacks_at_start": 598,
+         "playbacks_at_end": 400,
+         "cta_clicks": 10,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_43",
+         "scope_id": "scope_45",
+         "window": "0.000s-3.462s",
+         "retention_pct": 66.89,
+         "cta_clicks_per_100_playbacks_at_start": 1.67
+        },
+        {
+         "segment_report_id": "video-segment_136",
+         "delivery_id": "delivery_167",
+         "segment_start_ms": 3462,
+         "segment_end_ms": 4963,
+         "playbacks_at_start": 400,
+         "playbacks_at_end": 325,
+         "cta_clicks": 5,
+         "reported_on": "2026-03-15",
+         "ad_id": "ad_43",
+         "scope_id": "scope_45",
+         "window": "3.462s-4.963s",
+         "retention_pct": 81.25,
+         "cta_clicks_per_100_playbacks_at_start": 1.25
+        },
+        {
+         "segment_report_id": "video-segment_137",
+         "delivery_id": "delivery_168",
+         "segment_start_ms": 0,
+         "segment_end_ms": 1835,
+         "playbacks_at_start": 424,
+         "playbacks_at_end": 320,
+         "cta_clicks": 2,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_42",
+         "scope_id": "scope_45",
+         "window": "0.000s-1.835s",
+         "retention_pct": 75.47,
+         "cta_clicks_per_100_playbacks_at_start": 0.47
+        },
+        {
+         "segment_report_id": "video-segment_138",
+         "delivery_id": "delivery_168",
+         "segment_start_ms": 1835,
+         "segment_end_ms": 7799,
+         "playbacks_at_start": 320,
+         "playbacks_at_end": 143,
+         "cta_clicks": 16,
+         "reported_on": "2026-03-17",
+         "ad_id": "ad_42",
+         "scope_id": "scope_45",
+         "window": "1.835s-7.799s",
+         "retention_pct": 44.69,
+         "cta_clicks_per_100_playbacks_at_start": 5.0
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12209944787397699155",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_42\"},\"ad_variant_id\":\"ad_41\",\"allocation_usd\":103},{\"scope\":{\"scope_id\":\"scope_46\"},\"allocation_usd\":74,\"ad_variant_id\":\"ad_41\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_42"
+         },
+         "ad_variant_id": "ad_41",
+         "allocation_usd": 103
+        },
+        {
+         "scope": {
+          "scope_id": "scope_46"
+         },
+         "allocation_usd": 74,
+         "ad_variant_id": "ad_41"
+        }
+       ]
+      },
+      "output": {
+       "ok": false,
+       "violations": [
+        "ad_41@scope_46: scope is not one of this case's scopes"
+       ],
+       "warnings": [],
+       "total_allocated_usd": 177.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7695955015159898099",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_42\"},\"ad_variant_id\":\"ad_41\",\"allocation_usd\":103},{\"scope\":{\"scope_id\":\"scope_36\"},\"allocation_usd\":74,\"ad_variant_id\":\"ad_41\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_42"
+         },
+         "ad_variant_id": "ad_41",
+         "allocation_usd": 103
+        },
+        {
+         "scope": {
+          "scope_id": "scope_36"
+         },
+         "allocation_usd": 74,
+         "ad_variant_id": "ad_41"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 177.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3805980431718765806",
+       "name": "submit_plan",
+       "arguments": "{\"comparisons\":[],\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"allocation_usd\":103,\"scope\":{\"scope_id\":\"scope_42\"}},{\"scope\":{\"scope_id\":\"scope_36\"},\"ad_variant_id\":\"ad_41\",\"allocation_usd\":74}],\"creative_recommendations\":[],\"rationale\":\"We allocate the USD 177.0 budget entirely to ad_41 across the two eligible US markets based on confirmed primary performance and satisfying the return rate limit. California (scope_42) receives USD 103.0, hitting its exact scope cap, while Texas (scope_36) receives the remaining USD 74.0. If finance released another dollar, the Texas placement (ad_41 on scope_36) would still have room, as its scope cap is USD 77.0 with USD 3.0 remaining unallocated.\",\"evidence_refs\":[{\"detail\":\"Case 10 budget is USD 177.0 with secondary limit fold8_switcher_return_rate \\u003c= 8.0%\",\"source_id\":\"case_10\"},{\"detail\":\"Texas scope_36 is eligible with a spend cap of USD 77.0\",\"source_id\":\"scope_36\"},{\"source_id\":\"scope_42\",\"detail\":\"California scope_42 is eligible with a spend cap of USD 103.0\"},{\"detail\":\"ad_41 on scope_42 has confirmed CPO and secondary return rate meeting limit\",\"source_id\":\"outcome-report_308\"},{\"source_id\":\"outcome-report_324\",\"detail\":\"ad_41 on scope_36 has confirmed CPO and secondary return rate meeting limit\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2785,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 13451,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2358,
+    "output_tokens": 83,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12215
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2522,
+    "output_tokens": 416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12207
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_42"
+       },
+       "ad_variant_id": "ad_41",
+       "allocation_usd": 103
+      },
+      {
+       "scope": {
+        "scope_id": "scope_46"
+       },
+       "allocation_usd": 74,
+       "ad_variant_id": "ad_41"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_42"
+       },
+       "ad_variant_id": "ad_41",
+       "allocation_usd": 103
+      },
+      {
+       "scope": {
+        "scope_id": "scope_36"
+       },
+       "allocation_usd": 74,
+       "ad_variant_id": "ad_41"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:11:11",
+  "cost_usd": 0.0
+ }
+}

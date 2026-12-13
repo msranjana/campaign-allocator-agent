@@ -1,0 +1,1299 @@
+{
+ "row": {
+  "case_id": "case_11",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "allocation_usd": 78
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "allocation_usd": 66
+   }
+  ],
+  "unallocated_budget_usd": 56,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.05,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 90.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.26,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 82.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 94.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 90.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_11",
+    "detail": "Request case_11 with USD 200 budget and 92.0% delivery-success floor."
+   },
+   {
+    "source_id": "scope_17",
+    "detail": "Northeast scope cap USD 78.0 (eligible)."
+   },
+   {
+    "source_id": "scope_96",
+    "detail": "West Coast scope cap USD 66.0 (eligible)."
+   },
+   {
+    "source_id": "outcome-report_338",
+    "detail": "ad_48 in Northeast is the volume leader with 20 confirmed guide downloads."
+   },
+   {
+    "source_id": "secondary-report_188",
+    "detail": "ad_48 delivery success rate in Northeast is 80.0%, creating a 12.0 percentage-point gap below the 92.0% floor."
+   },
+   {
+    "source_id": "secondary-report_189",
+    "detail": "ad_47 in Northeast is fundable with confirmed CPO of $3.73 and 93.75% delivery success rate."
+   },
+   {
+    "source_id": "secondary-report_198",
+    "detail": "ad_48 in West Coast is fundable with confirmed CPO of $4.62 and 94.12% delivery success rate."
+   }
+  ],
+  "rationale": "In NVIDIA's Northeast scope, ad_48 led in volume with 20 confirmed downloads but achieved an 80.0% delivery success rate, resulting in a 12.0 percentage-point gap below the 92.0% contract floor. Funding is allocated to the qualifying placements with the strongest cost evidence: ad_47 in the Northeast (scope cap USD 78.0 at $3.73 CPO) and ad_48 in the West Coast (scope cap USD 66.0 at $4.62 CPO). Total allocated spend is USD 144.0, leaving USD 56.0 unallocated due to strict scope spending caps."
+ },
+ "trace": {
+  "case_id": "case_11",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:10:50",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12342994413176501549",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_12342994413176501504",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_11",
+        "campaign_id": "campaign_10",
+        "question": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor. Compute the percentage-point gap for that volume leader. Then send the next buy to the qualifying Northeast and West Coast placements with the strongest cost evidence. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+        "as_of": "2026-08-07",
+        "decision_deadline": "2026-08-10",
+        "budget_usd": 200.0,
+        "objective": "cost_per_outcome",
+        "success_event": "unique_confirmed_ai_factory_guide_download",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "ai_factory_guide_delivery_success_rate",
+        "secondary_operator": ">=",
+        "secondary_limit_pct": 92.0
+       },
+       "brief_markdown": "# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_17",
+         "country": "US",
+         "region": "Northeast",
+         "audience": "infrastructure architects and engineering leads",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 78.0
+        },
+        {
+         "scope_id": "scope_21",
+         "country": "DE",
+         "region": "Frankfurt",
+         "audience": "data center operations and capacity planning teams",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "de-DE",
+         "age_band": "30–54",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_44",
+         "country": "JP",
+         "region": "Tokyo",
+         "audience": "infrastructure architects at enterprise IT providers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "ja-JP",
+         "age_band": "25–54",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_96",
+         "country": "US",
+         "region": "West Coast",
+         "audience": "infrastructure architects and engineering leads",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 66.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_157",
+         "brand": "NVIDIA",
+         "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_158",
+         "brand": "NVIDIA",
+         "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "See Details",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_46",
+         "brand": "NVIDIA",
+         "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_47",
+         "brand": "NVIDIA",
+         "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+         "cta": "Download",
+         "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        },
+        {
+         "ad_id": "ad_48",
+         "brand": "NVIDIA",
+         "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+         "cta": "Download",
+         "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        },
+        {
+         "ad_id": "ad_49",
+         "brand": "NVIDIA",
+         "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "ai_factory_guide_delivery_success_rate >= 92.0%",
+       "budget_usd": 200.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_17"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.31,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_171"
+         ],
+         "source_ids": [
+          "outcome-report_342",
+          "secondary-report_190"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-08-08"
+         ],
+         "outcomes_per_100_usd": 23.21,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.31,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_17"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.73,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 93.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 15,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_170"
+         ],
+         "source_ids": [
+          "outcome-report_340",
+          "secondary-report_189"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_100_usd": 26.79,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.73,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_48",
+          "scope": {
+           "scope_id": "scope_17"
+          },
+          "spend_usd": 81.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 80.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 20,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_169"
+         ],
+         "source_ids": [
+          "outcome-report_338",
+          "secondary-report_188"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 24.69,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_49",
+          "scope": {
+           "scope_id": "scope_17"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.8,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 90.91,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 10,
+           "denominator": 11
+          }
+         },
+         "delivery_ids": [
+          "delivery_172"
+         ],
+         "source_ids": [
+          "outcome-report_344",
+          "secondary-report_192"
+         ],
+         "flags": [
+          "low sample: secondary denominator 11 < 20"
+         ],
+         "outcomes_per_100_usd": 14.71,
+         "scope_eligible": true,
+         "scope_cap_usd": 78.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.8,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_21"
+          },
+          "spend_usd": 69.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.65,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 96.3,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 26,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_182"
+         ],
+         "source_ids": [
+          "outcome-report_364",
+          "secondary-report_203"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 37.68,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.65,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_21"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.81,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 95.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 21,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_184"
+         ],
+         "source_ids": [
+          "outcome-report_368",
+          "secondary-report_205"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 35.59,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.81,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_48",
+          "scope": {
+           "scope_id": "scope_21"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.64,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 95.65,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 22,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_183"
+         ],
+         "source_ids": [
+          "outcome-report_366",
+          "secondary-report_204"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 37.93,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.64,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_49",
+          "scope": {
+           "scope_id": "scope_21"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.75,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 80.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 28,
+           "denominator": 35
+          }
+         },
+         "delivery_ids": [
+          "delivery_181"
+         ],
+         "source_ids": [
+          "outcome-report_362",
+          "secondary-report_202"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.36,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.75,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_44"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.74,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 95.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 19,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_176"
+         ],
+         "source_ids": [
+          "outcome-report_352",
+          "secondary-report_196"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.54,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.74,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_44"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.93,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 96.43,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 27,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_174"
+         ],
+         "source_ids": [
+          "outcome-report_348",
+          "secondary-report_194"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 51.92,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.93,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_48",
+          "scope": {
+           "scope_id": "scope_44"
+          },
+          "spend_usd": 82.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.73,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 95.65,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 22,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_175"
+         ],
+         "source_ids": [
+          "outcome-report_350",
+          "secondary-report_195"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 26.83,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.73,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_49",
+          "scope": {
+           "scope_id": "scope_44"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 81.08,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 30,
+           "denominator": 37
+          }
+         },
+         "delivery_ids": [
+          "delivery_173"
+         ],
+         "source_ids": [
+          "outcome-report_346",
+          "secondary-report_193"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 38.96,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_96"
+          },
+          "spend_usd": 61.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_179"
+         ],
+         "source_ids": [
+          "outcome-report_358",
+          "secondary-report_199"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-08-08"
+         ],
+         "outcomes_per_100_usd": 22.95,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.36,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_96"
+          },
+          "spend_usd": 81.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.26,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 82.61,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 19,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_177"
+         ],
+         "source_ids": [
+          "outcome-report_354",
+          "secondary-report_197"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.46,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.26,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_48",
+          "scope": {
+           "scope_id": "scope_96"
+          },
+          "spend_usd": 74.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.62,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 94.12,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": true,
+           "numerator": 16,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_178"
+         ],
+         "source_ids": [
+          "outcome-report_356",
+          "secondary-report_198"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 21.62,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.62,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_49",
+          "scope": {
+           "scope_id": "scope_96"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.7,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "ai_factory_guide_delivery_success_rate",
+           "value": 90.91,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 92.0,
+           "meets_limit": false,
+           "numerator": 10,
+           "denominator": 11
+          }
+         },
+         "delivery_ids": [
+          "delivery_180"
+         ],
+         "source_ids": [
+          "outcome-report_360",
+          "secondary-report_201"
+         ],
+         "flags": [
+          "low sample: secondary denominator 11 < 20"
+         ],
+         "outcomes_per_100_usd": 12.99,
+         "scope_eligible": true,
+         "scope_cap_usd": 66.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.7,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_17"
+          },
+          "allocation_usd": 78.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_48",
+          "scope": {
+           "scope_id": "scope_96"
+          },
+          "allocation_usd": 66.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 56.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11663407905758728248",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":78,\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_17\"}},{\"allocation_usd\":66,\"scope\":{\"scope_id\":\"scope_96\"},\"ad_variant_id\":\"ad_48\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 78,
+         "ad_variant_id": "ad_47",
+         "scope": {
+          "scope_id": "scope_17"
+         }
+        },
+        {
+         "allocation_usd": 66,
+         "scope": {
+          "scope_id": "scope_96"
+         },
+         "ad_variant_id": "ad_48"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 144.0,
+       "unallocated_budget_usd": 56.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6470237792736625266",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_17\"},\"allocation_usd\":78,\"ad_variant_id\":\"ad_47\"},{\"scope\":{\"scope_id\":\"scope_96\"},\"allocation_usd\":66,\"ad_variant_id\":\"ad_48\"}],\"evidence_refs\":[{\"source_id\":\"case_11\",\"detail\":\"Request case_11 with USD 200 budget and 92.0% delivery-success floor.\"},{\"source_id\":\"scope_17\",\"detail\":\"Northeast scope cap USD 78.0 (eligible).\"},{\"detail\":\"West Coast scope cap USD 66.0 (eligible).\",\"source_id\":\"scope_96\"},{\"detail\":\"ad_48 in Northeast is the volume leader with 20 confirmed guide downloads.\",\"source_id\":\"outcome-report_338\"},{\"source_id\":\"secondary-report_188\",\"detail\":\"ad_48 delivery success rate in Northeast is 80.0%, creating a 12.0 percentage-point gap below the 92.0% floor.\"},{\"detail\":\"ad_47 in Northeast is fundable with confirmed CPO of $3.73 and 93.75% delivery success rate.\",\"source_id\":\"secondary-report_189\"},{\"source_id\":\"secondary-report_198\",\"detail\":\"ad_48 in West Coast is fundable with confirmed CPO of $4.62 and 94.12% delivery success rate.\"}],\"rationale\":\"In NVIDIA's Northeast scope, ad_48 led in volume with 20 confirmed downloads but achieved an 80.0% delivery success rate, resulting in a 12.0 percentage-point gap below the 92.0% contract floor. Funding is allocated to the qualifying placements with the strongest cost evidence: ad_47 in the Northeast (scope cap USD 78.0 at $3.73 CPO) and ad_48 in the West Coast (scope cap USD 66.0 at $4.62 CPO). Total allocated spend is USD 144.0, leaving USD 56.0 unallocated due to strict scope spending caps.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2790,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 8364,
+    "output_tokens": 86,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3484,
+    "output_tokens": 534,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6088
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 78,
+       "ad_variant_id": "ad_47",
+       "scope": {
+        "scope_id": "scope_17"
+       }
+      },
+      {
+       "allocation_usd": 66,
+       "scope": {
+        "scope_id": "scope_96"
+       },
+       "ad_variant_id": "ad_48"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:11:13",
+  "cost_usd": 0.0
+ }
+}

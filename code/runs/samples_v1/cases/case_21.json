@@ -1,0 +1,1322 @@
+{
+ "row": {
+  "case_id": "case_21",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "allocation_usd": 99
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "allocation_usd": 55
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_96",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_96",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_21",
+    "detail": "Case 21 budget is $154.0 with return rate limit <= 10.0%"
+   },
+   {
+    "source_id": "scope_08",
+    "detail": "New York scope_08 eligibility and $71.0 spend cap"
+   },
+   {
+    "source_id": "scope_68",
+    "detail": "California scope_68 eligibility and $99.0 spend cap"
+   },
+   {
+    "source_id": "secondary-report_377",
+    "detail": "California ad_92 delivery outcome and secondary report showing 5.88% return rate"
+   },
+   {
+    "source_id": "secondary-report_386",
+    "detail": "New York ad_94 delivery outcome and secondary report showing 5.56% return rate"
+   }
+  ],
+  "rationale": "The plan allocates the total $154.0 budget to fund the best fundable ad in each eligible scope: ad_92 in California (scope_68) with $99.0 and ad_94 in New York (scope_08) with $55.0. Both funded ads satisfy the 10.0% return rate ceiling. California's recommended ad_92 has a return rate of 5.88%, providing a 4.12 percentage-point cushion below the ceiling. New York's recommended ad_94 has a return rate of 5.56%, providing a 4.44 percentage-point cushion. Other variants either exceeded the return ceiling or had pending secondary status at the reporting cutoff."
+ },
+ "trace": {
+  "case_id": "case_21",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:17:46",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_15680793022525322465",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_21",
+        "campaign_id": "campaign_20",
+        "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+        "as_of": "2026-09-30",
+        "decision_deadline": "2026-10-03",
+        "budget_usd": 154.0,
+        "objective": "cost_per_outcome",
+        "success_event": "retained_eligible_air_monarch_iv_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "air_monarch_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_08",
+         "country": "US",
+         "region": "New York",
+         "audience": "eligible Air Monarch IV shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 71.0
+        },
+        {
+         "scope_id": "scope_68",
+         "country": "US",
+         "region": "California",
+         "audience": "eligible Air Monarch IV shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 99.0
+        },
+        {
+         "scope_id": "scope_89",
+         "country": "MX",
+         "region": "Guadalajara",
+         "audience": "gym members and recreational sports shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "es-MX",
+         "age_band": "25–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_97",
+         "country": "BR",
+         "region": "São Paulo",
+         "audience": "shoppers looking for sneakers for everyday wear",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "pt-BR",
+         "age_band": "18–34",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_173",
+         "brand": "Nike",
+         "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_218",
+         "brand": "Nike",
+         "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        },
+        {
+         "ad_id": "ad_219",
+         "brand": "Nike",
+         "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_92",
+         "brand": "Nike",
+         "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_93",
+         "brand": "Nike",
+         "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+         "cta": "See available sizes",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        },
+        {
+         "ad_id": "ad_94",
+         "brand": "Nike",
+         "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_96",
+         "brand": "Nike",
+         "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_95",
+         "brand": "New Balance",
+         "ad_copy": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+         "cta": "Get Directions",
+         "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4474641020354310172",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "air_monarch_return_rate <= 10.0%",
+       "budget_usd": 154.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_08"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 9,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.11,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 10
+          }
+         },
+         "delivery_ids": [
+          "delivery_348"
+         ],
+         "source_ids": [
+          "outcome-report_696",
+          "secondary-report_389"
+         ],
+         "flags": [
+          "low sample: secondary denominator 10 < 20",
+          "low sample: 9 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 16.36,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.11,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_93",
+          "scope": {
+           "scope_id": "scope_08"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.21,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 17.39,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_345"
+         ],
+         "source_ids": [
+          "outcome-report_690",
+          "secondary-report_385"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.75,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.21,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_94",
+          "scope": {
+           "scope_id": "scope_08"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.71,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_346"
+         ],
+         "source_ids": [
+          "outcome-report_692",
+          "secondary-report_386"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 21.25,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.71,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_96",
+          "scope": {
+           "scope_id": "scope_08"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.92,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_347"
+         ],
+         "source_ids": [
+          "outcome-report_694",
+          "secondary-report_387"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-10-01"
+         ],
+         "outcomes_per_100_usd": 16.88,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.92,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_68"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.94,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 5.88,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_338"
+         ],
+         "source_ids": [
+          "outcome-report_676",
+          "secondary-report_377"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 25.4,
+         "scope_eligible": true,
+         "scope_cap_usd": 99.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.94,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_93",
+          "scope": {
+           "scope_id": "scope_68"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.5,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_339"
+         ],
+         "source_ids": [
+          "outcome-report_678",
+          "secondary-report_378"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-10-01"
+         ],
+         "outcomes_per_100_usd": 22.22,
+         "scope_eligible": true,
+         "scope_cap_usd": 99.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.5,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_94",
+          "scope": {
+           "scope_id": "scope_68"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 11,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.27,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 8.33,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 12
+          }
+         },
+         "delivery_ids": [
+          "delivery_340"
+         ],
+         "source_ids": [
+          "outcome-report_680",
+          "secondary-report_380"
+         ],
+         "flags": [
+          "low sample: secondary denominator 12 < 20"
+         ],
+         "outcomes_per_100_usd": 13.75,
+         "scope_eligible": true,
+         "scope_cap_usd": 99.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.27,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_96",
+          "scope": {
+           "scope_id": "scope_68"
+          },
+          "spend_usd": 60.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 18.18,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_337"
+         ],
+         "source_ids": [
+          "outcome-report_674",
+          "secondary-report_376"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 99.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_89"
+          },
+          "spend_usd": 50.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.67,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 18.92,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 37
+          }
+         },
+         "delivery_ids": [
+          "delivery_349"
+         ],
+         "source_ids": [
+          "outcome-report_698",
+          "secondary-report_390"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 60.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.67,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_93",
+          "scope": {
+           "scope_id": "scope_89"
+          },
+          "spend_usd": 79.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.59,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_351"
+         ],
+         "source_ids": [
+          "outcome-report_702",
+          "secondary-report_392"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 27.85,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.59,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_94",
+          "scope": {
+           "scope_id": "scope_89"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_352"
+         ],
+         "source_ids": [
+          "outcome-report_704",
+          "secondary-report_393"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_96",
+          "scope": {
+           "scope_id": "scope_89"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_350"
+         ],
+         "source_ids": [
+          "outcome-report_700",
+          "secondary-report_391"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 49.09,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_97"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.22,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_343"
+         ],
+         "source_ids": [
+          "outcome-report_686",
+          "secondary-report_383"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 45.1,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.22,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_93",
+          "scope": {
+           "scope_id": "scope_97"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.24,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_342"
+         ],
+         "source_ids": [
+          "outcome-report_684",
+          "secondary-report_382"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 44.64,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.24,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_94",
+          "scope": {
+           "scope_id": "scope_97"
+          },
+          "spend_usd": 57.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.85,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 4.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_344"
+         ],
+         "source_ids": [
+          "outcome-report_688",
+          "secondary-report_384"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 35.09,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.85,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_96",
+          "scope": {
+           "scope_id": "scope_97"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "air_monarch_return_rate",
+           "value": 18.92,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 37
+          }
+         },
+         "delivery_ids": [
+          "delivery_341"
+         ],
+         "source_ids": [
+          "outcome-report_682",
+          "secondary-report_381"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.67,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.4,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_68"
+          },
+          "allocation_usd": 99.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_94",
+          "scope": {
+           "scope_id": "scope_08"
+          },
+          "allocation_usd": 55.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6515228852835258168",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_68\"},\"ad_variant_id\":\"ad_92\",\"allocation_usd\":99},{\"ad_variant_id\":\"ad_94\",\"allocation_usd\":55,\"scope\":{\"scope_id\":\"scope_08\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_68"
+         },
+         "ad_variant_id": "ad_92",
+         "allocation_usd": 99
+        },
+        {
+         "ad_variant_id": "ad_94",
+         "allocation_usd": 55,
+         "scope": {
+          "scope_id": "scope_08"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 154.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3263547252846600002",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_68\"},\"allocation_usd\":99},{\"allocation_usd\":55,\"scope\":{\"scope_id\":\"scope_08\"},\"ad_variant_id\":\"ad_94\"}],\"rationale\":\"The plan allocates the total $154.0 budget to fund the best fundable ad in each eligible scope: ad_92 in California (scope_68) with $99.0 and ad_94 in New York (scope_08) with $55.0. Both funded ads satisfy the 10.0% return rate ceiling. California's recommended ad_92 has a return rate of 5.88%, providing a 4.12 percentage-point cushion below the ceiling. New York's recommended ad_94 has a return rate of 5.56%, providing a 4.44 percentage-point cushion. Other variants either exceeded the return ceiling or had pending secondary status at the reporting cutoff.\",\"evidence_refs\":[{\"source_id\":\"case_21\",\"detail\":\"Case 21 budget is $154.0 with return rate limit \\u003c= 10.0%\"},{\"detail\":\"New York scope_08 eligibility and $71.0 spend cap\",\"source_id\":\"scope_08\"},{\"source_id\":\"scope_68\",\"detail\":\"California scope_68 eligibility and $99.0 spend cap\"},{\"detail\":\"California ad_92 delivery outcome and secondary report showing 5.88% return rate\",\"source_id\":\"secondary-report_377\"},{\"detail\":\"New York ad_94 delivery outcome and secondary report showing 5.56% return rate\",\"source_id\":\"secondary-report_386\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2786,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2261,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2015
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4401,
+    "output_tokens": 86,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4057
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3465,
+    "output_tokens": 435,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6086
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_68"
+       },
+       "ad_variant_id": "ad_92",
+       "allocation_usd": 99
+      },
+      {
+       "ad_variant_id": "ad_94",
+       "allocation_usd": 55,
+       "scope": {
+        "scope_id": "scope_08"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:18:09",
+  "cost_usd": 0.0
+ }
+}

@@ -1,0 +1,661 @@
+{
+ "row": {
+  "case_id": "case_54",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 10,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 108,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 156,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_54",
+    "detail": "Case 54 budget and limit rules"
+   },
+   {
+    "source_id": "scope_336",
+    "detail": "Scope 336 eligibility and cap USD 160"
+   },
+   {
+    "source_id": "ad-limit_713",
+    "detail": "Ad 41 signed booking quote of USD 150"
+   },
+   {
+    "source_id": "ad-limit_715",
+    "detail": "Ad 42 signed booking quote of USD 71"
+   },
+   {
+    "source_id": "outcome-report_1654",
+    "detail": "Ad 41 historical spend and outcome report (108 outcomes)"
+   },
+   {
+    "source_id": "outcome-report_1653",
+    "detail": "Ad 42 historical spend and outcome report (156 outcomes)"
+   },
+   {
+    "source_id": "secondary-report_894",
+    "detail": "Ad 41 settled secondary return rate of 7.63%"
+   },
+   {
+    "source_id": "secondary-report_895",
+    "detail": "Ad 42 settled secondary return rate of 7.41%"
+   },
+   {
+    "source_id": "delivery_825",
+    "detail": "Ad 41 delivery record"
+   },
+   {
+    "source_id": "delivery_826",
+    "detail": "Ad 42 delivery record"
+   }
+  ],
+  "rationale": "To maximize confirmed retained Fold8 switcher orders in California (scope_336) within the USD 160 budget and 10% return rate ceiling, we evaluate the two signed bookings. Ad 41 (group chats) has a signed booking of USD 150, historical spend of USD 1453.08, and 108 qualifying outcomes, projecting floor((150 / 1453.08) * 108) = 11 retained orders with a 7.63% return rate. Ad 42 (Quick Share) has a signed booking of USD 71, historical spend of USD 1453.08, and 156 qualifying outcomes, projecting floor((71 / 1453.08) * 156) = 7 retained orders with a 7.41% return rate. Both ads meet the return rate ceiling, but Ad 41's signed booking supports 11 retained orders, which is more than Ad 42's 7. We therefore book Ad 41 at its full block amount of USD 150, leaving USD 10 unallocated."
+ },
+ "trace": {
+  "case_id": "case_54",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:49:30",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17746107621220473423",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_54",
+        "campaign_id": "campaign_09",
+        "question": "Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+        "as_of": "2026-03-26",
+        "decision_deadline": "2026-03-29",
+        "budget_usd": 160.0,
+        "objective": "max_confirmed_outcomes",
+        "success_event": "retained_eligible_fold8_switcher_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "eligible_fold8_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_336",
+         "country": "US",
+         "region": "California",
+         "audience": "Phone switchers checking whether their chats and photos will transfer",
+         "platform": "YouTube",
+         "channel": "youtube_in_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "35-54",
+         "eligible": 1,
+         "max_spend_usd": 160.0
+        },
+        {
+         "scope_id": "scope_337",
+         "country": "KR",
+         "region": "Seoul",
+         "audience": "Phone switchers checking whether their chats and photos will transfer",
+         "platform": "YouTube",
+         "channel": "youtube_in_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "35-54",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_156",
+         "brand": "Samsung",
+         "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_194",
+         "brand": "Samsung",
+         "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_195",
+         "brand": "Samsung",
+         "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_41",
+         "brand": "Samsung",
+         "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_42",
+         "brand": "Samsung",
+         "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        },
+        {
+         "ad_id": "ad_43",
+         "brand": "Samsung",
+         "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        },
+        {
+         "ad_id": "ad_45",
+         "brand": "Samsung",
+         "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+         "cta": "Learn More",
+         "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_44",
+         "brand": "Google Pixel",
+         "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+         "cta": "Learn more",
+         "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_801015686987731654",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "max_confirmed_outcomes",
+       "secondary_rule": "eligible_fold8_return_rate <= 10.0%",
+       "budget_usd": 160.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_336"
+          },
+          "spend_usd": 1453.08,
+          "qualifying_outcomes": 108,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 108,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "eligible_fold8_return_rate",
+           "value": 7.63,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 90,
+           "denominator": 1180
+          }
+         },
+         "delivery_ids": [
+          "delivery_825"
+         ],
+         "source_ids": [
+          "outcome-report_1654",
+          "secondary-report_894"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.0743,
+         "cost_per_outcome_usd": 13.45,
+         "scope_eligible": true,
+         "scope_cap_usd": 160.0,
+         "ad_limit_usd": 150.0,
+         "ad_limit_id": "ad-limit_713",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_714",
+           "scope_id": "scope_336",
+           "ad_id": "ad_41",
+           "max_spend_usd": 156.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-23",
+           "reported_on": "2026-03-23",
+           "reason": "Earlier provisional booking quote. The signed quote supersedes it.",
+           "in_effect_at_as_of": true
+          },
+          {
+           "limit_id": "ad-limit_713",
+           "scope_id": "scope_336",
+           "ad_id": "ad_41",
+           "max_spend_usd": 150.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-25",
+           "reported_on": "2026-03-25",
+           "reason": "Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 13.45,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_336"
+          },
+          "spend_usd": 1453.08,
+          "qualifying_outcomes": 156,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 156,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "eligible_fold8_return_rate",
+           "value": 7.41,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 72,
+           "denominator": 972
+          }
+         },
+         "delivery_ids": [
+          "delivery_826"
+         ],
+         "source_ids": [
+          "outcome-report_1653",
+          "secondary-report_895"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.1074,
+         "cost_per_outcome_usd": 9.31,
+         "scope_eligible": true,
+         "scope_cap_usd": 160.0,
+         "ad_limit_usd": 71.0,
+         "ad_limit_id": "ad-limit_715",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_715",
+           "scope_id": "scope_336",
+           "ad_id": "ad_42",
+           "max_spend_usd": 71.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-25",
+           "reported_on": "2026-03-25",
+           "reason": "Signed indivisible booking for the next flight: $71 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 9.31,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_337"
+          },
+          "spend_usd": 1453.08,
+          "qualifying_outcomes": 288,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 288,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "eligible_fold8_return_rate",
+           "value": 7.02,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 60,
+           "denominator": 855
+          }
+         },
+         "delivery_ids": [
+          "delivery_827"
+         ],
+         "source_ids": [
+          "outcome-report_1656",
+          "secondary-report_896"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.1982,
+         "cost_per_outcome_usd": 5.05,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_42",
+          "scope": {
+           "scope_id": "scope_336"
+          },
+          "allocation_usd": 71.0,
+          "why": "rank by max_confirmed_outcomes; bound by ad limit"
+         },
+         {
+          "ad_variant_id": "ad_41",
+          "scope": {
+           "scope_id": "scope_336"
+          },
+          "allocation_usd": 89.0,
+          "why": "rank by max_confirmed_outcomes; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9451134901196934511",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_41\"}"
+      },
+      {
+       "id": "call_9451134901196932610",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_42\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_41"
+      },
+      "output": {
+       "ad_id": "ad_41",
+       "brand": "Samsung",
+       "ad_source": "campaign",
+       "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+       "cta": "Learn More",
+       "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+       "vision": {
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "duration_s": 15.02,
+        "description": "Here is the audit report based on the provided frames:\n\n1. **Opening Scene:** A woman with brown hair sitting in a chair, gesturing and talking in what appears to be a living room setting with bookshelves and abstract art in the background.\n\n2. **Product/Demo First Appearance:** 00:01.90 (A man holding a smartphone while talking to another man on a blue couch).\n\n3. **On-Screen Text Verbatim:**\n   - **00:00.00:** \"SAMSUNG presents\"\n   - **00:01.90:** Graphic overlay effect reading \"~Wi..cr~\"\n   - **00:07.50:** Fine print disclosure at the bottom regarding RCS availability, features, and file transfer limits up to 100MB.\n   - **00:13.10:** \"The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging\"\n\n4. **People, Objects, Background, Framing:**\n   - Multiple people appear across frames: a woman in a counseling/therapy chair, and two men sitting next to each other on a blue sofa discussing messaging.\n   - Backgrounds feature indoor living/office spaces with bookshelves, decorative globes, framed artwork, and warm lighting.\n   - Final product shot (00:13.10) shows two smartphones upright on a wooden surface (one black, one white).\n\n5. **Call to Action / Offers / Markets:** No specific price, offer, call to action, or market name is displayed."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_42"
+      },
+      "output": {
+       "ad_id": "ad_42",
+       "brand": "Samsung",
+       "ad_source": "campaign",
+       "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+       "cta": "Learn More",
+       "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+       "vision": {
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "duration_s": 15.02,
+        "description": "**(1) Opening Scene:** A woman with curly hair sitting on a blue couch in a living room setting, with \"SAMSUNG presents\" overlay.\n\n**(2) Product/Demo/UI Appearance:** The Quick Share feature UI and foldable phone demo first appear at timestamp 00:09.40.\n\n**(3) On-Screen Text (Verbatim):**\n* 00:00.00: \"SAMSUNG presents\"\n* 00:09.40: \"Quick Share\"\n* 00:11.30: \"Quick Share\"\n* 00:13.10: \"The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share\"\n* Subtitles across frames (00:09.40–00:13.10): Legal/fine print regarding Quick Share availability and trademark attribution.\n\n**(4) People, Objects, Background, Framing:**\n* **People:** A woman with curly dark hair in a yellow cardigan, a man in an olive-green cardigan/white tank top, and an older woman with blonde-highlighted hair in a dark textured sweater.\n* **Objects:** Smartphones, folding device, coffee table, couch, wall art, lamps.\n* **Background/Framing:** Indoor living room environment, featuring close-up and medium framing of characters and device demonstrations.\n\n**(5) Call to Action, Price, Incentive, Place, Market:** None."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4469628805388644079",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":150}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_41",
+         "scope": {
+          "scope_id": "scope_336"
+         },
+         "allocation_usd": 150
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 150.0,
+       "unallocated_budget_usd": 10.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17679277334610268017",
+       "name": "submit_plan",
+       "arguments": "{\"comparisons\":[],\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":150}],\"creative_recommendations\":[],\"rationale\":\"To maximize confirmed retained Fold8 switcher orders in California (scope_336) within the USD 160 budget and 10% return rate ceiling, we evaluate the two signed bookings. Ad 41 (group chats) has a signed booking of USD 150, historical spend of USD 1453.08, and 108 qualifying outcomes, projecting floor((150 / 1453.08) * 108) = 11 retained orders with a 7.63% return rate. Ad 42 (Quick Share) has a signed booking of USD 71, historical spend of USD 1453.08, and 156 qualifying outcomes, projecting floor((71 / 1453.08) * 156) = 7 retained orders with a 7.41% return rate. Both ads meet the return rate ceiling, but Ad 41's signed booking supports 11 retained orders, which is more than Ad 42's 7. We therefore book Ad 41 at its full block amount of USD 150, leaving USD 10 unallocated.\",\"evidence_refs\":[{\"detail\":\"Case 54 budget and limit rules\",\"source_id\":\"case_54\"},{\"source_id\":\"scope_336\",\"detail\":\"Scope 336 eligibility and cap USD 160\"},{\"source_id\":\"ad-limit_713\",\"detail\":\"Ad 41 signed booking quote of USD 150\"},{\"detail\":\"Ad 42 signed booking quote of USD 71\",\"source_id\":\"ad-limit_715\"},{\"source_id\":\"outcome-report_1654\",\"detail\":\"Ad 41 historical spend and outcome report (108 outcomes)\"},{\"detail\":\"Ad 42 historical spend and outcome report (156 outcomes)\",\"source_id\":\"outcome-report_1653\"},{\"detail\":\"Ad 41 settled secondary return rate of 7.63%\",\"source_id\":\"secondary-report_894\"},{\"detail\":\"Ad 42 settled secondary return rate of 7.41%\",\"source_id\":\"secondary-report_895\"},{\"detail\":\"Ad 41 delivery record\",\"source_id\":\"delivery_825\"},{\"detail\":\"Ad 42 delivery record\",\"source_id\":\"delivery_826\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3057,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4430,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3883,
+    "output_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2020
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2076,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6071
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2437,
+    "output_tokens": 632,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6067
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_41"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_42"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_41",
+       "scope": {
+        "scope_id": "scope_336"
+       },
+       "allocation_usd": 150
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:50:03",
+  "cost_usd": 0.0
+ }
+}

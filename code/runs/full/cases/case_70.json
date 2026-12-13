@@ -1,0 +1,532 @@
+{
+ "row": {
+  "case_id": "case_70",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_70",
+    "detail": "Request budget USD 125.0 and return rate limit <= 10.0%"
+   },
+   {
+    "source_id": "scope_351",
+    "detail": "Eligible scope 351 for Air Monarch IV in California mobile feed"
+   },
+   {
+    "source_id": "ad_92",
+    "detail": "Winning ad variant ad_92 with copy 'A trainer for days on and off the field...'"
+   },
+   {
+    "source_id": "delivery_846",
+    "detail": "Delivery record for ad_92 in scope 351"
+   },
+   {
+    "source_id": "outcome-report_1703",
+    "detail": "19 confirmed qualifying outcomes for ad_92 with CPO $4.18"
+   },
+   {
+    "source_id": "secondary-report_915",
+    "detail": "Confirmed 7.89% return rate for ad_92, meeting the <= 10.0% limit"
+   },
+   {
+    "source_id": "ad-limit_73",
+    "detail": "Ad spending limit for ad_93"
+   },
+   {
+    "source_id": "outcome-report_1701",
+    "detail": "ad_93 in scope_351: 10 qualifying outcomes on $79.45"
+   },
+   {
+    "source_id": "secondary-report_916",
+    "detail": "ad_93 in scope_351: eligible_air_monarch_iv_return_rate 3/39 = 7.69%"
+   }
+  ],
+  "rationale": "The remaining $125.0 budget is allocated entirely to ad_92 in scope_351, which achieves the lowest cost per retained Air Monarch IV order ($4.18) with a confirmed return rate of 7.89%, safely below the 10.0% limit. Ad_92 far exceeds the client requirement of at least 8 confirmed outcomes with 19 qualifying orders. Alternative ad_93 is less efficient ($7.95 CPO) and constrained by an ad limit. Zero budget is left unallocated, and no creative changes or tests are needed."
+ },
+ "trace": {
+  "case_id": "case_70",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:57:18",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_15839143582022206421",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_70",
+        "campaign_id": "campaign_20",
+        "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+        "as_of": "2026-09-23",
+        "decision_deadline": "2026-09-26",
+        "budget_usd": 125.0,
+        "objective": "cost_per_outcome",
+        "success_event": "retained_eligible_air_monarch_iv_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "eligible_air_monarch_iv_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# Nike · Sell the Air Monarch IV on and off the field\n\n- **Campaign ID** `campaign_20`\n\n## What the campaign is about\n\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Air Monarch IV order.\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\n\n## Budget\n\n- **Total budget** USD 540.\n- **Testing allowance** Up to USD 270 of the total.\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_351",
+         "country": "US",
+         "region": "California",
+         "audience": "Air Monarch IV visitors who opened the size guide",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "55+",
+         "eligible": 1,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_173",
+         "brand": "Nike",
+         "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_218",
+         "brand": "Nike",
+         "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        },
+        {
+         "ad_id": "ad_219",
+         "brand": "Nike",
+         "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_92",
+         "brand": "Nike",
+         "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_93",
+         "brand": "Nike",
+         "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+         "cta": "See available sizes",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        },
+        {
+         "ad_id": "ad_94",
+         "brand": "Nike",
+         "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+        },
+        {
+         "ad_id": "ad_96",
+         "brand": "Nike",
+         "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+         "cta": "Shop Now",
+         "media_path": "media/nike/air-monarch-work-3422506447952881.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_95",
+         "brand": "New Balance",
+         "ad_copy": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+         "cta": "Get Directions",
+         "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9836169091608705963",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "eligible_air_monarch_iv_return_rate <= 10.0%",
+       "budget_usd": 125.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_351"
+          },
+          "spend_usd": 79.45,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.18,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "eligible_air_monarch_iv_return_rate",
+           "value": 7.89,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 3,
+           "denominator": 38
+          }
+         },
+         "delivery_ids": [
+          "delivery_846"
+         ],
+         "source_ids": [
+          "outcome-report_1703",
+          "secondary-report_915"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.91,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.18,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_93",
+          "scope": {
+           "scope_id": "scope_351"
+          },
+          "spend_usd": 79.45,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.95,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "eligible_air_monarch_iv_return_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 3,
+           "denominator": 39
+          }
+         },
+         "delivery_ids": [
+          "delivery_847"
+         ],
+         "source_ids": [
+          "outcome-report_1701",
+          "secondary-report_916"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 12.59,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": 62.0,
+         "ad_limit_id": "ad-limit_73",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_73",
+           "scope_id": "scope_351",
+           "ad_id": "ad_93",
+           "max_spend_usd": 62.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-09-22",
+           "reported_on": "2026-09-22",
+           "reason": "Current approved ceiling for this delivery line.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 7.95,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_92",
+          "scope": {
+           "scope_id": "scope_351"
+          },
+          "allocation_usd": 125.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_3932407684666423563",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_351\"},\"allocation_usd\":125,\"ad_variant_id\":\"ad_92\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_351"
+         },
+         "allocation_usd": 125,
+         "ad_variant_id": "ad_92"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 125.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_10682122559217706872",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_92\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_92"
+      },
+      "output": {
+       "ad_id": "ad_92",
+       "brand": "Nike",
+       "ad_source": "campaign",
+       "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+       "cta": "Shop Now",
+       "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+       "vision": {
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "description": "(1) The opening scene shows a single Nike Air Monarch IV sneaker against a clean white background.\n\n(2) The product appears immediately at 00:00.\n\n(3) There is no on-screen text in this image.\n\n(4) The visual features a single white sneaker with navy blue accents, positioned horizontally in a side-profile view facing right. It features a leather upper, a curved Nike swoosh logo on the side, perforated details on the toe box, laces, and the word \"AIR\" printed on the heel midsole. The background is a plain solid white with a subtle drop shadow beneath the sneaker.\n\n(5) There is no call to action, price, incentive, place, or market name visible in the image."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11463492284152354206",
+       "name": "submit_plan",
+       "arguments": "{\"comparisons\":[],\"creative_recommendations\":[],\"rationale\":\"The remaining $125.0 budget is allocated entirely to ad_92 in scope_351, which achieves the lowest cost per retained Air Monarch IV order ($4.18) with a confirmed return rate of 7.89%, safely below the 10.0% limit. Ad_92 far exceeds the client requirement of at least 8 confirmed outcomes with 19 qualifying orders. Alternative ad_93 is less efficient ($7.95 CPO) and constrained by an ad limit. Zero budget is left unallocated, and no creative changes or tests are needed.\",\"evidence_refs\":[{\"detail\":\"Request budget USD 125.0 and return rate limit \\u003c= 10.0%\",\"source_id\":\"case_70\"},{\"source_id\":\"scope_351\",\"detail\":\"Eligible scope 351 for Air Monarch IV in California mobile feed\"},{\"source_id\":\"ad_92\",\"detail\":\"Winning ad variant ad_92 with copy 'A trainer for days on and off the field...'\"},{\"source_id\":\"delivery_846\",\"detail\":\"Delivery record for ad_92 in scope 351\"},{\"detail\":\"19 confirmed qualifying outcomes for ad_92 with CPO $4.18\",\"source_id\":\"outcome-report_1703\"},{\"source_id\":\"secondary-report_915\",\"detail\":\"Confirmed 7.89% return rate for ad_92, meeting the \\u003c= 10.0% limit\"},{\"detail\":\"Ad spending limit for ad_93\",\"source_id\":\"ad-limit_73\"}],\"allocations\":[{\"allocation_usd\":125,\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"}}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3016,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4210,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3030,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3813,
+    "output_tokens": 21,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2289,
+    "output_tokens": 439,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4032
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_351"
+       },
+       "allocation_usd": 125,
+       "ad_variant_id": "ad_92"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_92"
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:57:35",
+  "cost_usd": 0.0
+ }
+}

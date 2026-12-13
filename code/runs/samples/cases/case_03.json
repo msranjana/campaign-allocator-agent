@@ -1,0 +1,1613 @@
+{
+ "row": {
+  "case_id": "case_03",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "allocation_usd": 73
+   }
+  ],
+  "unallocated_budget_usd": 112,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 14,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_07",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 6,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_08",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 17,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 8,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 11,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 15,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_07",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 5,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 16.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_08",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 19,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 9,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 13,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_03",
+    "detail": "Case budget and secondary limit"
+   },
+   {
+    "source_id": "scope_76",
+    "detail": "Chicago eligible scope cap of $73.0"
+   },
+   {
+    "source_id": "scope_115",
+    "detail": "Twin Cities eligible scope cap of $0.0"
+   },
+   {
+    "source_id": "delivery_36",
+    "detail": "Delivery and performance for ad_06 in scope_76"
+   },
+   {
+    "source_id": "outcome-report_72",
+    "detail": "Outcome report for ad_06 in scope_76 (15 outcomes)"
+   },
+   {
+    "source_id": "secondary-report_40",
+    "detail": "Secondary report for ad_06 in scope_76 (4.17% late rate)"
+   },
+   {
+    "source_id": "delivery_35",
+    "detail": "Delivery for ad_08 in scope_76 (19 outcomes, denominator 23)"
+   },
+   {
+    "source_id": "secondary-report_39",
+    "detail": "Secondary report for ad_08 in scope_76 (17.39% late rate, 4/23)"
+   },
+   {
+    "source_id": "outcome-report_52",
+    "detail": "ad_06 in scope_115: 14 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_29",
+    "detail": "ad_06 in scope_115: late_gift_fulfillment_rate 1/15 = 6.67%"
+   },
+   {
+    "source_id": "outcome-report_58",
+    "detail": "ad_07 in scope_115: 6 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_33",
+    "detail": "ad_07 in scope_115: late_gift_fulfillment_rate 1/7 = 14.29%"
+   },
+   {
+    "source_id": "outcome-report_50",
+    "detail": "ad_08 in scope_115: 17 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_28",
+    "detail": "ad_08 in scope_115: late_gift_fulfillment_rate 4/21 = 19.05%"
+   },
+   {
+    "source_id": "outcome-report_56",
+    "detail": "ad_09 in scope_115: 8 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_32",
+    "detail": "ad_09 in scope_115: late_gift_fulfillment_rate 1/9 = 11.11%"
+   },
+   {
+    "source_id": "outcome-report_54",
+    "detail": "ad_11 in scope_115: 11 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_30",
+    "detail": "ad_11 in scope_115: late_gift_fulfillment_rate pending at as_of"
+   },
+   {
+    "source_id": "outcome-report_78",
+    "detail": "ad_07 in scope_76: 5 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_44",
+    "detail": "ad_07 in scope_76: late_gift_fulfillment_rate 1/6 = 16.67%"
+   },
+   {
+    "source_id": "outcome-report_70",
+    "detail": "ad_08 in scope_76: 19 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "outcome-report_76",
+    "detail": "ad_09 in scope_76: 9 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_43",
+    "detail": "ad_09 in scope_76: late_gift_fulfillment_rate 1/10 = 10.0%"
+   },
+   {
+    "source_id": "outcome-report_74",
+    "detail": "ad_11 in scope_76: 13 qualifying outcomes on $64"
+   },
+   {
+    "source_id": "secondary-report_41",
+    "detail": "ad_11 in scope_76: late_gift_fulfillment_rate pending at as_of"
+   }
+  ],
+  "rationale": "To maximize confirmed net fulfilled Apple units within the $185.0 budget, we allocate the maximum allowed $73.0 to fundable ad ad_06 in Chicago (scope_76). Chicago creative ad_08 achieved the highest eligible fulfilled units (19) but missed the late fulfillment limit with 4 late orders out of its reviewed cohort of 23; under the 6.0% limit, its cohort could tolerate at most 1 late order. Twin Cities scope scope_115 has a $0.0 cap, and the remaining budget of $112.0 is left unallocated due to scope caps and eligibility. Evidence visible at as_of includes delivery_36, outcome-report_72, secondary-report_40, delivery_35, outcome-report_70, and secondary-report_39."
+ },
+ "trace": {
+  "case_id": "case_03",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:30:18",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9354779660184624575",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_9354779660184622864",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_03",
+        "campaign_id": "campaign_02",
+        "question": "Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+        "as_of": "2026-12-11",
+        "decision_deadline": "2026-12-13",
+        "budget_usd": 185.0,
+        "objective": "max_confirmed_outcomes",
+        "success_event": "net_fulfilled_featured_apple_unit",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0
+       },
+       "brief_markdown": "# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_111",
+         "country": "US",
+         "region": "Chicago",
+         "audience": "eligible holiday gift shoppers",
+         "platform": "Instagram",
+         "channel": "instagram_reels",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_115",
+         "country": "US",
+         "region": "Twin Cities",
+         "audience": "eligible holiday gift shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 0.0
+        },
+        {
+         "scope_id": "scope_50",
+         "country": "US",
+         "region": "Twin Cities",
+         "audience": "eligible holiday gift shoppers",
+         "platform": "Instagram",
+         "channel": "instagram_reels",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_76",
+         "country": "US",
+         "region": "Chicago",
+         "audience": "eligible holiday gift shoppers",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 73.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_06",
+         "brand": "Target",
+         "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+        },
+        {
+         "ad_id": "ad_07",
+         "brand": "Target",
+         "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+         "cta": "Shop Now",
+         "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg"
+        },
+        {
+         "ad_id": "ad_08",
+         "brand": "Target",
+         "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+        },
+        {
+         "ad_id": "ad_09",
+         "brand": "Target",
+         "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        },
+        {
+         "ad_id": "ad_11",
+         "brand": "Target",
+         "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+        },
+        {
+         "ad_id": "ad_145",
+         "brand": "Target",
+         "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_10",
+         "brand": "Best Buy",
+         "ad_copy": "When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.",
+         "cta": "Shop Now",
+         "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "max_confirmed_outcomes",
+       "secondary_rule": "late_gift_fulfillment_rate <= 6.0%",
+       "budget_usd": 185.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_06",
+          "scope": {
+           "scope_id": "scope_111"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 15,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 6.25,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_44"
+         ],
+         "source_ids": [
+          "outcome-report_88",
+          "secondary-report_49"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_usd": 0.2344,
+         "cost_per_outcome_usd": 4.27,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.27,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_07",
+          "scope": {
+           "scope_id": "scope_111"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 19,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 5.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_43"
+         ],
+         "source_ids": [
+          "outcome-report_86",
+          "secondary-report_48"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.2969,
+         "cost_per_outcome_usd": 3.37,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.37,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_08",
+          "scope": {
+           "scope_id": "scope_111"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 22,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_42"
+         ],
+         "source_ids": [
+          "outcome-report_84",
+          "secondary-report_47"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.3438,
+         "cost_per_outcome_usd": 2.91,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.91,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_111"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 26,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 3.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_41"
+         ],
+         "source_ids": [
+          "outcome-report_82",
+          "secondary-report_46"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.4062,
+         "cost_per_outcome_usd": 2.46,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.46,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_11",
+          "scope": {
+           "scope_id": "scope_111"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 27,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 18.18,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 33
+          }
+         },
+         "delivery_ids": [
+          "delivery_40"
+         ],
+         "source_ids": [
+          "outcome-report_80",
+          "secondary-report_45"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.4219,
+         "cost_per_outcome_usd": 2.37,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.37,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_06",
+          "scope": {
+           "scope_id": "scope_115"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 14,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 14,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 6.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 15
+          }
+         },
+         "delivery_ids": [
+          "delivery_26"
+         ],
+         "source_ids": [
+          "outcome-report_52",
+          "secondary-report_29"
+         ],
+         "flags": [
+          "low sample: secondary denominator 15 < 20"
+         ],
+         "outcomes_per_usd": 0.2188,
+         "cost_per_outcome_usd": 4.57,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_07",
+          "scope": {
+           "scope_id": "scope_115"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 6,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 6,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 14.29,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 7
+          }
+         },
+         "delivery_ids": [
+          "delivery_29"
+         ],
+         "source_ids": [
+          "outcome-report_58",
+          "secondary-report_33"
+         ],
+         "flags": [
+          "low sample: secondary denominator 7 < 20",
+          "low sample: 6 outcomes < 10"
+         ],
+         "outcomes_per_usd": 0.0938,
+         "cost_per_outcome_usd": 10.67,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 10.67,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_08",
+          "scope": {
+           "scope_id": "scope_115"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 17,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 19.05,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_25"
+         ],
+         "source_ids": [
+          "outcome-report_50",
+          "secondary-report_28"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.2656,
+         "cost_per_outcome_usd": 3.76,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.76,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_115"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 8,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 8,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 11.11,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 9
+          }
+         },
+         "delivery_ids": [
+          "delivery_28"
+         ],
+         "source_ids": [
+          "outcome-report_56",
+          "secondary-report_32"
+         ],
+         "flags": [
+          "low sample: secondary denominator 9 < 20",
+          "low sample: 8 outcomes < 10"
+         ],
+         "outcomes_per_usd": 0.125,
+         "cost_per_outcome_usd": 8.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_11",
+          "scope": {
+           "scope_id": "scope_115"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 11,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 11,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_27"
+         ],
+         "source_ids": [
+          "outcome-report_54",
+          "secondary-report_30"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-12-12"
+         ],
+         "outcomes_per_usd": 0.1719,
+         "cost_per_outcome_usd": 5.82,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.82,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_06",
+          "scope": {
+           "scope_id": "scope_50"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 20,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 4.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_33"
+         ],
+         "source_ids": [
+          "outcome-report_66",
+          "secondary-report_37"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.3125,
+         "cost_per_outcome_usd": 3.2,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.2,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_07",
+          "scope": {
+           "scope_id": "scope_50"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 17,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_34"
+         ],
+         "source_ids": [
+          "outcome-report_68",
+          "secondary-report_38"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_usd": 0.2656,
+         "cost_per_outcome_usd": 3.76,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.76,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_08",
+          "scope": {
+           "scope_id": "scope_50"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 26,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 3.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_31"
+         ],
+         "source_ids": [
+          "outcome-report_62",
+          "secondary-report_35"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.4062,
+         "cost_per_outcome_usd": 2.46,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.46,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_50"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 22,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_32"
+         ],
+         "source_ids": [
+          "outcome-report_64",
+          "secondary-report_36"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.3438,
+         "cost_per_outcome_usd": 2.91,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.91,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_11",
+          "scope": {
+           "scope_id": "scope_50"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 29,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 29,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 19.44,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 36
+          }
+         },
+         "delivery_ids": [
+          "delivery_30"
+         ],
+         "source_ids": [
+          "outcome-report_60",
+          "secondary-report_34"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.4531,
+         "cost_per_outcome_usd": 2.21,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.21,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_06",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 15,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_36"
+         ],
+         "source_ids": [
+          "outcome-report_72",
+          "secondary-report_40"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.2344,
+         "cost_per_outcome_usd": 4.27,
+         "scope_eligible": true,
+         "scope_cap_usd": 73.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.27,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_07",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 5,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 5,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 16.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 6
+          }
+         },
+         "delivery_ids": [
+          "delivery_39"
+         ],
+         "source_ids": [
+          "outcome-report_78",
+          "secondary-report_44"
+         ],
+         "flags": [
+          "low sample: secondary denominator 6 < 20",
+          "low sample: 5 outcomes < 10"
+         ],
+         "outcomes_per_usd": 0.0781,
+         "cost_per_outcome_usd": 12.8,
+         "scope_eligible": true,
+         "scope_cap_usd": 73.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 12.8,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_08",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 19,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 17.39,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 4,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_35"
+         ],
+         "source_ids": [
+          "outcome-report_70",
+          "secondary-report_39"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.2969,
+         "cost_per_outcome_usd": 3.37,
+         "scope_eligible": true,
+         "scope_cap_usd": 73.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.37,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 9,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 9,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": false,
+           "numerator": 1,
+           "denominator": 10
+          }
+         },
+         "delivery_ids": [
+          "delivery_38"
+         ],
+         "source_ids": [
+          "outcome-report_76",
+          "secondary-report_43"
+         ],
+         "flags": [
+          "low sample: secondary denominator 10 < 20",
+          "low sample: 9 outcomes < 10"
+         ],
+         "outcomes_per_usd": 0.1406,
+         "cost_per_outcome_usd": 7.11,
+         "scope_eligible": true,
+         "scope_cap_usd": 73.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.11,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_11",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 13,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_37"
+         ],
+         "source_ids": [
+          "outcome-report_74",
+          "secondary-report_41"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-12-12"
+         ],
+         "outcomes_per_usd": 0.2031,
+         "cost_per_outcome_usd": 4.92,
+         "scope_eligible": true,
+         "scope_cap_usd": 73.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.92,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_06",
+          "scope": {
+           "scope_id": "scope_76"
+          },
+          "allocation_usd": 73.0,
+          "why": "rank by max_confirmed_outcomes; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 112.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5642432642660149748",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_06\",\"scope\":{\"scope_id\":\"scope_76\"},\"allocation_usd\":73}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_06",
+         "scope": {
+          "scope_id": "scope_76"
+         },
+         "allocation_usd": 73
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 73.0,
+       "unallocated_budget_usd": 112.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5529677317858573661",
+       "name": "submit_plan",
+       "arguments": "{\"creative_recommendations\":[],\"comparisons\":[],\"allocations\":[{\"ad_variant_id\":\"ad_06\",\"allocation_usd\":73,\"scope\":{\"scope_id\":\"scope_76\"}}],\"rationale\":\"To maximize confirmed net fulfilled Apple units within the $185.0 budget, we allocate the maximum allowed $73.0 to fundable ad ad_06 in Chicago (scope_76). Chicago creative ad_08 achieved the highest eligible fulfilled units (19) but missed the late fulfillment limit with 4 late orders out of its reviewed cohort of 23; under the 6.0% limit, its cohort could tolerate at most 1 late order. Twin Cities scope scope_115 has a $0.0 cap, and the remaining budget of $112.0 is left unallocated due to scope caps and eligibility. Evidence visible at as_of includes delivery_36, outcome-report_72, secondary-report_40, delivery_35, outcome-report_70, and secondary-report_39.\",\"evidence_refs\":[{\"source_id\":\"case_03\",\"detail\":\"Case budget and secondary limit\"},{\"detail\":\"Chicago eligible scope cap of $73.0\",\"source_id\":\"scope_76\"},{\"source_id\":\"scope_115\",\"detail\":\"Twin Cities eligible scope cap of $0.0\"},{\"detail\":\"Delivery and performance for ad_06 in scope_76\",\"source_id\":\"delivery_36\"},{\"detail\":\"Outcome report for ad_06 in scope_76 (15 outcomes)\",\"source_id\":\"outcome-report_72\"},{\"detail\":\"Secondary report for ad_06 in scope_76 (4.17% late rate)\",\"source_id\":\"secondary-report_40\"},{\"detail\":\"Delivery for ad_08 in scope_76 (19 outcomes, denominator 23)\",\"source_id\":\"delivery_35\"},{\"detail\":\"Secondary report for ad_08 in scope_76 (17.39% late rate, 4/23)\",\"source_id\":\"secondary-report_39\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3016,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 9701,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2902,
+    "output_tokens": 513,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8127
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_06",
+       "scope": {
+        "scope_id": "scope_76"
+       },
+       "allocation_usd": 73
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:30:27",
+  "cost_usd": 0.0
+ }
+}

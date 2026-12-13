@@ -1,0 +1,70 @@
+500 cases selected, 8 cached, 492 to run with gemini-2.5-flash (effort=medium, workers=1)
+[1/492] case_41 cost=$0.0000 err=None
+[2/492] case_47 cost=$0.0000 err=None
+[3/492] case_50 cost=$0.0000 err=None
+[4/492] case_52 cost=$0.0000 err=None
+[5/492] case_54 cost=$0.0000 err=None
+[6/492] case_55 cost=$0.0000 err=None
+[7/492] case_57 cost=$0.0000 err=None
+[8/492] case_58 cost=$0.0000 err=None
+[9/492] case_59 cost=$0.0000 err=None
+[10/492] case_60 cost=$0.0000 err=None
+[11/492] case_61 cost=$0.0000 err=None
+[12/492] case_62 cost=$0.0000 err=None
+[13/492] case_63 cost=$0.0000 err=None
+[14/492] case_64 cost=$0.0000 err=None
+[15/492] case_65 cost=$0.0000 err=None
+[16/492] case_67 cost=$0.0000 err=None
+[17/492] case_68 cost=$0.0000 err=None
+[18/492] case_70 cost=$0.0000 err=None
+[19/492] case_71 cost=$0.0000 err=None
+[20/492] case_72 cost=$0.0000 err=None
+[21/492] case_73 cost=$0.0000 err=None
+[22/492] case_74 cost=$0.0000 err=None
+[23/492] case_75 cost=$0.0000 err=None
+[24/492] case_76 cost=$0.0000 err=None
+[25/492] case_77 cost=$0.0000 err=None
+[26/492] case_78 cost=$0.0000 err=None
+[27/492] case_80 cost=$0.0000 err=None
+[28/492] case_81 cost=$0.0000 err=None
+[29/492] case_82 cost=$0.0000 err=None
+[30/492] case_83 cost=$0.0000 err=None
+[31/492] case_85 cost=$0.0000 err=None
+[32/492] case_86 FAILED RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 22h21m56.42477203s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '80516s'}]}}]
+Traceback (most recent call last):
+  File "E:\proj\hackerrank-orchestrate-december26\code\main.py", line 131, in main
+    print(f"[{i}/{len(pending)}] {fut.result()}", flush=True)
+                                  ^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\main.py", line 122, in work
+    res = runner(client, store, cid, args.model, args.effort, usage, vision)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\agent\llm_openai.py", line 131, in run_case_openai
+    resp = create_with_backoff(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\agent\llm_openai.py", line 50, in create_with_backoff
+    return client.chat.completions.create(**kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1251, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 22h21m56.42477203s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '80516s'}]}}]
+500 cases selected, 39 cached, 461 to run with gemini-2.5-flash (effort=medium, workers=1)
+[1/461] case_86 daily quota exhausted; stopping (resume later)
+wrote 39 rows to E:\proj\hackerrank-orchestrate-december26\output.csv in 47s; missing=461 failures=461
+2026-12-13T16:22:07+05:30 not complete (39/500); retry in 1h

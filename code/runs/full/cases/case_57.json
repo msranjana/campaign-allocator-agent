@@ -1,0 +1,870 @@
+{
+ "row": {
+  "case_id": "case_57",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1085"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1085"
+    },
+    "spend_usd": 428.28,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1085"
+    },
+    "spend_usd": 428.28,
+    "qualifying_outcomes": 68,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_57",
+    "detail": "case_57 sets budget at $145.0 and secondary limit at 10.0% failure rate"
+   },
+   {
+    "source_id": "scope_1085",
+    "detail": "scope_1085 is eligible with a max spend cap of $145.0"
+   },
+   {
+    "source_id": "delivery_1967",
+    "detail": "scope_1084 is ineligible and delivery_1967 has unavailable outcome and secondary results, providing no valid benchmark"
+   },
+   {
+    "source_id": "delivery_1964",
+    "detail": "delivery_1964 demonstrates ad_28 in scope_1085 achieves $5.10 cost per outcome and 6.67% transfer failure rate"
+   },
+   {
+    "source_id": "outcome-report_4128",
+    "detail": "outcome-report_4128 confirms 84 qualifying outcomes for ad_28 in scope_1085"
+   },
+   {
+    "source_id": "secondary-report_2032",
+    "detail": "secondary-report_2032 confirms 6.67% number transfer failure rate for ad_28 in scope_1085"
+   },
+   {
+    "source_id": "outcome-report_4130",
+    "detail": "ad_29 in scope_1085: 68 qualifying outcomes on $428.28"
+   },
+   {
+    "source_id": "secondary-report_2033",
+    "detail": "ad_29 in scope_1085: number_transfer_failure_rate 16/240 = 6.67%"
+   }
+  ],
+  "rationale": "Delivery 1967 (in ineligible scope 1084) has unavailable outcome and secondary results as of cutoff, meaning it does not provide a usable performance benchmark or fundable opportunity. We allocate the full $145.00 budget to ad_28 in eligible scope 1085, which achieves an optimal cost per outcome of $5.10 and a 6.67% transfer failure rate well within the 10.0% ceiling. No budget is left unallocated. This plan maximizes confirmed outcomes within budget and constraints."
+ },
+ "trace": {
+  "case_id": "case_57",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:50:25",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7041865550427015350",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_57",
+        "campaign_id": "campaign_06",
+        "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_1967 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+        "as_of": "2026-03-15",
+        "decision_deadline": "2026-03-19",
+        "budget_usd": 145.0,
+        "objective": "cost_per_outcome",
+        "success_event": "four_distinct_lines_active_and_ports_complete",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1084",
+         "country": "US",
+         "region": "Dallas–Fort Worth",
+         "audience": "Family plan shoppers comparing four-line costs",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_1085",
+         "country": "US",
+         "region": "Dallas–Fort Worth",
+         "audience": "Family plan shoppers comparing four-line costs",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 145.0
+        },
+        {
+         "scope_id": "scope_1086",
+         "country": "US",
+         "region": "Houston",
+         "audience": "Family plan shoppers comparing four-line costs",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_151",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_152",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_196",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_197",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_28",
+         "brand": "AT&T",
+         "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_29",
+         "brand": "AT&T",
+         "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_30",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_31",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12994438701495473928",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "number_transfer_failure_rate <= 10.0%",
+       "budget_usd": 145.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_1084"
+          },
+          "spend_usd": 404.44,
+          "qualifying_outcomes": null,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "unavailable",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_1967"
+         ],
+         "source_ids": [],
+         "flags": [],
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": null,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "primary unavailable",
+          "secondary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_1085"
+          },
+          "spend_usd": 428.28,
+          "qualifying_outcomes": 84,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.1,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 6.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 12,
+           "denominator": 180
+          }
+         },
+         "delivery_ids": [
+          "delivery_1964"
+         ],
+         "source_ids": [
+          "outcome-report_4128",
+          "secondary-report_2032"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 19.61,
+         "scope_eligible": true,
+         "scope_cap_usd": 145.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.1,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_1085"
+          },
+          "spend_usd": 428.28,
+          "qualifying_outcomes": 68,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.3,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 6.67,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 16,
+           "denominator": 240
+          }
+         },
+         "delivery_ids": [
+          "delivery_1965"
+         ],
+         "source_ids": [
+          "outcome-report_4130",
+          "secondary-report_2033"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 15.88,
+         "scope_eligible": true,
+         "scope_cap_usd": 145.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.3,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_1086"
+          },
+          "spend_usd": 504.4,
+          "qualifying_outcomes": 124,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.07,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 8.04,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 18,
+           "denominator": 224
+          }
+         },
+         "delivery_ids": [
+          "delivery_1966"
+         ],
+         "source_ids": [
+          "outcome-report_4132",
+          "secondary-report_2034"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 24.58,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.07,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_1085"
+          },
+          "allocation_usd": 145.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_15559151066173151891",
+       "name": "query_performance",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {},
+      "output": {
+       "as_of": "2026-03-15",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_1964",
+         "scope_id": "scope_1085",
+         "delivery_date": "2026-03-04",
+         "impressions": 27240,
+         "clicks": 680,
+         "interactions": 928,
+         "video_starts": null,
+         "spend_usd": 428.28,
+         "ad_id": "ad_28",
+         "ctr_pct": 2.5,
+         "scope_summary": "Dallas–Fort Worth | Family plan shoppers comparing four-line costs | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 84,
+          "report_id": "outcome-report_4128",
+          "reported_on": "2026-03-12",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2032",
+          "denominator": 180,
+          "window_days": 3,
+          "reported_on": "2026-03-07",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 12
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4127",
+           "delivery_id": "delivery_1964",
+           "event": "household_switch_started",
+           "stage": "funnel",
+           "count": 180,
+           "reported_on": "2026-03-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4128",
+           "delivery_id": "delivery_1964",
+           "event": "four_distinct_lines_active_and_ports_complete",
+           "stage": "outcome",
+           "count": 84,
+           "reported_on": "2026-03-12",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4133",
+           "delivery_id": "delivery_1964",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 680,
+           "reported_on": "2026-03-05",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-02-26 through 2026-03-04."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2032",
+           "delivery_id": "delivery_1964",
+           "metric": "number_transfer_failure_rate",
+           "numerator": 12,
+           "denominator": 180,
+           "window_days": 3,
+           "reported_on": "2026-03-07",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1965",
+         "scope_id": "scope_1085",
+         "delivery_date": "2026-03-04",
+         "impressions": 29557,
+         "clicks": 640,
+         "interactions": 898,
+         "video_starts": 5652,
+         "spend_usd": 428.28,
+         "ad_id": "ad_29",
+         "ctr_pct": 2.17,
+         "scope_summary": "Dallas–Fort Worth | Family plan shoppers comparing four-line costs | Facebook/iOS | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 68,
+          "report_id": "outcome-report_4130",
+          "reported_on": "2026-03-12",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2033",
+          "denominator": 240,
+          "window_days": 3,
+          "reported_on": "2026-03-09",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 16
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4129",
+           "delivery_id": "delivery_1965",
+           "event": "household_switch_started",
+           "stage": "funnel",
+           "count": 240,
+           "reported_on": "2026-03-06",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4130",
+           "delivery_id": "delivery_1965",
+           "event": "four_distinct_lines_active_and_ports_complete",
+           "stage": "outcome",
+           "count": 68,
+           "reported_on": "2026-03-12",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2033",
+           "delivery_id": "delivery_1965",
+           "metric": "number_transfer_failure_rate",
+           "numerator": 16,
+           "denominator": 240,
+           "window_days": 3,
+           "reported_on": "2026-03-09",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1966",
+         "scope_id": "scope_1086",
+         "delivery_date": "2026-02-04",
+         "impressions": 35003,
+         "clicks": 613,
+         "interactions": 893,
+         "video_starts": 4688,
+         "spend_usd": 504.4,
+         "ad_id": "ad_29",
+         "ctr_pct": 1.75,
+         "scope_summary": "Houston | Family plan shoppers comparing four-line costs | Facebook/Android | lang=en-US | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 124,
+          "report_id": "outcome-report_4132",
+          "reported_on": "2026-02-12",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2034",
+          "denominator": 224,
+          "window_days": 3,
+          "reported_on": "2026-02-09",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 18
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4131",
+           "delivery_id": "delivery_1966",
+           "event": "household_switch_started",
+           "stage": "funnel",
+           "count": 224,
+           "reported_on": "2026-02-07",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4132",
+           "delivery_id": "delivery_1966",
+           "event": "four_distinct_lines_active_and_ports_complete",
+           "stage": "outcome",
+           "count": 124,
+           "reported_on": "2026-02-12",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2034",
+           "delivery_id": "delivery_1966",
+           "metric": "number_transfer_failure_rate",
+           "numerator": 18,
+           "denominator": 224,
+           "window_days": 3,
+           "reported_on": "2026-02-09",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1967",
+         "scope_id": "scope_1084",
+         "delivery_date": "2026-02-11",
+         "impressions": 26876,
+         "clicks": 1044,
+         "interactions": 1396,
+         "video_starts": null,
+         "spend_usd": 404.44,
+         "ad_id": "ad_28",
+         "ctr_pct": 3.88,
+         "scope_summary": "Dallas–Fort Worth | Family plan shoppers comparing four-line costs | Facebook/iOS | lang=en-US | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "unavailable",
+          "count": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4134",
+           "delivery_id": "delivery_1967",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 1044,
+           "reported_on": "2026-02-12",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-02-05 through 2026-02-11."
+          }
+         ],
+         "all_visible_secondary_reports": []
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16535864425847332119",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":145,\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1085\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 145,
+         "ad_variant_id": "ad_28",
+         "scope": {
+          "scope_id": "scope_1085"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 145.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_1703955879610181815",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"Delivery 1967 (in ineligible scope 1084) has unavailable outcome and secondary results as of cutoff, meaning it does not provide a usable performance benchmark or fundable opportunity. We allocate the full $145.00 budget to ad_28 in eligible scope 1085, which achieves an optimal cost per outcome of $5.10 and a 6.67% transfer failure rate well within the 10.0% ceiling. No budget is left unallocated. This plan maximizes confirmed outcomes within budget and constraints.\",\"evidence_refs\":[{\"source_id\":\"case_57\",\"detail\":\"case_57 sets budget at $145.0 and secondary limit at 10.0% failure rate\"},{\"source_id\":\"scope_1085\",\"detail\":\"scope_1085 is eligible with a max spend cap of $145.0\"},{\"source_id\":\"delivery_1967\",\"detail\":\"scope_1084 is ineligible and delivery_1967 has unavailable outcome and secondary results, providing no valid benchmark\"},{\"detail\":\"delivery_1964 demonstrates ad_28 in scope_1085 achieves $5.10 cost per outcome and 6.67% transfer failure rate\",\"source_id\":\"delivery_1964\"},{\"detail\":\"outcome-report_4128 confirms 84 qualifying outcomes for ad_28 in scope_1085\",\"source_id\":\"outcome-report_4128\"},{\"detail\":\"secondary-report_2032 confirms 6.67% number transfer failure rate for ad_28 in scope_1085\",\"source_id\":\"secondary-report_2032\"}],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_1085\"},\"allocation_usd\":145,\"ad_variant_id\":\"ad_28\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3020,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4527,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3685,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2019
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3736,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4049
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2513,
+    "output_tokens": 456,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6073
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 145,
+       "ad_variant_id": "ad_28",
+       "scope": {
+        "scope_id": "scope_1085"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:50:34",
+  "cost_usd": 0.0
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "row": {
+  "case_id": "case_81",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "net_value",
+     "value": 785.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "net_value",
+     "value": 407.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "scope_355",
+    "detail": "Scope 355 cap is $155.00 with eligible status"
+   },
+   {
+    "source_id": "outcome-report_1720",
+    "detail": "Ad 123 outcome report shows 21 confirmed outcomes and $785.86 net value"
+   },
+   {
+    "source_id": "secondary-report_922",
+    "detail": "Ad 123 secondary report shows 5.56% return rate (passing <= 8.0% limit)"
+   },
+   {
+    "source_id": "delivery_853",
+    "detail": "Ad 123 delivery record 853"
+   },
+   {
+    "source_id": "case_81",
+    "detail": "Budget $155; coastal_collection_return_rate <= 8%; evidence cutoff 2026-06-17"
+   },
+   {
+    "source_id": "ad-limit_75",
+    "detail": "ad_124 in scope_355 limited to $77"
+   },
+   {
+    "source_id": "outcome-report_1718",
+    "detail": "ad_124 in scope_355: 12 qualifying outcomes on $96.14"
+   },
+   {
+    "source_id": "secondary-report_923",
+    "detail": "ad_124 in scope_355: coastal_collection_return_rate 6/103 = 5.83%"
+   }
+  ],
+  "rationale": "The remaining $155.00 budget is allocated entirely to ad_123 in scope_355, which achieves the highest net contribution per dollar (8.17 net per USD spend) with 21 confirmed outcomes—well above the 10-outcome requirement—and a 5.56% return rate that complies with the 8.0% secondary limit. Ad_124 also exceeds 10 confirmed outcomes and meets the return rate limit (5.83%), but provides a lower net return per dollar (4.24) and has an ad spend limit of $77.00. The entire budget is deployed to maximize net value without leaving unallocated funds."
+ },
+ "trace": {
+  "case_id": "case_81",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T15:02:33",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6846665154154992788",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_81",
+        "campaign_id": "campaign_26",
+        "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+        "as_of": "2026-06-17",
+        "decision_deadline": "2026-06-20",
+        "budget_usd": 155.0,
+        "objective": "net_value",
+        "success_event": "retained_eligible_coastal_collection_order",
+        "outcome_value_usd": 42.0,
+        "incentive_cost_usd": null,
+        "secondary_metric": "coastal_collection_return_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# Bose · Sell the Bose Coastal Collection before it sells out\n\n- **Campaign ID** `campaign_26`\n\n## What the campaign is about\n\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\n\n## Success criteria\n\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\n\n## Budget\n\n- **Total budget** USD 690.\n- **Testing allowance** Up to USD 340 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_355",
+         "country": "US",
+         "region": "New York",
+         "audience": "Bose shoppers who saved a Coastal Collection color",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "35-54",
+         "eligible": 1,
+         "max_spend_usd": 155.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_123",
+         "brand": "Bose",
+         "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+         "cta": "Shop Now",
+         "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+        },
+        {
+         "ad_id": "ad_124",
+         "brand": "Bose",
+         "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+         "cta": "Check availability",
+         "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+        },
+        {
+         "ad_id": "ad_125",
+         "brand": "Bose",
+         "ad_copy": "Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection",
+         "cta": "Shop Now",
+         "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+        },
+        {
+         "ad_id": "ad_126",
+         "brand": "Bose",
+         "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+         "cta": "Shop Now",
+         "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+        },
+        {
+         "ad_id": "ad_182",
+         "brand": "Bose",
+         "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+         "cta": "Shop Now",
+         "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2715298637993330005",
+       "name": "compare_variants",
+       "arguments": "{\"value_per_outcome_by_ad\":{}}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {
+       "value_per_outcome_by_ad": {}
+      },
+      "output": {
+       "objective": "net_value",
+       "secondary_rule": "coastal_collection_return_rate <= 8.0%",
+       "budget_usd": 155.0,
+       "value_per_outcome_used": 42.0,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_123",
+          "scope": {
+           "scope_id": "scope_355"
+          },
+          "spend_usd": 96.14,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "net_value",
+           "value": 785.86,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "coastal_collection_return_rate",
+           "value": 5.56,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 4,
+           "denominator": 72
+          }
+         },
+         "delivery_ids": [
+          "delivery_853"
+         ],
+         "source_ids": [
+          "outcome-report_1720",
+          "secondary-report_922"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 8.17,
+         "scope_eligible": true,
+         "scope_cap_usd": 155.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.58,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_124",
+          "scope": {
+           "scope_id": "scope_355"
+          },
+          "spend_usd": 96.14,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "net_value",
+           "value": 407.86,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "coastal_collection_return_rate",
+           "value": 5.83,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 6,
+           "denominator": 103
+          }
+         },
+         "delivery_ids": [
+          "delivery_854"
+         ],
+         "source_ids": [
+          "outcome-report_1718",
+          "secondary-report_923"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 4.24,
+         "scope_eligible": true,
+         "scope_cap_usd": 155.0,
+         "ad_limit_usd": 77.0,
+         "ad_limit_id": "ad-limit_75",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_75",
+           "scope_id": "scope_355",
+           "ad_id": "ad_124",
+           "max_spend_usd": 77.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-06-16",
+           "reported_on": "2026-06-16",
+           "reason": "Current approved ceiling for this delivery line.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 8.01,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_123",
+          "scope": {
+           "scope_id": "scope_355"
+          },
+          "allocation_usd": 155.0,
+          "why": "rank by net_value; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14539196302026643010",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":155,\"scope\":{\"scope_id\":\"scope_355\"},\"ad_variant_id\":\"ad_123\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 155,
+         "scope": {
+          "scope_id": "scope_355"
+         },
+         "ad_variant_id": "ad_123"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 155.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_18171098590226218536",
+       "name": "submit_plan",
+       "arguments": "{\"evidence_refs\":[{\"detail\":\"Scope 355 cap is $155.00 with eligible status\",\"source_id\":\"scope_355\"},{\"source_id\":\"outcome-report_1720\",\"detail\":\"Ad 123 outcome report shows 21 confirmed outcomes and $785.86 net value\"},{\"detail\":\"Ad 123 secondary report shows 5.56% return rate (passing \\u003c= 8.0% limit)\",\"source_id\":\"secondary-report_922\"},{\"detail\":\"Ad 123 delivery record 853\",\"source_id\":\"delivery_853\"}],\"creative_recommendations\":[],\"allocations\":[{\"ad_variant_id\":\"ad_123\",\"allocation_usd\":155,\"scope\":{\"scope_id\":\"scope_355\"}}],\"comparisons\":[],\"rationale\":\"The remaining $155.00 budget is allocated entirely to ad_123 in scope_355, which achieves the highest net contribution per dollar (8.17 net per USD spend) with 21 confirmed outcomes—well above the 10-outcome requirement—and a 5.56% return rate that complies with the 8.0% secondary limit. Ad_124 also exceeds 10 confirmed outcomes and meets the return rate limit (5.83%), but provides a lower net return per dollar (4.24) and has an ad spend limit of $77.00. The entire budget is deployed to maximize net value without leaving unallocated funds.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3007,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4072,
+    "output_tokens": 21,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3065,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4011,
+    "output_tokens": 372,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2017
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {
+     "value_per_outcome_by_ad": {}
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 155,
+       "scope": {
+        "scope_id": "scope_355"
+       },
+       "ad_variant_id": "ad_123"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T15:02:44",
+  "cost_usd": 0.0
+ }
+}

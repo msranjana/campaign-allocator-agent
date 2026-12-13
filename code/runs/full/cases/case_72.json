@@ -1,0 +1,1286 @@
+{
+ "row": {
+  "case_id": "case_72",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "spend_usd": 768.74,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.23,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "spend_usd": 768.74,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 6.9,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_85",
+    "element": "copy and offer messaging",
+    "proposed_change": "Add explicit first-order discount (up to 35% off) and service perks (Free Delivery, Cash-on-Delivery, Easy Returns) in the ad copy.",
+    "reference": "Get up to 35% off on your first order! Also digestive 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+    "reason": "Inspired by peer ad ad_91 delivery_1984, which demonstrated strong engagement (7,868 interactions across 312,970 impressions).",
+    "source_id": "ad_91"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_85",
+     "proposed_creative"
+    ],
+    "varied": [
+     "creative copy and offer perks"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "scope_1097"
+    ],
+    "decision_rule": "Switch rollout to the new creative if CPO decreases below USD 5.23 while keeping the delivery failure rate at or below 10.0%.",
+    "estimated_cost_usd": 120.0,
+    "available_for_test_usd": 210.0,
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_72",
+    "detail": "Case budget USD 120.0 and secondary limit first_order_delivery_failure_rate <= 10.0%"
+   },
+   {
+    "source_id": "scope_1097",
+    "detail": "Scope 1097 is eligible with max spend USD 120.0"
+   },
+   {
+    "source_id": "outcome-report_4163",
+    "detail": "Outcome report 4163 confirmed 147 qualifying outcomes for ad_85"
+   },
+   {
+    "source_id": "secondary-report_2047",
+    "detail": "Secondary report 2047 confirmed 6.25% delivery failure rate for ad_85"
+   },
+   {
+    "source_id": "delivery_1984",
+    "detail": "Delivery 1984 reference extract shows 312,970 impressions, 7,098 clicks, 7,868 interactions, and 154 outcomes"
+   },
+   {
+    "source_id": "ad_91",
+    "detail": "Peer ad 91 copy detailing first order offer and perks"
+   },
+   {
+    "source_id": "outcome-report_4165",
+    "detail": "ad_86 in scope_1097: 119 qualifying outcomes on $768.74"
+   },
+   {
+    "source_id": "secondary-report_2048",
+    "detail": "ad_86 in scope_1097: first_order_delivery_failure_rate 28/406 = 6.9%"
+   }
+  ],
+  "rationale": "We allocate the entire USD 120.0 budget to ad_85 in scope_1097 (Hyderabad), which achieves an optimal confirmed cost per outcome of USD 5.23 and a safe delivery failure rate of 6.25% (well within the 10.0% ceiling). Peer delivery delivery_1984 can serve as an engagement benchmark (showing a ~2.51% interaction rate with 7,868 interactions across 312,970 impressions), though target metrics should account for audience differences. Inspired by peer ad ad_91, we recommend testing creative copy incorporating explicit discount percentages and delivery perks. Zero budget remains unallocated."
+ },
+ "trace": {
+  "case_id": "case_72",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:59:27",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_15784960471053897630",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_15784960471053893925",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_72",
+        "campaign_id": "campaign_19",
+        "question": "Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_1984 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+        "as_of": "2026-11-21",
+        "decision_deadline": "2026-11-24",
+        "budget_usd": 120.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_paid_delivered_eligible_app_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "first_order_delivery_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# Flipkart · Turn a Flipkart app visit into a first order\n\n- **Campaign ID** `campaign_19`\n\n## What the campaign is about\n\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\n\n## Success criteria\n\n- **Primary metric** Cost per completed first app order.\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\n\n## Budget\n\n- **Total budget** USD 670.\n- **Testing allowance** Up to USD 330 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1097",
+         "country": "IN",
+         "region": "Hyderabad",
+         "audience": "First-time app shoppers browsing clothes with the welcome offer",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-IN",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 120.0
+        },
+        {
+         "scope_id": "scope_1098",
+         "country": "IN",
+         "region": "Pune",
+         "audience": "First-time app shoppers browsing clothes with the welcome offer",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-IN",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_171",
+         "brand": "Flipkart",
+         "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_172",
+         "brand": "Flipkart",
+         "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+         "cta": "Learn More",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_189",
+         "brand": "Flipkart",
+         "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_190",
+         "brand": "Flipkart",
+         "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+         "cta": "Learn More",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_216",
+         "brand": "Flipkart",
+         "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_217",
+         "brand": "Flipkart",
+         "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_85",
+         "brand": "Flipkart",
+         "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_86",
+         "brand": "Flipkart",
+         "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+        },
+        {
+         "ad_id": "ad_87",
+         "brand": "Flipkart",
+         "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+         "cta": "See first-order offer",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_89",
+         "brand": "Flipkart",
+         "ad_copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+        },
+        {
+         "ad_id": "ad_90",
+         "brand": "Flipkart",
+         "ad_copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+         "cta": "Shop Now",
+         "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_88",
+         "brand": "Meesho",
+         "ad_copy": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+         "cta": "Shop Now",
+         "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+        },
+        {
+         "ad_id": "ad_91",
+         "brand": "Meesho",
+         "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+         "cta": "Shop Now",
+         "media_path": "media/meesho/first-order-offer-953573607005202.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "first_order_delivery_failure_rate <= 10.0%",
+       "budget_usd": 120.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_85",
+          "scope": {
+           "scope_id": "scope_1097"
+          },
+          "spend_usd": 768.74,
+          "qualifying_outcomes": 147,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.23,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_order_delivery_failure_rate",
+           "value": 6.25,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 14,
+           "denominator": 224
+          }
+         },
+         "delivery_ids": [
+          "delivery_1981"
+         ],
+         "source_ids": [
+          "outcome-report_4163",
+          "secondary-report_2047"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 19.12,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.23,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_86",
+          "scope": {
+           "scope_id": "scope_1097"
+          },
+          "spend_usd": 768.74,
+          "qualifying_outcomes": 119,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 6.46,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_order_delivery_failure_rate",
+           "value": 6.9,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 28,
+           "denominator": 406
+          }
+         },
+         "delivery_ids": [
+          "delivery_1982"
+         ],
+         "source_ids": [
+          "outcome-report_4165",
+          "secondary-report_2048"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 15.48,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 6.46,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_86",
+          "scope": {
+           "scope_id": "scope_1098"
+          },
+          "spend_usd": 905.38,
+          "qualifying_outcomes": 217,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_order_delivery_failure_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 63,
+           "denominator": 819
+          }
+         },
+         "delivery_ids": [
+          "delivery_1983"
+         ],
+         "source_ids": [
+          "outcome-report_4167",
+          "secondary-report_2049"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 23.97,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.17,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_85",
+          "scope": {
+           "scope_id": "scope_1097"
+          },
+          "allocation_usd": 120.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16618240812101314856",
+       "name": "query_performance",
+       "arguments": "{\"include_peers\":true}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {
+       "include_peers": true
+      },
+      "output": {
+       "as_of": "2026-11-21",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_1981",
+         "scope_id": "scope_1097",
+         "delivery_date": "2026-11-10",
+         "impressions": 134162,
+         "clicks": 2191,
+         "interactions": 2898,
+         "video_starts": null,
+         "spend_usd": 768.74,
+         "ad_id": "ad_85",
+         "ctr_pct": 1.63,
+         "scope_summary": "Hyderabad | First-time app shoppers browsing clothes with the welcome offer | Facebook/iOS | lang=en-IN | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 147,
+          "report_id": "outcome-report_4163",
+          "reported_on": "2026-11-15",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2047",
+          "denominator": 224,
+          "window_days": 3,
+          "reported_on": "2026-11-15",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 14
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4162",
+           "delivery_id": "delivery_1981",
+           "event": "first_app_order_started",
+           "stage": "funnel",
+           "count": 224,
+           "reported_on": "2026-11-11",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4163",
+           "delivery_id": "delivery_1981",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 147,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4168",
+           "delivery_id": "delivery_1981",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 2191,
+           "reported_on": "2026-11-11",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2047",
+           "delivery_id": "delivery_1981",
+           "metric": "first_order_delivery_failure_rate",
+           "numerator": 14,
+           "denominator": 224,
+           "window_days": 3,
+           "reported_on": "2026-11-15",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1982",
+         "scope_id": "scope_1097",
+         "delivery_date": "2026-11-10",
+         "impressions": 101762,
+         "clicks": 1868,
+         "interactions": 2516,
+         "video_starts": null,
+         "spend_usd": 768.74,
+         "ad_id": "ad_86",
+         "ctr_pct": 1.84,
+         "scope_summary": "Hyderabad | First-time app shoppers browsing clothes with the welcome offer | Facebook/iOS | lang=en-IN | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 119,
+          "report_id": "outcome-report_4165",
+          "reported_on": "2026-11-15",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2048",
+          "denominator": 406,
+          "window_days": 3,
+          "reported_on": "2026-11-14",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 28
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4164",
+           "delivery_id": "delivery_1982",
+           "event": "first_app_order_started",
+           "stage": "funnel",
+           "count": 406,
+           "reported_on": "2026-11-11",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4165",
+           "delivery_id": "delivery_1982",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 119,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2048",
+           "delivery_id": "delivery_1982",
+           "metric": "first_order_delivery_failure_rate",
+           "numerator": 28,
+           "denominator": 406,
+           "window_days": 3,
+           "reported_on": "2026-11-14",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1983",
+         "scope_id": "scope_1098",
+         "delivery_date": "2026-10-13",
+         "impressions": 116050,
+         "clicks": 3097,
+         "interactions": 3850,
+         "video_starts": null,
+         "spend_usd": 905.38,
+         "ad_id": "ad_86",
+         "ctr_pct": 2.67,
+         "scope_summary": "Pune | First-time app shoppers browsing clothes with the welcome offer | Facebook/Android | lang=en-IN | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 217,
+          "report_id": "outcome-report_4167",
+          "reported_on": "2026-10-18",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_2049",
+          "denominator": 819,
+          "window_days": 3,
+          "reported_on": "2026-10-17",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 63
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4166",
+           "delivery_id": "delivery_1983",
+           "event": "first_app_order_started",
+           "stage": "funnel",
+           "count": 819,
+           "reported_on": "2026-10-16",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_4167",
+           "delivery_id": "delivery_1983",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 217,
+           "reported_on": "2026-10-18",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_2049",
+           "delivery_id": "delivery_1983",
+           "metric": "first_order_delivery_failure_rate",
+           "numerator": 63,
+           "denominator": 819,
+           "window_days": 3,
+           "reported_on": "2026-10-17",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_1984",
+         "scope_id": "scope_1096",
+         "delivery_date": "2026-11-10",
+         "impressions": 312970,
+         "clicks": 7098,
+         "interactions": 7868,
+         "video_starts": null,
+         "spend_usd": 1387.82,
+         "ad_id": "ad_91",
+         "ctr_pct": 2.27,
+         "scope_summary": "Hyderabad | First-time app shoppers browsing clothes with the welcome offer | Facebook/iOS | lang=en-IN | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 154,
+          "report_id": "outcome-report_4170",
+          "reported_on": "2026-11-13",
+          "hidden_after_cutoff": [],
+          "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4169",
+           "delivery_id": "delivery_1984",
+           "event": "engagement_interaction",
+           "stage": "funnel",
+           "count": 7868,
+           "reported_on": "2026-11-11",
+           "settles_on": null,
+           "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-10-28 through 2026-11-10."
+          },
+          {
+           "report_id": "outcome-report_4170",
+           "delivery_id": "delivery_1984",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 154,
+           "reported_on": "2026-11-13",
+           "settles_on": null,
+           "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+          }
+         ],
+         "all_visible_secondary_reports": []
+        },
+        {
+         "delivery_id": "delivery_2187",
+         "scope_id": "scope_1242",
+         "delivery_date": "2026-11-10",
+         "impressions": 84552,
+         "clicks": 2248,
+         "interactions": 2696,
+         "video_starts": null,
+         "spend_usd": 438.52,
+         "ad_id": "ad_91",
+         "ctr_pct": 2.66,
+         "scope_summary": "Hyderabad | First-time app shoppers browsing clothes with the welcome offer | Facebook/iOS | lang=en-IN | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 44,
+          "report_id": "outcome-report_4595",
+          "reported_on": "2026-11-13",
+          "hidden_after_cutoff": [],
+          "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_4594",
+           "delivery_id": "delivery_2187",
+           "event": "outbound_click",
+           "stage": "funnel",
+           "count": 2248,
+           "reported_on": "2026-11-11",
+           "settles_on": null,
+           "measurement_definition": "Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10."
+          },
+          {
+           "report_id": "outcome-report_4595",
+           "delivery_id": "delivery_2187",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 44,
+           "reported_on": "2026-11-13",
+           "settles_on": null,
+           "measurement_definition": "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper."
+          }
+         ],
+         "all_visible_secondary_reports": []
+        },
+        {
+         "delivery_id": "delivery_734",
+         "scope_id": "scope_271",
+         "delivery_date": "2026-11-12",
+         "impressions": 46832,
+         "clicks": 1108,
+         "interactions": 1408,
+         "video_starts": null,
+         "spend_usd": 353.96,
+         "ad_id": "ad_88",
+         "ctr_pct": 2.37,
+         "scope_summary": "Hyderabad | returning app shoppers | Facebook/iOS | lang=en | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "unavailable",
+          "count": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_1069",
+           "delivery_id": "delivery_734",
+           "event": "next_step_started",
+           "stage": "funnel",
+           "count": 232,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": "Tracked starts of the next step in the peer exercise."
+          },
+          {
+           "report_id": "outcome-report_1070",
+           "delivery_id": "delivery_734",
+           "event": "fulfilled_returning_shopper_order",
+           "stage": "outcome",
+           "count": 20,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": "A paid delivered app order from an existing shopper."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_596",
+           "delivery_id": "delivery_734",
+           "metric": "order_cancellation_rate",
+           "numerator": 4,
+           "denominator": 84,
+           "window_days": 3,
+           "reported_on": "2026-11-16",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_735",
+         "scope_id": "scope_272",
+         "delivery_date": "2026-11-11",
+         "impressions": 60380,
+         "clicks": 1296,
+         "interactions": 1712,
+         "video_starts": null,
+         "spend_usd": 424.88,
+         "ad_id": "ad_88",
+         "ctr_pct": 2.15,
+         "scope_summary": "Pune | returning app shoppers | Instagram/Android | lang=en | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "unavailable",
+          "count": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_1071",
+           "delivery_id": "delivery_735",
+           "event": "next_step_started",
+           "stage": "funnel",
+           "count": 464,
+           "reported_on": "2026-11-14",
+           "settles_on": null,
+           "measurement_definition": "Tracked starts of the next step in the peer exercise."
+          },
+          {
+           "report_id": "outcome-report_1072",
+           "delivery_id": "delivery_735",
+           "event": "fulfilled_returning_shopper_order",
+           "stage": "outcome",
+           "count": 72,
+           "reported_on": "2026-11-14",
+           "settles_on": null,
+           "measurement_definition": "A paid delivered app order from an existing shopper."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_597",
+           "delivery_id": "delivery_735",
+           "metric": "order_cancellation_rate",
+           "numerator": 0,
+           "denominator": 168,
+           "window_days": 3,
+           "reported_on": "2026-11-15",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_736",
+         "scope_id": "scope_273",
+         "delivery_date": "2026-11-12",
+         "impressions": 4578,
+         "clicks": 174,
+         "interactions": 227,
+         "video_starts": null,
+         "spend_usd": 68.0,
+         "ad_id": "ad_91",
+         "ctr_pct": 3.8,
+         "scope_summary": "Hyderabad | eligible first-time app shoppers | Facebook/iOS | lang=en | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 13,
+          "report_id": "outcome-report_1074",
+          "reported_on": "2026-11-15",
+          "hidden_after_cutoff": [],
+          "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_1073",
+           "delivery_id": "delivery_736",
+           "event": "next_step_started",
+           "stage": "funnel",
+           "count": 63,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": "Tracked starts of the next step in the peer exercise."
+          },
+          {
+           "report_id": "outcome-report_1074",
+           "delivery_id": "delivery_736",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 13,
+           "reported_on": "2026-11-15",
+           "settles_on": null,
+           "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_598",
+           "delivery_id": "delivery_736",
+           "metric": "order_cancellation_rate",
+           "numerator": 3,
+           "denominator": 21,
+           "window_days": 3,
+           "reported_on": "2026-11-16",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_737",
+         "scope_id": "scope_274",
+         "delivery_date": "2026-11-10",
+         "impressions": 100968,
+         "clicks": 1818,
+         "interactions": 2196,
+         "video_starts": null,
+         "spend_usd": 913.95,
+         "ad_id": "ad_91",
+         "ctr_pct": 1.8,
+         "scope_summary": "Pune | eligible first-time app shoppers | Instagram/Android | lang=en | eligible=None",
+         "is_peer": true,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 45,
+          "report_id": "outcome-report_1076",
+          "reported_on": "2026-11-13",
+          "hidden_after_cutoff": [],
+          "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+         },
+         "secondary_result": {
+          "status": "unavailable",
+          "numerator": null,
+          "denominator": null,
+          "report_id": null,
+          "note": "no report visible by as_of",
+          "hidden_after_cutoff": []
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_1075",
+           "delivery_id": "delivery_737",
+           "event": "next_step_started",
+           "stage": "funnel",
+           "count": 558,
+           "reported_on": "2026-11-13",
+           "settles_on": null,
+           "measurement_definition": "Tracked starts of the next step in the peer exercise."
+          },
+          {
+           "report_id": "outcome-report_1076",
+           "delivery_id": "delivery_737",
+           "event": "first_paid_delivered_eligible_app_order",
+           "stage": "outcome",
+           "count": 45,
+           "reported_on": "2026-11-13",
+           "settles_on": null,
+           "measurement_definition": "The first paid app order was delivered to an eligible new shopper."
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_599",
+           "delivery_id": "delivery_737",
+           "metric": "order_cancellation_rate",
+           "numerator": 9,
+           "denominator": 189,
+           "window_days": 3,
+           "reported_on": "2026-11-14",
+           "settles_on": null
+          }
+         ]
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_101876981658592636",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_91\"}"
+      },
+      {
+       "id": "call_101876981658593757",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_85\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_91"
+      },
+      "output": {
+       "ad_id": "ad_91",
+       "brand": "Meesho",
+       "ad_source": "peer",
+       "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+       "cta": "Shop Now",
+       "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+       "vision": {
+        "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+        "description": "(1) Opening scene: A white, gold, and red traditional Indian ethnic clothing set (lehenga/pavadai set) is laid out flat on a white background.\n\n(2) Product appearance timestamp: 0:00 (the product is visible immediately).\n\n(3) On-screen text verbatim with timestamps: At 0:00, text in the bottom left corner reads \"s-10022669\". No other text appears in the frame.\n\n(4) People, objects, background, framing: The image features a single set of children's ethnic clothing consisting of a red short-sleeved blouse with gold floral embroidery, a voluminous off-white skirt with a wide gold and red border at the hem and a drawstring with red tassels, and a folded matching shawl or dupatta with a gold border. The background is plain white, and the framing is a flat-lay product shot from directly above.\n\n(5) Call to action, price, incentive, place or market name: No call to action, price, incentive, place, or market name is visible on the image, other than a product code (\"s-10022669\").",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_85"
+      },
+      "output": {
+       "ad_id": "ad_85",
+       "brand": "Flipkart",
+       "ad_source": "campaign",
+       "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+       "cta": "Shop Now",
+       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+       "vision": {
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "description": "(1) The opening scene displays a full shot of a man modeling a black polo shirt against a plain white studio background. (2) Not applicable (single static image). (3) There is no on-screen text in this image. (4) The scene features a single adult male with short black hair and brown skin, standing in a three-quarter pose facing toward the left. He is wearing a short-sleeved black polo shirt featuring a small white Nike swoosh logo on the left chest, paired with dark patterned trousers. The framing is a medium shot capturing the upper body and thighs. The background is a minimalist, uniform, solid white studio backdrop with soft studio lighting. (5) No call to action, price, incentive, place, or market name is shown in the image.",
+        "cached": true
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7117700228383112289",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_1097\"},\"ad_variant_id\":\"ad_85\",\"allocation_usd\":120}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_1097"
+         },
+         "ad_variant_id": "ad_85",
+         "allocation_usd": 120
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 120.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14289662003775425971",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"ad_allocation_usd\":120,\"allocation_usd\":120,\"scope\":{\"scope_id\":\"scope_1097\"},\"ad_variant_id\":\"ad_85\"}],\"rationale\":\"We allocate the entire USD 120.0 budget to ad_85 in scope_1097 (Hyderabad), which achieves an optimal confirmed cost per outcome of USD 5.23 and a safe delivery failure rate of 6.25% (well within the 10.0% ceiling). Peer delivery delivery_1984 can serve as an engagement benchmark (showing a ~2.51% interaction rate with 7,868 interactions across 312,970 impressions), though target metrics should account for audience differences. Inspired by peer ad ad_91, we recommend testing creative copy incorporating explicit discount percentages and delivery perks. Zero budget remains unallocated.\",\"creative_recommendations\":[{\"reason\":\"Inspired by peer ad ad_91 delivery_1984, which demonstrated strong engagement (7,868 interactions across 312,970 impressions).\",\"source_id\":\"ad_91\",\"proposed_change\":\"Add explicit first-order discount (up to 35% off) and service perks (Free Delivery, Cash-on-Delivery, Easy Returns) in the ad copy.\",\"element\":\"copy and offer messaging\",\"ad_variant_id\":\"ad_85\",\"reference\":\"Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\"}],\"evidence_refs\":[{\"source_id\":\"case_72\",\"detail\":\"Case budget USD 120.0 and secondary limit first_order_delivery_failure_rate \\u003c= 10.0%\"},{\"source_id\":\"scope_1097\",\"detail\":\"Scope 1097 is eligible with max spend USD 120.0\"},{\"source_id\":\"outcome-report_4163\",\"detail\":\"Outcome report 4163 confirmed 147 qualifying outcomes for ad_85\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"Secondary report 2047 confirmed 6.25% delivery failure rate for ad_85\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Delivery 1984 reference extract shows 312,970 impressions, 7,098 clicks, 7,868 interactions, and 154 outcomes\"},{\"detail\":\"Peer ad 91 copy detailing first order offer and perks\",\"source_id\":\"ad_91\"}],\"comparisons\":[{\"fits_budget\":true,\"estimated_cost_usd\":120,\"fits_deadline\":true,\"decision_rule\":\"Switch rollout to the new creative if CPO decreases below USD 5.23 while keeping the delivery failure rate at or below 10.0%.\",\"comparison_id\":null,\"held_fixed\":[\"audience\",\"placement\",\"scope_1097\"],\"status\":\"proposed\",\"available_for_test_usd\":210,\"arms\":[\"ad_85\",\"proposed_creative\"],\"varied\":[\"creative copy and offer perks\"]}]}"
+      }
+     ]
+    },
+    "submit_errors": [
+     "1 validation error for SubmittedPlan\nallocations.0.ad_allocation_usd\n  Extra inputs are not permitted [type=extra_forbidden, input_value=120, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden"
+    ]
+   },
+   {
+    "turn": 5,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16207827189569458847",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"We allocate the entire USD 120.0 budget to ad_85 in scope_1097 (Hyderabad), which achieves an optimal confirmed cost per outcome of USD 5.23 and a safe delivery failure rate of 6.25% (well within the 10.0% ceiling). Peer delivery delivery_1984 can serve as an engagement benchmark (showing a ~2.51% interaction rate with 7,868 interactions across 312,970 impressions), though target metrics should account for audience differences. Inspired by peer ad ad_91, we recommend testing creative copy incorporating explicit discount percentages and delivery perks. Zero budget remains unallocated.\",\"allocations\":[{\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120,\"ad_variant_id\":\"ad_85\"}],\"comparisons\":[{\"decision_rule\":\"Switch rollout to the new creative if CPO decreases below USD 5.23 while keeping the delivery failure rate at or below 10.0%.\",\"fits_deadline\":true,\"available_for_test_usd\":210,\"estimated_cost_usd\":120,\"arms\":[\"ad_85\",\"proposed_creative\"],\"comparison_id\":null,\"varied\":[\"creative copy and offer perks\"],\"held_fixed\":[\"audience\",\"placement\",\"scope_1097\"],\"fits_budget\":true,\"status\":\"proposed\"}],\"evidence_refs\":[{\"source_id\":\"case_72\",\"detail\":\"Case budget USD 120.0 and secondary limit first_order_delivery_failure_rate \\u003c= 10.0%\"},{\"source_id\":\"scope_1097\",\"detail\":\"Scope 1097 is eligible with max spend USD 120.0\"},{\"detail\":\"Outcome report 4163 confirmed 147 qualifying outcomes for ad_85\",\"source_id\":\"outcome-report_4163\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"Secondary report 2047 confirmed 6.25% delivery failure rate for ad_85\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Delivery 1984 reference extract shows 312,970 impressions, 7,098 clicks, 7,868 interactions, and 154 outcomes\"},{\"source_id\":\"ad_91\",\"detail\":\"Peer ad 91 copy detailing first order offer and perks\"}],\"creative_recommendations\":[{\"reason\":\"Inspired by peer ad ad_91 delivery_1984, which demonstrated strong engagement (7,868 interactions across 312,970 impressions).\",\"element\":\"copy and offer messaging\",\"reference\":\"Get up to 35% off on your first order! Also digestive 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"ad_variant_id\":\"ad_85\",\"source_id\":\"ad_91\",\"proposed_change\":\"Add explicit first-order discount (up to 35% off) and service perks (Free Delivery, Cash-on-Delivery, Easy Returns) in the ad copy.\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3028,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 5929,
+    "output_tokens": 16,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 6368,
+    "output_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4062
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3154,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8117
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2265,
+    "output_tokens": 772,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 10146
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3922,
+    "output_tokens": 756,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 10150
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {
+     "include_peers": true
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_91"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_85"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_1097"
+       },
+       "ad_variant_id": "ad_85",
+       "allocation_usd": 120
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:59:41",
+  "cost_usd": 0.0
+ }
+}

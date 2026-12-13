@@ -1,0 +1,11 @@
+37 cases selected, 0 cached, 37 to run with gemini-3.5-flash (mode=single, effort=medium, workers=2)
+[1/37] case_01 cost=$0.0000 err=None
+[2/37] case_03 cost=$0.0000 err=None
+[3/37] case_02 cost=$0.0000 err=None
+[4/37] case_05 cost=$0.0000 err=None
+[5/37] case_04 cost=$0.0000 err=None
+[6/37] case_06 cost=$0.0000 err=None
+[7/37] case_07 cost=$0.0000 err=None
+[8/37] case_09 daily quota exhausted; stopping (resume later)
+[37/37] case_08 cost=$0.0000 err=None
+wrote 8 rows to code\runs\samples_single\output.csv in 612s; missing=29 failures=29

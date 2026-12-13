@@ -1,0 +1,613 @@
+{
+ "row": {
+  "case_id": "case_64",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_64",
+    "detail": "case_64 budget and limit"
+   },
+   {
+    "source_id": "scope_1089",
+    "detail": "scope_1089 cap and eligibility"
+   },
+   {
+    "source_id": "outcome-report_4144",
+    "detail": "ad_132 outcome report with 36 outcomes at CPO 8.17"
+   },
+   {
+    "source_id": "secondary-report_2039",
+    "detail": "ad_132 secondary report with 6.35% failure rate"
+   },
+   {
+    "source_id": "delivery_1972",
+    "detail": "ad_132 delivery record"
+   },
+   {
+    "source_id": "ad_132",
+    "detail": "ad_132 creative copy and media"
+   },
+   {
+    "source_id": "outcome-report_4142",
+    "detail": "ad_131 in scope_1089: 36 qualifying outcomes on $294.12"
+   },
+   {
+    "source_id": "secondary-report_2038",
+    "detail": "ad_131 in scope_1089: first_sandbox_publish_failure_rate 16/204 = 7.84%"
+   }
+  ],
+  "rationale": "We allocate the full $120.0 budget to ad_132 in scope_1089 (Texas), satisfying the placement review requirement to fund the ad using the 'views-without-conversions' creative and copy rather than the draft-to-published variants (such as ad_131 or ad_184). Ad_132 achieves a confirmed cost per verified first campaign published of $8.17 with a secondary failure rate of 6.35%, comfortably meeting the 10.0% ceiling. New York (scope_1090) remains unfunded due to zero eligibility. All funds are fully deployed within budget and scope limits."
+ },
+ "trace": {
+  "case_id": "case_64",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:55:35",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2778279614031580703",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_64",
+        "campaign_id": "campaign_28",
+        "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+        "as_of": "2026-08-27",
+        "decision_deadline": "2026-08-30",
+        "budget_usd": 120.0,
+        "objective": "cost_per_outcome",
+        "success_event": "verified_first_sandbox_campaign_published",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "first_sandbox_publish_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1089",
+         "country": "US",
+         "region": "Texas",
+         "audience": "Marketing leads who have yet to publish their first sandbox ad",
+         "platform": "LinkedIn",
+         "channel": "linkedin_feed",
+         "device": "desktop",
+         "os": "macOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 120.0
+        },
+        {
+         "scope_id": "scope_1090",
+         "country": "US",
+         "region": "New York",
+         "audience": "Marketing leads who have yet to publish their first sandbox ad",
+         "platform": "LinkedIn",
+         "channel": "linkedin_feed",
+         "device": "desktop",
+         "os": "macOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_131",
+         "brand": "LinkedIn",
+         "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        {
+         "ad_id": "ad_132",
+         "brand": "LinkedIn",
+         "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+         "cta": "Try the campaign exercise",
+         "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        {
+         "ad_id": "ad_133",
+         "brand": "LinkedIn",
+         "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        {
+         "ad_id": "ad_134",
+         "brand": "LinkedIn",
+         "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        {
+         "ad_id": "ad_184",
+         "brand": "LinkedIn",
+         "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16533478534393588818",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "first_sandbox_publish_failure_rate <= 10.0%",
+       "budget_usd": 120.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_1089"
+          },
+          "spend_usd": 294.12,
+          "qualifying_outcomes": 36,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 8.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_sandbox_publish_failure_rate",
+           "value": 7.84,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 16,
+           "denominator": 204
+          }
+         },
+         "delivery_ids": [
+          "delivery_1971"
+         ],
+         "source_ids": [
+          "outcome-report_4142",
+          "secondary-report_2038"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 12.24,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.17,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_1089"
+          },
+          "spend_usd": 294.12,
+          "qualifying_outcomes": 36,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 8.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_sandbox_publish_failure_rate",
+           "value": 6.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 16,
+           "denominator": 252
+          }
+         },
+         "delivery_ids": [
+          "delivery_1972"
+         ],
+         "source_ids": [
+          "outcome-report_4144",
+          "secondary-report_2039"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 12.24,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 8.17,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_134",
+          "scope": {
+           "scope_id": "scope_1090"
+          },
+          "spend_usd": 358.24,
+          "qualifying_outcomes": 60,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.97,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "first_sandbox_publish_failure_rate",
+           "value": 7.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 44,
+           "denominator": 568
+          }
+         },
+         "delivery_ids": [
+          "delivery_1973"
+         ],
+         "source_ids": [
+          "outcome-report_4146",
+          "secondary-report_2040"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 16.75,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.97,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_1089"
+          },
+          "allocation_usd": 120.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16691315080071654074",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_131\"}"
+      },
+      {
+       "id": "call_16691315080071651765",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_132\"}"
+      },
+      {
+       "id": "call_16691315080071653552",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_184\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_131"
+      },
+      "output": {
+       "ad_id": "ad_131",
+       "brand": "LinkedIn",
+       "ad_source": "campaign",
+       "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+       "cta": "Learn More",
+       "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+       "vision": {
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "description": "Based on the provided image, here is the audit report:\n\n1. **Opening scene**: A man lounging in an unusual, rounded green fabric chair with his feet propped up on the backrest, holding a laptop.\n2. **Product, demo, offer or app UI first appearance**: Not applicable (this is a static image/single frame).\n3. **On-screen text verbatim**: \n   * \"Cut the bull$pend.\"\n   * \"Linked in\"\n4. **People, objects, background, framing**: \n   * **People**: One man wearing an orange long-sleeve shirt, dark trousers, and dark shoes, looking intently at a laptop screen.\n   * **Objects**: A greyish-green fabric lounge chair with tubular bolster cushions, a laptop computer.\n   * **Background**: A bright, minimalist office or indoor space with visible ceiling beams and windows.\n   * **Framing**: Medium shot, vertically oriented, capturing the man fully reclined within the curved structure of the chair.\n5. **Call to action, price, incentive, place or market name**: None visible, other than the LinkedIn logo branding."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_132"
+      },
+      "output": {
+       "ad_id": "ad_132",
+       "brand": "LinkedIn",
+       "ad_source": "campaign",
+       "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+       "cta": "Try the campaign exercise",
+       "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+       "vision": {
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "description": "**(1) Opening Scene:** A woman stands in an office setting next to a counter with a small smoking flask, looking bewildered at swirling smoke.\n\n**(2) Product/Demo/Offer/App UI:** The LinkedIn logo and branded ad message appear immediately on screen in the opening frame at 00:00.\n\n**(3) On-Screen Text (Verbatim):** \n*   \"Cut the bull$pend.\" (00:00)\n*   \"Linked in\" (00:00)\n\n**(4) People, Objects, Background, Framing:** \n*   **People:** One woman as the main subject (wearing a reddish-brown sweater and layered necklaces) and a blurred figure of another person sitting in the background.\n*   **Objects:** A white coffee mug, a small glass flask on a wooden tray with coffee beans, smoke/vapor rising from the flask, and a small block on the counter.\n*   **Background:** A modern office interior with glass partitions, soft lighting, and a table in the background.\n*   **Framing:** Medium close-up, single subject focus.\n\n**(5) Call to Action, Price, Incentive, Place, Market Name:** The ad features the LinkedIn brand name as part of the messaging, but there is no specific price, incentive, market name, or explicit verbal call to action."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_184"
+      },
+      "output": {
+       "ad_id": "ad_184",
+       "brand": "LinkedIn",
+       "ad_source": "campaign",
+       "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+       "cta": "Learn More",
+       "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+       "vision": {
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "description": "Based on the provided image, here is the audit report:\n\n1. **Opening scene**: A man lounging in an unusual, rounded green fabric chair with his feet propped up on the backrest, holding a laptop.\n2. **Product, demo, offer or app UI first appearance**: Not applicable (this is a static image/single frame).\n3. **On-screen text verbatim**: \n   * \"Cut the bull$pend.\"\n   * \"Linked in\"\n4. **People, objects, background, framing**: \n   * **People**: One man wearing an orange long-sleeve shirt, dark trousers, and dark shoes, looking intently at a laptop screen.\n   * **Objects**: A greyish-green fabric lounge chair with tubular bolster cushions, a laptop computer.\n   * **Background**: A bright, minimalist office or indoor space with visible ceiling beams and windows.\n   * **Framing**: Medium shot, vertically oriented, capturing the man fully reclined within the curved structure of the chair.\n5. **Call to action, price, incentive, place or market name**: None visible, other than the LinkedIn logo branding.",
+        "cached": true
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2220249282047160853",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_132\",\"allocation_usd\":120,\"scope\":{\"scope_id\":\"scope_1089\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_132",
+         "allocation_usd": 120,
+         "scope": {
+          "scope_id": "scope_1089"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 120.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14359687848220092981",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"We allocate the full $120.0 budget to ad_132 in scope_1089 (Texas), satisfying the placement review requirement to fund the ad using the 'views-without-conversions' creative and copy rather than the draft-to-published variants (such as ad_131 or ad_184). Ad_132 achieves a confirmed cost per verified first campaign published of $8.17 with a secondary failure rate of 6.35%, comfortably meeting the 10.0% ceiling. New York (scope_1090) remains unfunded due to zero eligibility. All funds are fully deployed within budget and scope limits.\",\"evidence_refs\":[{\"source_id\":\"case_64\",\"detail\":\"case_64 budget and limit\"},{\"source_id\":\"scope_1089\",\"detail\":\"scope_1089 cap and eligibility\"},{\"source_id\":\"outcome-report_4144\",\"detail\":\"ad_132 outcome report with 36 outcomes at CPO 8.17\"},{\"source_id\":\"secondary-report_2039\",\"detail\":\"ad_132 secondary report with 6.35% failure rate\"},{\"detail\":\"ad_132 delivery record\",\"source_id\":\"delivery_1972\"},{\"detail\":\"ad_132 creative copy and media\",\"source_id\":\"ad_132\"}],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_1089\"},\"allocation_usd\":120,\"ad_variant_id\":\"ad_132\"}],\"creative_recommendations\":[],\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3016,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4135,
+    "output_tokens": 11,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2281,
+    "output_tokens": 66,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2830
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4225,
+    "output_tokens": 54,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2833
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2999,
+    "output_tokens": 396,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5119
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_131"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_132"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_184"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_132",
+       "allocation_usd": 120,
+       "scope": {
+        "scope_id": "scope_1089"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:56:42",
+  "cost_usd": 0.0
+ }
+}

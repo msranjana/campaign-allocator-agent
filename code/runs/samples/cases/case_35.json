@@ -1,0 +1,614 @@
+{
+ "row": {
+  "case_id": "case_35",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 20,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 45.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_35",
+    "detail": "case_35 budget and secondary limit"
+   },
+   {
+    "source_id": "scope_126",
+    "detail": "scope_126 cap and eligibility"
+   },
+   {
+    "source_id": "outcome-report_1042",
+    "detail": "ad_75 outcome report: $3.00 CPO, 15 outcomes"
+   },
+   {
+    "source_id": "outcome-report_1044",
+    "detail": "ad_76 outcome report: $5.00 CPO, 12 outcomes"
+   },
+   {
+    "source_id": "secondary-report_582",
+    "detail": "ad_75 secondary report: 10.0% no-show rate"
+   },
+   {
+    "source_id": "secondary-report_583",
+    "detail": "ad_76 secondary report: 10.0% no-show rate"
+   },
+   {
+    "source_id": "ad-limit_07",
+    "detail": "ad_75 ad limit: $0.0 (dealer stopped taking appointments)"
+   },
+   {
+    "source_id": "ad-limit_08",
+    "detail": "ad_76 ad limit: $50.0"
+   }
+  ],
+  "rationale": "We allocate $50.0 to ad_76 in scope_126, reaching its maximum signed ad limit while satisfying the secondary dealer no-show rate limit of 10.0% <= 18.0%. The remaining $20.0 of the $70.0 budget is left unallocated because ad_75's limit is $0.0 due to the cheaper West Midlands dealer stopping appointments. To absorb the unused $20.0, we would ask the dealer for ad_75's route to reopen, supported by its superior historical cost per attended drive of $3.00 compared to $5.00 for ad_76."
+ },
+ "trace": {
+  "case_id": "case_35",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:38:11",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7910176470914350990",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_35",
+        "campaign_id": "campaign_17",
+        "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
+        "as_of": "2026-04-15",
+        "decision_deadline": "2026-04-19",
+        "budget_usd": 70.0,
+        "objective": "cost_per_outcome",
+        "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "dealer_no_show_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 18.0
+       },
+       "brief_markdown": "# Renault · Get small fleets to a Kangoo test drive\n\n- **Campaign ID** `campaign_17`\n\n## What the campaign is about\n\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\n\n## Success criteria\n\n- **Primary metric** Cost per attended eligible test drive.\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\n\n## Budget\n\n- **Total budget** USD 810.\n- **Testing allowance** Up to USD 420 of the total.\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_126",
+         "country": "GB",
+         "region": "West Midlands",
+         "audience": "eligible owner-operators and small fleets",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-GB",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 70.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_168",
+         "brand": "Renault",
+         "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+         "cta": "Learn More",
+         "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        {
+         "ad_id": "ad_169",
+         "brand": "Renault",
+         "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+         "cta": "See Details",
+         "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        {
+         "ad_id": "ad_75",
+         "brand": "Renault",
+         "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+         "cta": "Learn More",
+         "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        {
+         "ad_id": "ad_76",
+         "brand": "Renault",
+         "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+         "cta": "Book Now",
+         "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+        },
+        {
+         "ad_id": "ad_79",
+         "brand": "Renault",
+         "ad_copy": "discover Renault Kangoo Kangoo",
+         "cta": "Learn More",
+         "media_path": "media/renault/discover-kangoo-28046608111677272.jpg"
+        },
+        {
+         "ad_id": "ad_80",
+         "brand": "Renault",
+         "ad_copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+         "cta": "Book Now",
+         "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_77",
+         "brand": "Ford Pro UK",
+         "ad_copy": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+         "cta": "Book Now",
+         "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+        },
+        {
+         "ad_id": "ad_78",
+         "brand": "Ford Pro UK",
+         "ad_copy": "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today",
+         "cta": "Learn More",
+         "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11971134319900863087",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "dealer_no_show_rate <= 18.0%",
+       "budget_usd": 70.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_75",
+          "scope": {
+           "scope_id": "scope_126"
+          },
+          "spend_usd": 45.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "dealer_no_show_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 18.0,
+           "meets_limit": true,
+           "numerator": 2,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_521"
+         ],
+         "source_ids": [
+          "outcome-report_1042",
+          "secondary-report_582"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": 0.0,
+         "ad_limit_id": "ad-limit_07",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_07",
+           "scope_id": "scope_126",
+           "ad_id": "ad_75",
+           "max_spend_usd": 0.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-04-15",
+           "reported_on": "2026-04-15",
+           "reason": "The dealer on this route has no remaining eligible appointments.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "ad limit is $0 (The dealer on this route has no remaining eligible appointments.)"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_76",
+          "scope": {
+           "scope_id": "scope_126"
+          },
+          "spend_usd": 60.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "dealer_no_show_rate",
+           "value": 10.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 18.0,
+           "meets_limit": true,
+           "numerator": 2,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_522"
+         ],
+         "source_ids": [
+          "outcome-report_1044",
+          "secondary-report_583"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 20.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 70.0,
+         "ad_limit_usd": 50.0,
+         "ad_limit_id": "ad-limit_08",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_08",
+           "scope_id": "scope_126",
+           "ad_id": "ad_76",
+           "max_spend_usd": 50.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-04-15",
+           "reported_on": "2026-04-15",
+           "reason": "The dealer can support $50 of additional spend in this window.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 5.0,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_76",
+          "scope": {
+           "scope_id": "scope_126"
+          },
+          "allocation_usd": 50.0,
+          "why": "rank by cost_per_outcome; bound by ad limit"
+         }
+        ],
+        "unallocated_budget_usd": 20.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17508063230355549728",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_126\"},\"ad_variant_id\":\"ad_76\",\"allocation_usd\":50}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_126"
+         },
+         "ad_variant_id": "ad_76",
+         "allocation_usd": 50
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 50.0,
+       "unallocated_budget_usd": 20.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2803151952129475005",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":70,\"scope\":{\"scope_id\":\"scope_126\"},\"ad_variant_id\":\"ad_76\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 70,
+         "scope": {
+          "scope_id": "scope_126"
+         },
+         "ad_variant_id": "ad_76"
+        }
+       ]
+      },
+      "output": {
+       "ok": false,
+       "violations": [
+        "ad_76@scope_126: 70.0 exceeds ad limit 50.0"
+       ],
+       "warnings": [],
+       "total_allocated_usd": 70.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14407584501073072958",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":50,\"scope\":{\"scope_id\":\"scope_126\"},\"ad_variant_id\":\"ad_76\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 50,
+         "scope": {
+          "scope_id": "scope_126"
+         },
+         "ad_variant_id": "ad_76"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 50.0,
+       "unallocated_budget_usd": 20.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 5,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_360648138412911339",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"We allocate $50.0 to ad_76 in scope_126, reaching its maximum signed ad limit while satisfying the secondary dealer no-show rate limit of 10.0% \\u003c= 18.0%. The remaining $20.0 of the $70.0 budget is left unallocated because ad_75's limit is $0.0 due to the cheaper West Midlands dealer stopping appointments. To absorb the unused $20.0, we would ask the dealer for ad_75's route to reopen, supported by its superior historical cost per attended drive of $3.00 compared to $5.00 for ad_76.\",\"evidence_refs\":[{\"detail\":\"case_35 budget and secondary limit\",\"source_id\":\"case_35\"},{\"detail\":\"scope_126 cap and eligibility\",\"source_id\":\"scope_126\"},{\"detail\":\"ad_75 outcome report: $3.00 CPO, 15 outcomes\",\"source_id\":\"outcome-report_1042\"},{\"detail\":\"ad_76 outcome report: $5.00 CPO, 12 outcomes\",\"source_id\":\"outcome-report_1044\"},{\"source_id\":\"secondary-report_582\",\"detail\":\"ad_75 secondary report: 10.0% no-show rate\"},{\"detail\":\"ad_76 secondary report: 10.0% no-show rate\",\"source_id\":\"secondary-report_583\"},{\"detail\":\"ad_75 ad limit: $0.0 (dealer stopped taking appointments)\",\"source_id\":\"ad-limit_07\"},{\"detail\":\"ad_76 ad limit: $50.0\",\"source_id\":\"ad-limit_08\"}],\"allocations\":[{\"allocation_usd\":50,\"scope\":{\"scope_id\":\"scope_126\"},\"ad_variant_id\":\"ad_76\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3020,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4277,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3195,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2017
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2184,
+    "output_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4037
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2358,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4032
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3427,
+    "output_tokens": 469,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4036
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_126"
+       },
+       "ad_variant_id": "ad_76",
+       "allocation_usd": 50
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 70,
+       "scope": {
+        "scope_id": "scope_126"
+       },
+       "ad_variant_id": "ad_76"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 50,
+       "scope": {
+        "scope_id": "scope_126"
+       },
+       "ad_variant_id": "ad_76"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:38:22",
+  "cost_usd": 0.0
+ }
+}

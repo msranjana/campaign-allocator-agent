@@ -1,0 +1,2355 @@
+{
+ "row": {
+  "case_id": "case_29",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "allocation_usd": 96
+   }
+  ],
+  "unallocated_budget_usd": 49,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 88.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_133",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_133",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 80.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 87.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_29",
+    "detail": "Case 29 budget and limit settings"
+   },
+   {
+    "source_id": "scope_55",
+    "detail": "Texas scope_55 cap USD 96.0 and eligibility"
+   },
+   {
+    "source_id": "scope_47",
+    "detail": "New York scope_47 cap USD 0.0"
+   },
+   {
+    "source_id": "scope_80",
+    "detail": "Dublin scope_80 ineligible"
+   },
+   {
+    "source_id": "scope_95",
+    "detail": "Mexico City scope_95 ineligible with highest verified-publish count of 27"
+   },
+   {
+    "source_id": "delivery_470",
+    "detail": "Delivery 470 (ad_132 in Texas) confirmed CPO 4.0 and secondary rate 93.75% meeting limit"
+   },
+   {
+    "source_id": "delivery_481",
+    "detail": "Delivery 481 in Mexico City showing highest verified publish count 27"
+   }
+  ],
+  "rationale": "The highest verified-publish count in the archive is 27 (delivery_481 in Mexico City, scope_95), but overseas scopes cannot receive funding because they have eligible = 0 and are restricted from the campaign. In Texas (scope_55), delivery_470 (ad_132) both earns the reservation with a confirmed cost per outcome of USD 4.0 and a 93.75% verification rate meeting the 90% secondary limit, and can take the remaining Texas scope room of USD 36.0 (up to the USD 96.0 scope cap). A total of USD 96.0 is allocated to ad_132 in Texas, leaving USD 49.0 unallocated due to scope caps and budget limits."
+ },
+ "trace": {
+  "case_id": "case_29",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:13:52",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_661653107536255470",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_661653107536255177",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_29",
+        "campaign_id": "campaign_28",
+        "question": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+        "as_of": "2026-09-08",
+        "decision_deadline": "2026-09-10",
+        "budget_usd": 145.0,
+        "objective": "cost_per_outcome",
+        "success_event": "verified_first_sandbox_campaign_published",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "sandbox_publish_verification_rate",
+        "secondary_operator": ">=",
+        "secondary_limit_pct": 90.0
+       },
+       "brief_markdown": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_47",
+         "country": "US",
+         "region": "New York",
+         "audience": "eligible first-time advertiser organizations",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 0.0
+        },
+        {
+         "scope_id": "scope_55",
+         "country": "US",
+         "region": "Texas",
+         "audience": "eligible first-time advertiser organizations",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 96.0
+        },
+        {
+         "scope_id": "scope_80",
+         "country": "IE",
+         "region": "Dublin",
+         "audience": "B2B marketers at recruitment and professional services firms",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-IE",
+         "age_band": "25–54",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_95",
+         "country": "MX",
+         "region": "Mexico City",
+         "audience": "event and trade association teams planning a first B2B campaign",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "desktop",
+         "os": "web",
+         "language": "es-MX",
+         "age_band": "25–54",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_131",
+         "brand": "LinkedIn",
+         "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        {
+         "ad_id": "ad_132",
+         "brand": "LinkedIn",
+         "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+         "cta": "Try the campaign exercise",
+         "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        {
+         "ad_id": "ad_133",
+         "brand": "LinkedIn",
+         "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        },
+        {
+         "ad_id": "ad_134",
+         "brand": "LinkedIn",
+         "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        },
+        {
+         "ad_id": "ad_184",
+         "brand": "LinkedIn",
+         "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+         "cta": "Learn More",
+         "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "sandbox_publish_verification_rate >= 90.0%",
+       "budget_usd": 145.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_47"
+          },
+          "spend_usd": 61.0,
+          "qualifying_outcomes": 8,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 7.62,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 88.89,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 9
+          }
+         },
+         "delivery_ids": [
+          "delivery_480"
+         ],
+         "source_ids": [
+          "outcome-report_960",
+          "secondary-report_537"
+         ],
+         "flags": [
+          "low sample: secondary denominator 9 < 20",
+          "low sample: 8 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 13.11,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 7.62,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_47"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 93.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 15,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_478"
+         ],
+         "source_ids": [
+          "outcome-report_956",
+          "secondary-report_534"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_100_usd": 29.41,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.4,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_133",
+          "scope": {
+           "scope_id": "scope_47"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 11,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.09,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_479"
+         ],
+         "source_ids": [
+          "outcome-report_958",
+          "secondary-report_535"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-09-09"
+         ],
+         "outcomes_per_100_usd": 19.64,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.09,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_134",
+          "scope": {
+           "scope_id": "scope_47"
+          },
+          "spend_usd": 80.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 80.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 16,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_477"
+         ],
+         "source_ids": [
+          "outcome-report_954",
+          "secondary-report_533"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 20.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_55"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.2,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_471"
+         ],
+         "source_ids": [
+          "outcome-report_942",
+          "secondary-report_526"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-09-09"
+         ],
+         "outcomes_per_100_usd": 19.23,
+         "scope_eligible": true,
+         "scope_cap_usd": 96.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.2,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_55"
+          },
+          "spend_usd": 60.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 93.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 15,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_470"
+         ],
+         "source_ids": [
+          "outcome-report_940",
+          "secondary-report_525"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_100_usd": 25.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 96.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.0,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_133",
+          "scope": {
+           "scope_id": "scope_55"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 80.95,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 17,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_469"
+         ],
+         "source_ids": [
+          "outcome-report_938",
+          "secondary-report_524"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 96.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_134",
+          "scope": {
+           "scope_id": "scope_55"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 7,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 10.43,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 87.5,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 7,
+           "denominator": 8
+          }
+         },
+         "delivery_ids": [
+          "delivery_472"
+         ],
+         "source_ids": [
+          "outcome-report_944",
+          "secondary-report_528"
+         ],
+         "flags": [
+          "low sample: secondary denominator 8 < 20",
+          "low sample: 7 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 9.59,
+         "scope_eligible": true,
+         "scope_cap_usd": 96.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 10.43,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_80"
+          },
+          "spend_usd": 79.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.95,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 95.24,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 20,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_475"
+         ],
+         "source_ids": [
+          "outcome-report_950",
+          "secondary-report_531"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 25.32,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.95,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_80"
+          },
+          "spend_usd": 69.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.65,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 81.25,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 26,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_473"
+         ],
+         "source_ids": [
+          "outcome-report_946",
+          "secondary-report_529"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 37.68,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.65,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_133",
+          "scope": {
+           "scope_id": "scope_80"
+          },
+          "spend_usd": 58.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.41,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 94.44,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 17,
+           "denominator": 18
+          }
+         },
+         "delivery_ids": [
+          "delivery_476"
+         ],
+         "source_ids": [
+          "outcome-report_952",
+          "secondary-report_532"
+         ],
+         "flags": [
+          "low sample: secondary denominator 18 < 20"
+         ],
+         "outcomes_per_100_usd": 29.31,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.41,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_134",
+          "scope": {
+           "scope_id": "scope_80"
+          },
+          "spend_usd": 59.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 96.15,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 25,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_474"
+         ],
+         "source_ids": [
+          "outcome-report_948",
+          "secondary-report_530"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.37,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.36,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_131",
+          "scope": {
+           "scope_id": "scope_95"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.05,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 95.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 19,
+           "denominator": 20
+          }
+         },
+         "delivery_ids": [
+          "delivery_484"
+         ],
+         "source_ids": [
+          "outcome-report_968",
+          "secondary-report_541"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 24.68,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.05,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_95"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.57,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 95.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 21,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_483"
+         ],
+         "source_ids": [
+          "outcome-report_966",
+          "secondary-report_540"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.57,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_133",
+          "scope": {
+           "scope_id": "scope_95"
+          },
+          "spend_usd": 55.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 81.82,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": false,
+           "numerator": 27,
+           "denominator": 33
+          }
+         },
+         "delivery_ids": [
+          "delivery_481"
+         ],
+         "source_ids": [
+          "outcome-report_962",
+          "secondary-report_538"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 49.09,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_134",
+          "scope": {
+           "scope_id": "scope_95"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "sandbox_publish_verification_rate",
+           "value": 96.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": ">=",
+           "limit": 90.0,
+           "meets_limit": true,
+           "numerator": 24,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_482"
+         ],
+         "source_ids": [
+          "outcome-report_964",
+          "secondary-report_539"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_132",
+          "scope": {
+           "scope_id": "scope_55"
+          },
+          "allocation_usd": 96.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 49.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17535615671996918603",
+       "name": "query_performance",
+       "arguments": "{\"include_peers\":true}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "query_performance",
+      "input": {
+       "include_peers": true
+      },
+      "output": {
+       "as_of": "2026-09-08",
+       "deliveries": [
+        {
+         "delivery_id": "delivery_469",
+         "scope_id": "scope_55",
+         "delivery_date": "2026-08-28",
+         "impressions": 8453,
+         "clicks": 57,
+         "interactions": 70,
+         "video_starts": null,
+         "spend_usd": 51.0,
+         "ad_id": "ad_133",
+         "ctr_pct": 0.67,
+         "scope_summary": "Texas | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 17,
+          "report_id": "outcome-report_938",
+          "reported_on": "2026-09-01",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_524",
+          "denominator": 21,
+          "window_days": 3,
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 17
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_937",
+           "delivery_id": "delivery_469",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 50,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_938",
+           "delivery_id": "delivery_469",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 17,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_524",
+           "delivery_id": "delivery_469",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 17,
+           "denominator": 21,
+           "window_days": 3,
+           "reported_on": "2026-09-05",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_470",
+         "scope_id": "scope_55",
+         "delivery_date": "2026-08-26",
+         "impressions": 2940,
+         "clicks": 139,
+         "interactions": 171,
+         "video_starts": null,
+         "spend_usd": 60.0,
+         "ad_id": "ad_132",
+         "ctr_pct": 4.73,
+         "scope_summary": "Texas | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 15,
+          "report_id": "outcome-report_940",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_525",
+          "denominator": 16,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 15
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_939",
+           "delivery_id": "delivery_470",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 46,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_940",
+           "delivery_id": "delivery_470",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 15,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_525",
+           "delivery_id": "delivery_470",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 15,
+           "denominator": 16,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_471",
+         "scope_id": "scope_55",
+         "delivery_date": "2026-08-26",
+         "impressions": 8634,
+         "clicks": 74,
+         "interactions": 84,
+         "video_starts": null,
+         "spend_usd": 52.0,
+         "ad_id": "ad_131",
+         "ctr_pct": 0.86,
+         "scope_summary": "Texas | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 10,
+          "report_id": "outcome-report_942",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_526",
+          "denominator": 11,
+          "window_days": 3,
+          "reported_on": "2026-09-08",
+          "hidden_after_cutoff": [
+           "secondary-report_527"
+          ],
+          "status": "pending",
+          "numerator": null,
+          "settles_on": "2026-09-09"
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_941",
+           "delivery_id": "delivery_471",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 44,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_942",
+           "delivery_id": "delivery_471",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 10,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_526",
+           "delivery_id": "delivery_471",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": null,
+           "denominator": 11,
+           "window_days": 3,
+           "reported_on": "2026-09-08",
+           "settles_on": "2026-09-09"
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_472",
+         "scope_id": "scope_55",
+         "delivery_date": "2026-08-28",
+         "impressions": 9145,
+         "clicks": 128,
+         "interactions": 153,
+         "video_starts": null,
+         "spend_usd": 73.0,
+         "ad_id": "ad_134",
+         "ctr_pct": 1.4,
+         "scope_summary": "Texas | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 7,
+          "report_id": "outcome-report_944",
+          "reported_on": "2026-09-01",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_528",
+          "denominator": 8,
+          "window_days": 3,
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 7
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_943",
+           "delivery_id": "delivery_472",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 41,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_944",
+           "delivery_id": "delivery_472",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 7,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_528",
+           "delivery_id": "delivery_472",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 7,
+           "denominator": 8,
+           "window_days": 3,
+           "reported_on": "2026-09-05",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_473",
+         "scope_id": "scope_80",
+         "delivery_date": "2026-08-28",
+         "impressions": 6258,
+         "clicks": 128,
+         "interactions": 141,
+         "video_starts": null,
+         "spend_usd": 69.0,
+         "ad_id": "ad_132",
+         "ctr_pct": 2.05,
+         "scope_summary": "Dublin | B2B marketers at recruitment and professional services firms | Facebook/web | lang=en-IE | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 26,
+          "report_id": "outcome-report_946",
+          "reported_on": "2026-09-01",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_529",
+          "denominator": 32,
+          "window_days": 3,
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 26
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_945",
+           "delivery_id": "delivery_473",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 53,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_946",
+           "delivery_id": "delivery_473",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 26,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_529",
+           "delivery_id": "delivery_473",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 26,
+           "denominator": 32,
+           "window_days": 3,
+           "reported_on": "2026-09-05",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_474",
+         "scope_id": "scope_80",
+         "delivery_date": "2026-08-28",
+         "impressions": 4056,
+         "clicks": 156,
+         "interactions": 170,
+         "video_starts": null,
+         "spend_usd": 59.0,
+         "ad_id": "ad_134",
+         "ctr_pct": 3.85,
+         "scope_summary": "Dublin | B2B marketers at recruitment and professional services firms | Facebook/web | lang=en-IE | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 25,
+          "report_id": "outcome-report_948",
+          "reported_on": "2026-09-01",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_530",
+          "denominator": 26,
+          "window_days": 3,
+          "reported_on": "2026-09-05",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 25
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_947",
+           "delivery_id": "delivery_474",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 38,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_948",
+           "delivery_id": "delivery_474",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 25,
+           "reported_on": "2026-09-01",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_530",
+           "delivery_id": "delivery_474",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 25,
+           "denominator": 26,
+           "window_days": 3,
+           "reported_on": "2026-09-05",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_475",
+         "scope_id": "scope_80",
+         "delivery_date": "2026-08-26",
+         "impressions": 6921,
+         "clicks": 167,
+         "interactions": 177,
+         "video_starts": null,
+         "spend_usd": 79.0,
+         "ad_id": "ad_131",
+         "ctr_pct": 2.41,
+         "scope_summary": "Dublin | B2B marketers at recruitment and professional services firms | Facebook/web | lang=en-IE | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 20,
+          "report_id": "outcome-report_950",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_531",
+          "denominator": 21,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 20
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_949",
+           "delivery_id": "delivery_475",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 46,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_950",
+           "delivery_id": "delivery_475",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 20,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_531",
+           "delivery_id": "delivery_475",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 20,
+           "denominator": 21,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_476",
+         "scope_id": "scope_80",
+         "delivery_date": "2026-08-26",
+         "impressions": 5820,
+         "clicks": 178,
+         "interactions": 184,
+         "video_starts": null,
+         "spend_usd": 58.0,
+         "ad_id": "ad_133",
+         "ctr_pct": 3.06,
+         "scope_summary": "Dublin | B2B marketers at recruitment and professional services firms | Facebook/web | lang=en-IE | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 17,
+          "report_id": "outcome-report_952",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_532",
+          "denominator": 18,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 17
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_951",
+           "delivery_id": "delivery_476",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 33,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_952",
+           "delivery_id": "delivery_476",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 17,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_532",
+           "delivery_id": "delivery_476",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 17,
+           "denominator": 18,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_477",
+         "scope_id": "scope_47",
+         "delivery_date": "2026-08-26",
+         "impressions": 4381,
+         "clicks": 95,
+         "interactions": 118,
+         "video_starts": null,
+         "spend_usd": 80.0,
+         "ad_id": "ad_134",
+         "ctr_pct": 2.17,
+         "scope_summary": "New York | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 16,
+          "report_id": "outcome-report_954",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_533",
+          "denominator": 20,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 16
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_953",
+           "delivery_id": "delivery_477",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 42,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_954",
+           "delivery_id": "delivery_477",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 16,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_533",
+           "delivery_id": "delivery_477",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 16,
+           "denominator": 20,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_478",
+         "scope_id": "scope_47",
+         "delivery_date": "2026-08-26",
+         "impressions": 3925,
+         "clicks": 99,
+         "interactions": 109,
+         "video_starts": null,
+         "spend_usd": 51.0,
+         "ad_id": "ad_132",
+         "ctr_pct": 2.52,
+         "scope_summary": "New York | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 15,
+          "report_id": "outcome-report_956",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_534",
+          "denominator": 16,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 15
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_955",
+           "delivery_id": "delivery_478",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 52,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_956",
+           "delivery_id": "delivery_478",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 15,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_534",
+           "delivery_id": "delivery_478",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 15,
+           "denominator": 16,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_479",
+         "scope_id": "scope_47",
+         "delivery_date": "2026-08-26",
+         "impressions": 5028,
+         "clicks": 135,
+         "interactions": 153,
+         "video_starts": null,
+         "spend_usd": 56.0,
+         "ad_id": "ad_133",
+         "ctr_pct": 2.68,
+         "scope_summary": "New York | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 11,
+          "report_id": "outcome-report_958",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_535",
+          "denominator": 12,
+          "window_days": 3,
+          "reported_on": "2026-09-08",
+          "hidden_after_cutoff": [
+           "secondary-report_536"
+          ],
+          "status": "pending",
+          "numerator": null,
+          "settles_on": "2026-09-09"
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_957",
+           "delivery_id": "delivery_479",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 53,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_958",
+           "delivery_id": "delivery_479",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 11,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_535",
+           "delivery_id": "delivery_479",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": null,
+           "denominator": 12,
+           "window_days": 3,
+           "reported_on": "2026-09-08",
+           "settles_on": "2026-09-09"
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_480",
+         "scope_id": "scope_47",
+         "delivery_date": "2026-08-27",
+         "impressions": 8615,
+         "clicks": 67,
+         "interactions": 74,
+         "video_starts": null,
+         "spend_usd": 61.0,
+         "ad_id": "ad_131",
+         "ctr_pct": 0.78,
+         "scope_summary": "New York | eligible first-time advertiser organizations | Facebook/web | lang=en-US | eligible=1",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 8,
+          "report_id": "outcome-report_960",
+          "reported_on": "2026-08-31",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_537",
+          "denominator": 9,
+          "window_days": 3,
+          "reported_on": "2026-09-04",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 8
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_959",
+           "delivery_id": "delivery_480",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 43,
+           "reported_on": "2026-08-31",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_960",
+           "delivery_id": "delivery_480",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 8,
+           "reported_on": "2026-08-31",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_537",
+           "delivery_id": "delivery_480",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 8,
+           "denominator": 9,
+           "window_days": 3,
+           "reported_on": "2026-09-04",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_481",
+         "scope_id": "scope_95",
+         "delivery_date": "2026-08-26",
+         "impressions": 3973,
+         "clicks": 158,
+         "interactions": 181,
+         "video_starts": null,
+         "spend_usd": 55.0,
+         "ad_id": "ad_133",
+         "ctr_pct": 3.98,
+         "scope_summary": "Mexico City | event and trade association teams planning a first B2B campaign | Facebook/web | lang=es-MX | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 27,
+          "report_id": "outcome-report_962",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_538",
+          "denominator": 33,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 27
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_961",
+           "delivery_id": "delivery_481",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 33,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_962",
+           "delivery_id": "delivery_481",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 27,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_538",
+           "delivery_id": "delivery_481",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 27,
+           "denominator": 33,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_482",
+         "scope_id": "scope_95",
+         "delivery_date": "2026-08-27",
+         "impressions": 4952,
+         "clicks": 195,
+         "interactions": 220,
+         "video_starts": null,
+         "spend_usd": 56.0,
+         "ad_id": "ad_134",
+         "ctr_pct": 3.94,
+         "scope_summary": "Mexico City | event and trade association teams planning a first B2B campaign | Facebook/web | lang=es-MX | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 24,
+          "report_id": "outcome-report_964",
+          "reported_on": "2026-08-31",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_539",
+          "denominator": 25,
+          "window_days": 3,
+          "reported_on": "2026-09-04",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 24
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_963",
+           "delivery_id": "delivery_482",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 45,
+           "reported_on": "2026-08-31",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_964",
+           "delivery_id": "delivery_482",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 24,
+           "reported_on": "2026-08-31",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_539",
+           "delivery_id": "delivery_482",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 24,
+           "denominator": 25,
+           "window_days": 3,
+           "reported_on": "2026-09-04",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_483",
+         "scope_id": "scope_95",
+         "delivery_date": "2026-08-26",
+         "impressions": 4334,
+         "clicks": 149,
+         "interactions": 181,
+         "video_starts": null,
+         "spend_usd": 75.0,
+         "ad_id": "ad_132",
+         "ctr_pct": 3.44,
+         "scope_summary": "Mexico City | event and trade association teams planning a first B2B campaign | Facebook/web | lang=es-MX | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 21,
+          "report_id": "outcome-report_966",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_540",
+          "denominator": 22,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 21
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_965",
+           "delivery_id": "delivery_483",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 51,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_966",
+           "delivery_id": "delivery_483",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 21,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_540",
+           "delivery_id": "delivery_483",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 21,
+           "denominator": 22,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        },
+        {
+         "delivery_id": "delivery_484",
+         "scope_id": "scope_95",
+         "delivery_date": "2026-08-26",
+         "impressions": 8298,
+         "clicks": 168,
+         "interactions": 179,
+         "video_starts": null,
+         "spend_usd": 77.0,
+         "ad_id": "ad_131",
+         "ctr_pct": 2.02,
+         "scope_summary": "Mexico City | event and trade association teams planning a first B2B campaign | Facebook/web | lang=es-MX | eligible=0",
+         "is_peer": false,
+         "success_event_result": {
+          "status": "confirmed",
+          "count": 19,
+          "report_id": "outcome-report_968",
+          "reported_on": "2026-08-30",
+          "hidden_after_cutoff": [],
+          "measurement_definition": null
+         },
+         "secondary_result": {
+          "report_id": "secondary-report_541",
+          "denominator": 20,
+          "window_days": 3,
+          "reported_on": "2026-09-03",
+          "hidden_after_cutoff": [],
+          "status": "confirmed",
+          "numerator": 19
+         },
+         "all_visible_outcome_reports": [
+          {
+           "report_id": "outcome-report_967",
+           "delivery_id": "delivery_484",
+           "event": "sandbox_campaign_draft_created",
+           "stage": "funnel",
+           "count": 43,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          },
+          {
+           "report_id": "outcome-report_968",
+           "delivery_id": "delivery_484",
+           "event": "verified_first_sandbox_campaign_published",
+           "stage": "outcome",
+           "count": 19,
+           "reported_on": "2026-08-30",
+           "settles_on": null,
+           "measurement_definition": null
+          }
+         ],
+         "all_visible_secondary_reports": [
+          {
+           "report_id": "secondary-report_541",
+           "delivery_id": "delivery_484",
+           "metric": "sandbox_publish_verification_rate",
+           "numerator": 19,
+           "denominator": 20,
+           "window_days": 3,
+           "reported_on": "2026-09-03",
+           "settles_on": null
+          }
+         ]
+        }
+       ],
+       "deliveries_after_as_of_ignored": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_17023357848312518160",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":96,\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_55\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 96,
+         "ad_variant_id": "ad_132",
+         "scope": {
+          "scope_id": "scope_55"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 96.0,
+       "unallocated_budget_usd": 49.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7310049594181983472",
+       "name": "submit_plan",
+       "arguments": "{\"evidence_refs\":[{\"source_id\":\"case_29\",\"detail\":\"Case 29 budget and limit settings\"},{\"source_id\":\"scope_55\",\"detail\":\"Texas scope_55 cap USD 96.0 and eligibility\"},{\"detail\":\"New York scope_47 cap USD 0.0\",\"source_id\":\"scope_47\"},{\"detail\":\"Dublin scope_80 ineligible\",\"source_id\":\"scope_80\"},{\"detail\":\"Mexico City scope_95 ineligible with highest verified-publish count of 27\",\"source_id\":\"scope_95\"},{\"detail\":\"Delivery 470 (ad_132 in Texas) confirmed CPO 4.0 and secondary rate 93.75% meeting limit\",\"source_id\":\"delivery_470\"},{\"detail\":\"Delivery 481 in Mexico City showing highest verified publish count 27\",\"source_id\":\"delivery_481\"}],\"rationale\":\"The highest verified-publish count in the archive is 27 (delivery_481 in Mexico City, scope_95), but overseas scopes cannot receive funding because they have eligible = 0 and are restricted from the campaign. In Texas (scope_55), delivery_470 (ad_132) both earns the reservation with a confirmed cost per outcome of USD 4.0 and a 93.75% verification rate meeting the 90% secondary limit, and can take the remaining Texas scope room of USD 36.0 (up to the USD 96.0 scope cap). A total of USD 96.0 is allocated to ad_132 in Texas, leaving USD 49.0 unallocated due to scope caps and budget limits.\",\"allocations\":[{\"scope\":{\"scope_id\":\"scope_55\"},\"ad_variant_id\":\"ad_132\",\"allocation_usd\":96}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2779,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 8155,
+    "output_tokens": 16,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 7812,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8147
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2960,
+    "output_tokens": 449,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14255
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "query_performance",
+    "args": {
+     "include_peers": true
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 96,
+       "ad_variant_id": "ad_132",
+       "scope": {
+        "scope_id": "scope_55"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:14:16",
+  "cost_usd": 0.0
+ }
+}

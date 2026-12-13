@@ -1,0 +1,1499 @@
+{
+ "row": {
+  "case_id": "case_23",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 19.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.48,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_104",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_104",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 17.86,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_23",
+    "detail": "Case budget is $137.0 with secondary limit paid_pickup_cancellation_rate <= 9.0%"
+   },
+   {
+    "source_id": "scope_59",
+    "detail": "Orange County scope_59 is eligible with a scope cap of $77.0"
+   },
+   {
+    "source_id": "scope_79",
+    "detail": "Los Angeles scope_79 is eligible but has a scope cap of $0.0 due to exhausted pickup slots"
+   },
+   {
+    "source_id": "secondary-report_423",
+    "detail": "Ad 102 delivery in Orange County achieved 25 outcomes at $3.00 CPO but failed secondary with 19.35% cancellation rate (6 cancellations out of 31 orders)"
+   },
+   {
+    "source_id": "secondary-report_424",
+    "detail": "Ad 103 delivery in Orange County achieved 21 outcomes at $3.48 CPO and passed secondary with 4.55% cancellation rate (1 cancellation out of 22 orders)"
+   }
+  ],
+  "rationale": "In Orange County (scope_59), ad_102 was the apparent volume winner with 25 fulfilled orders at a $3.00 CPO, but it failed the secondary limit with a 19.35% paid pickup cancellation rate (6 cancellations out of 31 orders). By contrast, ad_103—the ad we fund—met the secondary limit with a 4.55% cancellation rate (1 cancellation out of 22 orders) and a $3.48 CPO. Of the $137.0 total budget, $77.0 is allocated to Orange County up to its scope cap. The remaining $60.0 is left unallocated because Los Angeles (scope_79) has exhausted its pickup slots (scope cap of $0.0)."
+ },
+ "trace": {
+  "case_id": "case_23",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:12:53",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_2210190635598657087",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_2210190635598659562",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_23",
+        "campaign_id": "campaign_22",
+        "question": "CHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the ad you would actually buy and say how much of the $137 can go into the available pickup window. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+        "as_of": "2026-07-19",
+        "decision_deadline": "2026-07-20",
+        "budget_usd": 137.0,
+        "objective": "cost_per_outcome",
+        "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "paid_pickup_cancellation_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 9.0
+       },
+       "brief_markdown": "# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_06",
+         "country": "SG",
+         "region": "Singapore",
+         "audience": "office workers considering a takeaway tea pickup",
+         "platform": "Instagram",
+         "channel": "instagram_reels",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-SG",
+         "age_band": "21–44",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_59",
+         "country": "US",
+         "region": "Orange County",
+         "audience": "adults in participating shops’ pickup areas",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 77.0
+        },
+        {
+         "scope_id": "scope_79",
+         "country": "US",
+         "region": "Los Angeles",
+         "audience": "adults in participating shops’ pickup areas",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 0.0
+        },
+        {
+         "scope_id": "scope_98",
+         "country": "US",
+         "region": "Orange County",
+         "audience": "adults in participating shops’ pickup areas",
+         "platform": "Instagram",
+         "channel": "instagram_reels",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_101",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+        },
+        {
+         "ad_id": "ad_102",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_103",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_104",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_106",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+        },
+        {
+         "ad_id": "ad_175",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_176",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_105",
+         "brand": "Gong cha Vietnam",
+         "ad_copy": "🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+         "cta": null,
+         "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "paid_pickup_cancellation_rate <= 9.0%",
+       "budget_usd": 137.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_06"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.24,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_378"
+         ],
+         "source_ids": [
+          "outcome-report_756",
+          "secondary-report_422"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.88,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.24,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_06"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.78,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_376"
+         ],
+         "source_ids": [
+          "outcome-report_752",
+          "secondary-report_420"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.78,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_103",
+          "scope": {
+           "scope_id": "scope_06"
+          },
+          "spend_usd": 72.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 4.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_377"
+         ],
+         "source_ids": [
+          "outcome-report_754",
+          "secondary-report_421"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_104",
+          "scope": {
+           "scope_id": "scope_06"
+          },
+          "spend_usd": 81.0,
+          "qualifying_outcomes": 33,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.45,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 19.51,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 41
+          }
+         },
+         "delivery_ids": [
+          "delivery_374"
+         ],
+         "source_ids": [
+          "outcome-report_748",
+          "secondary-report_418"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 40.74,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.45,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_106",
+          "scope": {
+           "scope_id": "scope_06"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 31,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.35,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.12,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 32
+          }
+         },
+         "delivery_ids": [
+          "delivery_375"
+         ],
+         "source_ids": [
+          "outcome-report_750",
+          "secondary-report_419"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.47,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.35,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.77,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_383"
+         ],
+         "source_ids": [
+          "outcome-report_766",
+          "secondary-report_428"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 17.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.77,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 19.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": false,
+           "numerator": 6,
+           "denominator": 31
+          }
+         },
+         "delivery_ids": [
+          "delivery_379"
+         ],
+         "source_ids": [
+          "outcome-report_758",
+          "secondary-report_423"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_103",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 21,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.48,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 4.55,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 22
+          }
+         },
+         "delivery_ids": [
+          "delivery_380"
+         ],
+         "source_ids": [
+          "outcome-report_760",
+          "secondary-report_424"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.77,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.48,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_104",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.71,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_381"
+         ],
+         "source_ids": [
+          "outcome-report_762",
+          "secondary-report_425"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-07-20"
+         ],
+         "outcomes_per_100_usd": 26.98,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.71,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_106",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "spend_usd": 81.0,
+          "qualifying_outcomes": 15,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 6.25,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 16
+          }
+         },
+         "delivery_ids": [
+          "delivery_382"
+         ],
+         "source_ids": [
+          "outcome-report_764",
+          "secondary-report_427"
+         ],
+         "flags": [
+          "low sample: secondary denominator 16 < 20"
+         ],
+         "outcomes_per_100_usd": 18.52,
+         "scope_eligible": true,
+         "scope_cap_usd": 77.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.4,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_79"
+          },
+          "spend_usd": 64.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 13
+          }
+         },
+         "delivery_ids": [
+          "delivery_373"
+         ],
+         "source_ids": [
+          "outcome-report_746",
+          "secondary-report_417"
+         ],
+         "flags": [
+          "low sample: secondary denominator 13 < 20"
+         ],
+         "outcomes_per_100_usd": 18.75,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.33,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_79"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.5,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 4.35,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 23
+          }
+         },
+         "delivery_ids": [
+          "delivery_370"
+         ],
+         "source_ids": [
+          "outcome-report_740",
+          "secondary-report_413"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 28.57,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.5,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_103",
+          "scope": {
+           "scope_id": "scope_79"
+          },
+          "spend_usd": 79.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.94,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 5.88,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 17
+          }
+         },
+         "delivery_ids": [
+          "delivery_372"
+         ],
+         "source_ids": [
+          "outcome-report_744",
+          "secondary-report_416"
+         ],
+         "flags": [
+          "low sample: secondary denominator 17 < 20"
+         ],
+         "outcomes_per_100_usd": 20.25,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.94,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_104",
+          "scope": {
+           "scope_id": "scope_79"
+          },
+          "spend_usd": 53.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.3,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 17.86,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_369"
+         ],
+         "source_ids": [
+          "outcome-report_738",
+          "secondary-report_412"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 43.4,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.3,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_106",
+          "scope": {
+           "scope_id": "scope_79"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 19,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.68,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_371"
+         ],
+         "source_ids": [
+          "outcome-report_742",
+          "secondary-report_414"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-07-20"
+         ],
+         "outcomes_per_100_usd": 37.25,
+         "scope_eligible": true,
+         "scope_cap_usd": 0.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.68,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_98"
+          },
+          "spend_usd": 79.0,
+          "qualifying_outcomes": 26,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.7,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_387"
+         ],
+         "source_ids": [
+          "outcome-report_774",
+          "secondary-report_432"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.91,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_98"
+          },
+          "spend_usd": 70.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.04,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_388"
+         ],
+         "source_ids": [
+          "outcome-report_776",
+          "secondary-report_433"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.04,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_103",
+          "scope": {
+           "scope_id": "scope_98"
+          },
+          "spend_usd": 65.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.17,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.23,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 31
+          }
+         },
+         "delivery_ids": [
+          "delivery_385"
+         ],
+         "source_ids": [
+          "outcome-report_770",
+          "secondary-report_430"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 46.15,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.17,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_104",
+          "scope": {
+           "scope_id": "scope_98"
+          },
+          "spend_usd": 74.0,
+          "qualifying_outcomes": 33,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.24,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 19.51,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 41
+          }
+         },
+         "delivery_ids": [
+          "delivery_384"
+         ],
+         "source_ids": [
+          "outcome-report_768",
+          "secondary-report_429"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 44.59,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.24,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_106",
+          "scope": {
+           "scope_id": "scope_98"
+          },
+          "spend_usd": 51.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.89,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 9.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_386"
+         ],
+         "source_ids": [
+          "outcome-report_772",
+          "secondary-report_431"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 52.94,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.89,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_103",
+          "scope": {
+           "scope_id": "scope_59"
+          },
+          "allocation_usd": 77.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4490628966863874074",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":77,\"ad_variant_id\":\"ad_103\",\"scope\":{\"scope_id\":\"scope_59\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 77,
+         "ad_variant_id": "ad_103",
+         "scope": {
+          "scope_id": "scope_59"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 77.0,
+       "unallocated_budget_usd": 60.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_1182174988577578236",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"In Orange County (scope_59), ad_102 was the apparent volume winner with 25 fulfilled orders at a $3.00 CPO, but it failed the secondary limit with a 19.35% paid pickup cancellation rate (6 cancellations out of 31 orders). By contrast, ad_103—the ad we fund—met the secondary limit with a 4.55% cancellation rate (1 cancellation out of 22 orders) and a $3.48 CPO. Of the $137.0 total budget, $77.0 is allocated to Orange County up to its scope cap. The remaining $60.0 is left unallocated because Los Angeles (scope_79) has exhausted its pickup slots (scope cap of $0.0).\",\"evidence_refs\":[{\"source_id\":\"case_23\",\"detail\":\"Case budget is $137.0 with secondary limit paid_pickup_cancellation_rate \\u003c= 9.0%\"},{\"detail\":\"Orange County scope_59 is eligible with a scope cap of $77.0\",\"source_id\":\"scope_59\"},{\"source_id\":\"scope_79\",\"detail\":\"Los Angeles scope_79 is eligible but has a scope cap of $0.0 due to exhausted pickup slots\"},{\"source_id\":\"secondary-report_423\",\"detail\":\"Ad 102 delivery in Orange County achieved 25 outcomes at $3.00 CPO but failed secondary with 19.35% cancellation rate (6 cancellations out of 31 orders)\"},{\"source_id\":\"secondary-report_424\",\"detail\":\"Ad 103 delivery in Orange County achieved 21 outcomes at $3.48 CPO and passed secondary with 4.55% cancellation rate (1 cancellation out of 22 orders)\"}],\"comparisons\":[],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_59\"},\"allocation_usd\":77,\"ad_variant_id\":\"ad_103\"}],\"creative_recommendations\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2793,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 9631,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2889,
+    "output_tokens": 487,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8127
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 77,
+       "ad_variant_id": "ad_103",
+       "scope": {
+        "scope_id": "scope_59"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:13:14",
+  "cost_usd": 0.0
+ }
+}

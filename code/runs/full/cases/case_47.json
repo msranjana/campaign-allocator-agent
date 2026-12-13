@@ -1,0 +1,613 @@
+{
+ "row": {
+  "case_id": "case_47",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_162",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_162",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "spend_usd": 453.12,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "spend_usd": 453.12,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.44,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 11.24,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_162",
+    "element": "first sentence of the copy",
+    "proposed_change": "keep",
+    "reference": "Open the preview and check both publishing destinations.",
+    "reason": "Significantly lowers cost per outcome from $9.44 to $4.36 while meeting secondary failure rate limit.",
+    "source_id": "ad_162"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_47",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "ad copy opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend"
+    ],
+    "finding": "Arm A (ad_58) achieved $9.44 CPO with 11.24% failure rate; Arm B (ad_162) added the opening line 'Open the preview and check both publishing destinations.' and achieved $4.36 CPO with 10.75% failure rate. Both met the secondary failure rate limit (<= 12.0%).",
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_47",
+    "detail": "Budget is $135.0 and secondary failure rate limit is <= 12.0%."
+   },
+   {
+    "source_id": "scope_177",
+    "detail": "Scope is eligible with max spend $135.0."
+   },
+   {
+    "source_id": "ab-test_47",
+    "detail": "A/B test comparing ad_58 and ad_162."
+   },
+   {
+    "source_id": "outcome-report_1256",
+    "detail": "104 qualifying outcomes for ad_162 in scope_177."
+   },
+   {
+    "source_id": "secondary-report_692",
+    "detail": "10.75% failure rate for ad_162 in scope_177."
+   },
+   {
+    "source_id": "outcome-report_1254",
+    "detail": "48 qualifying outcomes for ad_58 in scope_177."
+   },
+   {
+    "source_id": "secondary-report_691",
+    "detail": "11.24% failure rate for ad_58 in scope_177."
+   }
+  ],
+  "rationale": "We can claim that adding the opening line 'Open the preview and check both publishing destinations.' to the ad copy significantly improved cost per first confirmed cross-post from $9.44 (control ad_58) to $4.36 (treatment ad_162), more than doubling qualifying outcomes while keeping the failure rate within the 12.0% limit (10.75%). This creative edit can be repeated in eligible US Eastern scopes such as scope_177, where the full $135.0 budget is allocated to ad_162. Ineligible scopes like scope_178 cannot receive funding. No budget is left unallocated."
+ },
+ "trace": {
+  "case_id": "case_47",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:46:00",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9438316103684218068",
+       "name": "get_brief",
+       "arguments": "{}"
+      },
+      {
+       "id": "call_9438316103684216381",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_47",
+        "campaign_id": "campaign_13",
+        "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+        "as_of": "2026-04-10",
+        "decision_deadline": "2026-04-13",
+        "budget_usd": 135.0,
+        "objective": "cost_per_outcome",
+        "success_event": "first_confirmed_two_channel_cross_post",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "two_channel_publication_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_177",
+         "country": "US",
+         "region": "US Eastern",
+         "audience": "Small marketing teams writing their first cross-post",
+         "platform": "Fanout",
+         "channel": "workspace_home_prompt",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18-24",
+         "eligible": 1,
+         "max_spend_usd": 135.0
+        },
+        {
+         "scope_id": "scope_178",
+         "country": "US",
+         "region": "US Pacific",
+         "audience": "Small marketing teams writing their first cross-post",
+         "platform": "Fanout",
+         "channel": "workspace_home_prompt",
+         "device": "desktop",
+         "os": "web",
+         "language": "en-US",
+         "age_band": "18-24",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_162",
+         "brand": "Fanout",
+         "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_163",
+         "brand": "Fanout",
+         "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+         "cta": "Learn More",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_58",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the calendar",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_59",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_60",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_61",
+         "brand": "Fanout",
+         "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        },
+        {
+         "ad_id": "ad_62",
+         "brand": "Fanout",
+         "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+         "cta": "Schedule a test post",
+         "media_path": ""
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     },
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "two_channel_publication_failure_rate <= 12.0%",
+       "budget_usd": 135.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_162",
+          "scope": {
+           "scope_id": "scope_177"
+          },
+          "spend_usd": 453.12,
+          "qualifying_outcomes": 104,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 10.75,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 40,
+           "denominator": 372
+          }
+         },
+         "delivery_ids": [
+          "delivery_600"
+         ],
+         "source_ids": [
+          "outcome-report_1256",
+          "secondary-report_692"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 22.95,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.36,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_58",
+          "scope": {
+           "scope_id": "scope_177"
+          },
+          "spend_usd": 453.12,
+          "qualifying_outcomes": 48,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 9.44,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 11.24,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 40,
+           "denominator": 356
+          }
+         },
+         "delivery_ids": [
+          "delivery_599"
+         ],
+         "source_ids": [
+          "outcome-report_1254",
+          "secondary-report_691"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 10.59,
+         "scope_eligible": true,
+         "scope_cap_usd": 135.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 9.44,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_61",
+          "scope": {
+           "scope_id": "scope_178"
+          },
+          "spend_usd": 385.16,
+          "qualifying_outcomes": 124,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.11,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "two_channel_publication_failure_rate",
+           "value": 11.11,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 44,
+           "denominator": 396
+          }
+         },
+         "delivery_ids": [
+          "delivery_601"
+         ],
+         "source_ids": [
+          "outcome-report_1258",
+          "secondary-report_693"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 32.19,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.11,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_162",
+          "scope": {
+           "scope_id": "scope_177"
+          },
+          "allocation_usd": 135.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [
+        {
+         "comparison_id": "ab-test_47",
+         "reported_on": "2025-10-20",
+         "visible_at_as_of": true,
+         "arms": [
+          {
+           "arm_id": "arm_01",
+           "delivery_ids": [
+            "delivery_599"
+           ],
+           "ad_id": "ad_58",
+           "scope_id": "scope_177",
+           "assignment_method": "Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+           "changed_element": "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy.",
+           "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-10-11.",
+           "result": {
+            "ad_variant_id": "ad_58",
+            "scope": {
+             "scope_id": "scope_177"
+            },
+            "spend_usd": 453.12,
+            "qualifying_outcomes": 48,
+            "primary": {
+             "name": "cost_per_outcome",
+             "value": 9.44,
+             "unit": "USD",
+             "status": "confirmed"
+            },
+            "secondary": {
+             "name": "two_channel_publication_failure_rate",
+             "value": 11.24,
+             "unit": "percent",
+             "status": "confirmed",
+             "operator": "<=",
+             "limit": 12.0,
+             "meets_limit": true,
+             "numerator": 40,
+             "denominator": 356
+            }
+           },
+           "source_ids": [
+            "outcome-report_1254",
+            "secondary-report_691"
+           ]
+          },
+          {
+           "arm_id": "arm_02",
+           "delivery_ids": [
+            "delivery_600"
+           ],
+           "ad_id": "ad_162",
+           "scope_id": "scope_177",
+           "assignment_method": "Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+           "changed_element": "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy.",
+           "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-10-11.",
+           "result": {
+            "ad_variant_id": "ad_162",
+            "scope": {
+             "scope_id": "scope_177"
+            },
+            "spend_usd": 453.12,
+            "qualifying_outcomes": 104,
+            "primary": {
+             "name": "cost_per_outcome",
+             "value": 4.36,
+             "unit": "USD",
+             "status": "confirmed"
+            },
+            "secondary": {
+             "name": "two_channel_publication_failure_rate",
+             "value": 10.75,
+             "unit": "percent",
+             "status": "confirmed",
+             "operator": "<=",
+             "limit": 12.0,
+             "meets_limit": true,
+             "numerator": 40,
+             "denominator": 372
+            }
+           },
+           "source_ids": [
+            "outcome-report_1256",
+            "secondary-report_692"
+           ]
+          }
+         ],
+         "note": null
+        }
+       ],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7019625796125072201",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_162",
+         "scope": {
+          "scope_id": "scope_177"
+         },
+         "allocation_usd": 135
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 135.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_13028181270799937072",
+       "name": "submit_plan",
+       "arguments": "{\"creative_recommendations\":[{\"proposed_change\":\"keep\",\"ad_variant_id\":\"ad_162\",\"reason\":\"Significantly lowers cost per outcome from $9.44 to $4.36 while meeting secondary failure rate limit.\",\"element\":\"first sentence of the copy\",\"reference\":\"Open the preview and check both publishing destinations.\",\"source_id\":\"ad_162\"}],\"evidence_refs\":[{\"detail\":\"Budget is $135.0 and secondary failure rate limit is \\u003c= 12.0%.\",\"source_id\":\"case_47\"},{\"detail\":\"Scope is eligible with max spend $135.0.\",\"source_id\":\"scope_177\"},{\"source_id\":\"ab-test_47\",\"detail\":\"A/B test comparing ad_58 and ad_162.\"},{\"detail\":\"104 qualifying outcomes for ad_162 in scope_177.\",\"source_id\":\"outcome-report_1256\"},{\"detail\":\"10.75% failure rate for ad_162 in scope_177.\",\"source_id\":\"secondary-report_692\"},{\"detail\":\"48 qualifying outcomes for ad_58 in scope_177.\",\"source_id\":\"outcome-report_1254\"},{\"source_id\":\"secondary-report_691\",\"detail\":\"11.24% failure rate for ad_58 in scope_177.\"}],\"allocations\":[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}],\"comparisons\":[{\"held_fixed\":[\"audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend\"],\"comparison_id\":\"ab-test_47\",\"fits_deadline\":true,\"varied\":[\"ad copy opening line\"],\"finding\":\"Arm A (ad_58) achieved $9.44 CPO with 11.24% failure rate; Arm B (ad_162) added the opening line 'Open the preview and check both publishing destinations.' and achieved $4.36 CPO with 10.75% failure rate. Both met the secondary failure rate limit (\\u003c= 12.0%).\",\"fits_budget\":true,\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"}],\"rationale\":\"We can claim that adding the opening line 'Open the preview and check both publishing destinations.' to the ad copy significantly improved cost per first confirmed cross-post from $9.44 (control ad_58) to $4.36 (treatment ad_162), more than doubling qualifying outcomes while keeping the failure rate within the 12.0% limit (10.75%). This creative edit can be repeated in eligible US Eastern scopes such as scope_177, where the full $135.0 budget is allocated to ad_162. Ineligible scopes like scope_178 cannot receive funding. No budget is left unallocated.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2995,
+    "output_tokens": 20,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3418,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2266
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4136,
+    "output_tokens": 738,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2266
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_162",
+       "scope": {
+        "scope_id": "scope_177"
+       },
+       "allocation_usd": 135
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:46:15",
+  "cost_usd": 0.0
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "row": {
+  "case_id": "case_63",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "allocation_usd": 131
+   }
+  ],
+  "unallocated_budget_usd": 14,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 48,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 64,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_63",
+    "detail": "Case request and budget limit for case_63"
+   },
+   {
+    "source_id": "scope_345",
+    "detail": "Eligible scope scope_345 in Dallas–Fort Worth"
+   },
+   {
+    "source_id": "ad-limit_707",
+    "detail": "Signed block quote of $131.0 for ad_28"
+   },
+   {
+    "source_id": "ad-limit_709",
+    "detail": "Signed block quote of $62.0 for ad_29"
+   },
+   {
+    "source_id": "outcome-report_1682",
+    "detail": "Historical outcomes (48) and spend ($414.16) for delivery_837 of ad_28"
+   },
+   {
+    "source_id": "secondary-report_906",
+    "detail": "Historical secondary rate (7.69%) for ad_28 delivery_837"
+   },
+   {
+    "source_id": "outcome-report_1681",
+    "detail": "Historical outcomes (64) and spend ($414.16) for delivery_838 of ad_29"
+   },
+   {
+    "source_id": "secondary-report_907",
+    "detail": "Historical secondary rate (7.46%) for ad_29 delivery_838"
+   }
+  ],
+  "rationale": "Booking the activation block for ad_28 in Dallas–Fort Worth produces 15 completed four-line households ($131.0 quoted budget divided by $414.16 historical spend multiplied by 48 historical outcomes, rounded down), compared to 9 households for ad_29 ($62.0 / $414.16 * 64, rounded down). Both ads meet the secondary transfer-failure rate ceiling of <= 10.0% (7.69% and 7.46% respectively). Because only one complete block can be booked and ad_28 yields more completed households while fitting within the $145.0 budget ($131.0 allocated), ad_28 is funded at its full signed block amount of $131.0, leaving $14.0 unallocated."
+ },
+ "trace": {
+  "case_id": "case_63",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:55:20",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9200992111705777452",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_63",
+        "campaign_id": "campaign_06",
+        "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+        "as_of": "2026-03-13",
+        "decision_deadline": "2026-03-17",
+        "budget_usd": 145.0,
+        "objective": "max_confirmed_outcomes",
+        "success_event": "four_distinct_lines_active_and_ports_complete",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "number_transfer_failure_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 10.0
+       },
+       "brief_markdown": "# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_345",
+         "country": "US",
+         "region": "Dallas–Fort Worth",
+         "audience": "Shoppers checking whether all four phones can switch together",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "35-54",
+         "eligible": 1,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_346",
+         "country": "MX",
+         "region": "Monterrey",
+         "audience": "Shoppers checking whether all four phones can switch together",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "35-54",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_151",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_152",
+         "brand": "AT&T",
+         "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_196",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_197",
+         "brand": "AT&T",
+         "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_28",
+         "brand": "AT&T",
+         "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        },
+        {
+         "ad_id": "ad_29",
+         "brand": "AT&T",
+         "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_30",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Learn More",
+         "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4"
+        },
+        {
+         "ad_id": "ad_31",
+         "brand": "AT&T",
+         "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+         "cta": "Shop Now",
+         "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6604921121011457412",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "max_confirmed_outcomes",
+       "secondary_rule": "number_transfer_failure_rate <= 10.0%",
+       "budget_usd": 145.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_345"
+          },
+          "spend_usd": 414.16,
+          "qualifying_outcomes": 48,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 48,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 7.69,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 36,
+           "denominator": 468
+          }
+         },
+         "delivery_ids": [
+          "delivery_837"
+         ],
+         "source_ids": [
+          "outcome-report_1682",
+          "secondary-report_906"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.1159,
+         "cost_per_outcome_usd": 8.63,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": 131.0,
+         "ad_limit_id": "ad-limit_707",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_708",
+           "scope_id": "scope_345",
+           "ad_id": "ad_28",
+           "max_spend_usd": 137.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-10",
+           "reported_on": "2026-03-10",
+           "reason": "Earlier provisional booking quote. The signed quote supersedes it.",
+           "in_effect_at_as_of": true
+          },
+          {
+           "limit_id": "ad-limit_707",
+           "scope_id": "scope_345",
+           "ad_id": "ad_28",
+           "max_spend_usd": 131.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-12",
+           "reported_on": "2026-03-12",
+           "reason": "Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 8.63,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_345"
+          },
+          "spend_usd": 414.16,
+          "qualifying_outcomes": 64,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 64,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 7.46,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 20,
+           "denominator": 268
+          }
+         },
+         "delivery_ids": [
+          "delivery_838"
+         ],
+         "source_ids": [
+          "outcome-report_1681",
+          "secondary-report_907"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.1545,
+         "cost_per_outcome_usd": 6.47,
+         "scope_eligible": true,
+         "scope_cap_usd": null,
+         "ad_limit_usd": 62.0,
+         "ad_limit_id": "ad-limit_709",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_709",
+           "scope_id": "scope_345",
+           "ad_id": "ad_29",
+           "max_spend_usd": 62.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-03-12",
+           "reported_on": "2026-03-12",
+           "reason": "Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 6.47,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_346"
+          },
+          "spend_usd": 414.16,
+          "qualifying_outcomes": 108,
+          "primary": {
+           "name": "max_confirmed_outcomes",
+           "value": 108,
+           "unit": "count",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "number_transfer_failure_rate",
+           "value": 7.26,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 10.0,
+           "meets_limit": true,
+           "numerator": 27,
+           "denominator": 372
+          }
+         },
+         "delivery_ids": [
+          "delivery_839"
+         ],
+         "source_ids": [
+          "outcome-report_1684",
+          "secondary-report_908"
+         ],
+         "flags": [],
+         "outcomes_per_usd": 0.2608,
+         "cost_per_outcome_usd": 3.83,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.83,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_29",
+          "scope": {
+           "scope_id": "scope_345"
+          },
+          "allocation_usd": 62.0,
+          "why": "rank by max_confirmed_outcomes; bound by ad limit"
+         },
+         {
+          "ad_variant_id": "ad_28",
+          "scope": {
+           "scope_id": "scope_345"
+          },
+          "allocation_usd": 83.0,
+          "why": "rank by max_confirmed_outcomes; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9630218270023950220",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131,\"ad_variant_id\":\"ad_28\"}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_345"
+         },
+         "allocation_usd": 131,
+         "ad_variant_id": "ad_28"
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 131.0,
+       "unallocated_budget_usd": 14.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12880453958974655141",
+       "name": "submit_plan",
+       "arguments": "{\"rationale\":\"Booking the activation block for ad_28 in Dallas–Fort Worth produces 15 completed four-line households ($131.0 quoted budget divided by $414.16 historical spend multiplied by 48 historical outcomes, rounded down), compared to 9 households for ad_29 ($62.0 / $414.16 * 64, rounded down). Both ads meet the secondary transfer-failure rate ceiling of \\u003c= 10.0% (7.69% and 7.46% respectively). Because only one complete block can be booked and ad_28 yields more completed households while fitting within the $145.0 budget ($131.0 allocated), ad_28 is funded at its full signed block amount of $131.0, leaving $14.0 unallocated.\",\"evidence_refs\":[{\"detail\":\"Case request and budget limit for case_63\",\"source_id\":\"case_63\"},{\"detail\":\"Eligible scope scope_345 in Dallas–Fort Worth\",\"source_id\":\"scope_345\"},{\"detail\":\"Signed block quote of $131.0 for ad_28\",\"source_id\":\"ad-limit_707\"},{\"detail\":\"Signed block quote of $62.0 for ad_29\",\"source_id\":\"ad-limit_709\"},{\"detail\":\"Historical outcomes (48) and spend ($414.16) for delivery_837 of ad_28\",\"source_id\":\"outcome-report_1682\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"Historical secondary rate (7.69%) for ad_28 delivery_837\"},{\"source_id\":\"outcome-report_1681\",\"detail\":\"Historical outcomes (64) and spend ($414.16) for delivery_838 of ad_29\"},{\"detail\":\"Historical secondary rate (7.46%) for ad_29 delivery_838\",\"source_id\":\"secondary-report_907\"}],\"creative_recommendations\":[],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131,\"ad_variant_id\":\"ad_28\"}],\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3076,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4566,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3154,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2837
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2025,
+    "output_tokens": 546,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5111
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_345"
+       },
+       "allocation_usd": 131,
+       "ad_variant_id": "ad_28"
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:55:35",
+  "cost_usd": 0.0
+ }
+}

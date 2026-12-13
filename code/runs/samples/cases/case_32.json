@@ -1,0 +1,761 @@
+{
+ "row": {
+  "case_id": "case_32",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "allocation_usd": 40
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "spend_usd": 36.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 3.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_123"
+    },
+    "spend_usd": 36.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 2.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_102",
+    "element": "product image framing",
+    "proposed_change": "Create a two-cup variant featuring the exact same Da Hong Pao oolong flavor as ad_102 to isolate the designer's single-cup framing claim.",
+    "reference": "ad_102 single polaroid vs ad_101 two-cup polaroids",
+    "reason": "The finished test confounded cup count with flavor (Da Hong Pao vs Matcha).",
+    "source_id": "ad_102"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_32",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "product image (single-cup vs two-cup composition and featured flavor)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "caption",
+     "total arm spend"
+    ],
+    "finding": "Arm A (ad_102) spent $36.0 and generated 18 fulfilled pickups at a cost per outcome of $2.00 with 2.0% cancellation. Arm B (ad_101) spent $36.0 and generated 12 fulfilled pickups at $3.00 CPO with 3.0% cancellation. Arm A achieved 6 more fulfilled pickups at equal spend, both meeting the <= 8.0% cancellation limit.",
+    "fits_budget": true,
+    "fits_deadline": true
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "single_cup",
+     "two_cup"
+    ],
+    "varied": [
+     "cup composition framing (single cup vs two cups)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "caption",
+     "flavor (Da Hong Pao oolong)",
+     "spend per arm ($36)"
+    ],
+    "decision_rule": "Switch rollout to two-cup framing if its cost per fulfilled outcome is lower than single-cup framing while meeting the secondary cancellation limit <= 8.0%.",
+    "estimated_cost_usd": 72.0,
+    "available_for_test_usd": 200.0,
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_32",
+    "detail": "case_32 request, budget $40.0 and secondary cancellation rate limit <= 8.0%"
+   },
+   {
+    "source_id": "scope_123",
+    "detail": "scope_123 eligibility and max spend cap USD 40.0"
+   },
+   {
+    "source_id": "delivery_517",
+    "detail": "delivery_517 delivery record for ad_102 in scope_123"
+   },
+   {
+    "source_id": "delivery_518",
+    "detail": "delivery_518 delivery record for ad_101 in scope_123"
+   },
+   {
+    "source_id": "outcome-report_1034",
+    "detail": "outcome-report_1034 qualifying outcomes (18) for ad_102"
+   },
+   {
+    "source_id": "outcome-report_1036",
+    "detail": "outcome-report_1036 qualifying outcomes (12) for ad_101"
+   },
+   {
+    "source_id": "secondary-report_578",
+    "detail": "secondary-report_578 cancellation rate (2.0%) for ad_102"
+   },
+   {
+    "source_id": "secondary-report_579",
+    "detail": "secondary-report_579 cancellation rate (3.0%) for ad_101"
+   },
+   {
+    "source_id": "ab-test_32",
+    "detail": "ab-test_32 finished test comparing ad_102 and ad_101 in Los Angeles"
+   },
+   {
+    "source_id": "ad_101",
+    "detail": "ad_101 copy and creative source"
+   },
+   {
+    "source_id": "ad_102",
+    "detail": "ad_102 copy and creative source"
+   }
+  ],
+  "rationale": "In the finished Los Angeles test (ab-test_32), single-cup framing ad_102 generated 18 fulfilled pickups at a $2.00 cost per outcome versus 12 fulfilled pickups for ad_101 at $3.00, yielding 6 more fulfilled pickups at equal spend ($36.0 each) while satisfying the <= 8.0% cancellation limit. We allocate the entire $40.0 budget to ad_102 in scope_123, leaving $0 unallocated. Because the finished test confounded cup count with flavor (Da Hong Pao vs Matcha), we propose a follow-up A/B test holding the Da Hong Pao flavor constant while varying only the cup framing to rigorously isolate the designer's claim."
+ },
+ "trace": {
+  "case_id": "case_32",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:37:17",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6861528079958997311",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_32",
+        "campaign_id": "campaign_22",
+        "question": "CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.",
+        "as_of": "2026-07-12",
+        "decision_deadline": "2026-07-14",
+        "budget_usd": 40.0,
+        "objective": "cost_per_outcome",
+        "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "paid_pickup_cancellation_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# CHAGEE · Sell the new tiramisu teas\n\n- **Campaign ID** `campaign_22`\n\n## What the campaign is about\n\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\n\n## Success criteria\n\n- **Primary metric** Cost per fulfilled featured-drink order.\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\n\n## Budget\n\n- **Total budget** USD 480.\n- **Testing allowance** Up to USD 240 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_123",
+         "country": "US",
+         "region": "Los Angeles",
+         "audience": "adults in participating shops’ pickup areas",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 40.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_101",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+        },
+        {
+         "ad_id": "ad_102",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_103",
+         "brand": "CHAGEE",
+         "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_104",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+        },
+        {
+         "ad_id": "ad_106",
+         "brand": "CHAGEE",
+         "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+        },
+        {
+         "ad_id": "ad_175",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": null,
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        },
+        {
+         "ad_id": "ad_176",
+         "brand": "CHAGEE",
+         "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+         "cta": "Learn More",
+         "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_105",
+         "brand": "Gong cha Vietnam",
+         "ad_copy": "🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+         "cta": null,
+         "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_14744881702254765666",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "paid_pickup_cancellation_rate <= 8.0%",
+       "budget_usd": 40.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_101",
+          "scope": {
+           "scope_id": "scope_123"
+          },
+          "spend_usd": 36.0,
+          "qualifying_outcomes": 12,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 3.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 3,
+           "denominator": 100
+          }
+         },
+         "delivery_ids": [
+          "delivery_518"
+         ],
+         "source_ids": [
+          "outcome-report_1036",
+          "secondary-report_579"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 40.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.0,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_123"
+          },
+          "spend_usd": 36.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "paid_pickup_cancellation_rate",
+           "value": 2.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 2,
+           "denominator": 100
+          }
+         },
+         "delivery_ids": [
+          "delivery_517"
+         ],
+         "source_ids": [
+          "outcome-report_1034",
+          "secondary-report_578"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 50.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 40.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.0,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_102",
+          "scope": {
+           "scope_id": "scope_123"
+          },
+          "allocation_usd": 40.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [
+        {
+         "comparison_id": "ab-test_32",
+         "reported_on": "2026-07-12",
+         "visible_at_as_of": true,
+         "arms": [
+          {
+           "arm_id": "arm_01",
+           "delivery_ids": [
+            "delivery_517"
+           ],
+           "ad_id": "ad_102",
+           "scope_id": "scope_123",
+           "assignment_method": "Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.",
+           "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. The product image changed in both cup composition and featured flavor.",
+           "held_fixed": "Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.",
+           "result": {
+            "ad_variant_id": "ad_102",
+            "scope": {
+             "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+             "name": "cost_per_outcome",
+             "value": 2.0,
+             "unit": "USD",
+             "status": "confirmed"
+            },
+            "secondary": {
+             "name": "paid_pickup_cancellation_rate",
+             "value": 2.0,
+             "unit": "percent",
+             "status": "confirmed",
+             "operator": "<=",
+             "limit": 8.0,
+             "meets_limit": true,
+             "numerator": 2,
+             "denominator": 100
+            }
+           },
+           "source_ids": [
+            "outcome-report_1034",
+            "secondary-report_578"
+           ]
+          },
+          {
+           "arm_id": "arm_02",
+           "delivery_ids": [
+            "delivery_518"
+           ],
+           "ad_id": "ad_101",
+           "scope_id": "scope_123",
+           "assignment_method": "Arm B received a randomized share of “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.",
+           "changed_element": "This is the CHAGEE treatment in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. The product image changed in both cup composition and featured flavor.",
+           "held_fixed": "Both arms shared audience, placement, caption, and total arm spend. The CHAGEE treatment ran on Facebook feed in Los Angeles on 2026-07-02.",
+           "result": {
+            "ad_variant_id": "ad_101",
+            "scope": {
+             "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+             "name": "cost_per_outcome",
+             "value": 3.0,
+             "unit": "USD",
+             "status": "confirmed"
+            },
+            "secondary": {
+             "name": "paid_pickup_cancellation_rate",
+             "value": 3.0,
+             "unit": "percent",
+             "status": "confirmed",
+             "operator": "<=",
+             "limit": 8.0,
+             "meets_limit": true,
+             "numerator": 3,
+             "denominator": 100
+            }
+           },
+           "source_ids": [
+            "outcome-report_1036",
+            "secondary-report_579"
+           ]
+          }
+         ],
+         "note": null
+        }
+       ],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_430976784070777418",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_101\"}"
+      },
+      {
+       "id": "call_430976784070776007",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_102\"}"
+      },
+      {
+       "id": "call_430976784070778692",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_175\"}"
+      },
+      {
+       "id": "call_430976784070777281",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_176\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_101"
+      },
+      "output": {
+       "ad_id": "ad_101",
+       "brand": "CHAGEE",
+       "ad_source": "campaign",
+       "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+       "cta": null,
+       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+       "vision": {
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "description": "Based on the provided image, here is the report:\n\n1. **Opening Scene:** A promotional graphic presented like a Polaroid photo against a light grey, textured background with the CHAGEE logo at the top.\n2. **Product Appearance:** The product is visible immediately as the image loads (0:00).\n3. **On-Screen Text Verbatim:**\n   * \"CHAGEE\"\n   * \"① tea'ramisu Matcha Latte (earthy, creamy, smooth)\"\n   * \"tiramisu base\"\n   * \"Matcha tea base\"\n   * \"silky cap\"\n   * \"② tea'ramisu Matcha Latte with Cap (layered, creamy, indulgent)\"\n4. **People, Objects, Background, Framing:** \n   * Two plastic cups labeled \"CHAGEE\" are displayed side-by-side against a dark brown background inside a white photo frame border. \n   * Cup 1 shows a layered drink with a matcha top and matcha tea base at the bottom. \n   * Cup 2 shows an inverted color layer with a tiramisu base at the top and a silky cap, over a matcha tea base below.\n5. **Call to Action, Price, Incentive, Place:** None shown in the image.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_102"
+      },
+      "output": {
+       "ad_id": "ad_102",
+       "brand": "CHAGEE",
+       "ad_source": "campaign",
+       "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+       "cta": null,
+       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+       "vision": {
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "description": "**(1) Opening Scene:** The ad displays a polaroid-style graphic of a CHAGEE beverage against a light textured background.\n\n**(2) Product/Demo/Offer Timestamp:** The product is visible immediately from the start (0:00).\n\n**(3) On-Screen Text (Verbatim):**\n*   \"CHAGEE\" (top center)\n*   \"layered, creamy, indulgent\" (upper left)\n*   \"silky cap & cocoa dusting\" (upper right)\n*   \"CHAGEE\" (on the cup, center)\n*   \"Da Hong Pao tea\" (lower right, on small polaroid)\n*   \"tiramisu Base\" (bottom center of main polaroid)\n*   \"tearamisu Da Hong Pao Milk tea with Cap\" (bottom center, cursive)\n\n*(Note: There is no video timestamp, as this is a static image.)*\n\n**(4) People, Objects, Background, Framing:** \n*   **Objects:** One large polaroid showing a CHAGEE milk tea cup with a brown cap, and one smaller polaroid showing a close-up of Da Hong Pao tea texture.\n*   **Background:** Off-white textured paper with handwritten-style annotations and arrows pointing to the drink's features.\n*   **Framing:** Centered graphic layout.\n\n**(5) Call to Action, Price, Incentive, Place or Market Name:** \n*   Brand name: CHAGEE. No prices, incentives, or specific locations are displayed on the image.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_175"
+      },
+      "output": {
+       "ad_id": "ad_175",
+       "brand": "CHAGEE",
+       "ad_source": "campaign",
+       "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+       "cta": null,
+       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+       "vision": {
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "description": "**(1) Opening Scene:** The ad displays a polaroid-style graphic of a CHAGEE beverage against a light textured background.\n\n**(2) Product/Demo/Offer Timestamp:** The product is visible immediately from the start (0:00).\n\n**(3) On-Screen Text (Verbatim):**\n*   \"CHAGEE\" (top center)\n*   \"layered, creamy, indulgent\" (upper left)\n*   \"silky cap & cocoa dusting\" (upper right)\n*   \"CHAGEE\" (on the cup, center)\n*   \"Da Hong Pao tea\" (lower right, on small polaroid)\n*   \"tiramisu Base\" (bottom center of main polaroid)\n*   \"tearamisu Da Hong Pao Milk tea with Cap\" (bottom center, cursive)\n\n*(Note: There is no video timestamp, as this is a static image.)*\n\n**(4) People, Objects, Background, Framing:** \n*   **Objects:** One large polaroid showing a CHAGEE milk tea cup with a brown cap, and one smaller polaroid showing a close-up of Da Hong Pao tea texture.\n*   **Background:** Off-white textured paper with handwritten-style annotations and arrows pointing to the drink's features.\n*   **Framing:** Centered graphic layout.\n\n**(5) Call to Action, Price, Incentive, Place or Market Name:** \n*   Brand name: CHAGEE. No prices, incentives, or specific locations are displayed on the image.",
+        "cached": true
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_176"
+      },
+      "output": {
+       "ad_id": "ad_176",
+       "brand": "CHAGEE",
+       "ad_source": "campaign",
+       "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+       "cta": "Learn More",
+       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+       "vision": {
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "description": "**(1) Opening Scene:** The ad displays a polaroid-style graphic of a CHAGEE beverage against a light textured background.\n\n**(2) Product/Demo/Offer Timestamp:** The product is visible immediately from the start (0:00).\n\n**(3) On-Screen Text (Verbatim):**\n*   \"CHAGEE\" (top center)\n*   \"layered, creamy, indulgent\" (upper left)\n*   \"silky cap & cocoa dusting\" (upper right)\n*   \"CHAGEE\" (on the cup, center)\n*   \"Da Hong Pao tea\" (lower right, on small polaroid)\n*   \"tiramisu Base\" (bottom center of main polaroid)\n*   \"tearamisu Da Hong Pao Milk tea with Cap\" (bottom center, cursive)\n\n*(Note: There is no video timestamp, as this is a static image.)*\n\n**(4) People, Objects, Background, Framing:** \n*   **Objects:** One large polaroid showing a CHAGEE milk tea cup with a brown cap, and one smaller polaroid showing a close-up of Da Hong Pao tea texture.\n*   **Background:** Off-white textured paper with handwritten-style annotations and arrows pointing to the drink's features.\n*   **Framing:** Centered graphic layout.\n\n**(5) Call to Action, Price, Incentive, Place or Market Name:** \n*   Brand name: CHAGEE. No prices, incentives, or specific locations are displayed on the image.",
+        "cached": true
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16092043401806435620",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":40,\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_123\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "allocation_usd": 40,
+         "ad_variant_id": "ad_102",
+         "scope": {
+          "scope_id": "scope_123"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 40.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11124742833040637445",
+       "name": "submit_plan",
+       "arguments": "{\"creative_recommendations\":[{\"reference\":\"ad_102 single polaroid vs ad_101 two-cup polaroids\",\"source_id\":\"ad_102\",\"proposed_change\":\"Create a two-cup variant featuring the exact same Da Hong Pao oolong flavor as ad_102 to isolate the designer's single-cup framing claim.\",\"ad_variant_id\":\"ad_102\",\"reason\":\"The finished test confounded cup count with flavor (Da Hong Pao vs Matcha).\",\"element\":\"product image framing\"}],\"rationale\":\"In the finished Los Angeles test (ab-test_32), single-cup framing ad_102 generated 18 fulfilled pickups at a $2.00 cost per outcome versus 12 fulfilled pickups for ad_101 at $3.00, yielding 6 more fulfilled pickups at equal spend ($36.0 each) while satisfying the \\u003c= 8.0% cancellation limit. We allocate the entire $40.0 budget to ad_102 in scope_123, leaving $0 unallocated. Because the finished test confounded cup count with flavor (Da Hong Pao vs Matcha), we propose a follow-up A/B test holding the Da Hong Pao flavor constant while varying only the cup framing to rigorously isolate the designer's claim.\",\"comparisons\":[{\"fits_deadline\":true,\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"product image (single-cup vs two-cup composition and featured flavor)\"],\"fits_budget\":true,\"held_fixed\":[\"audience\",\"placement\",\"caption\",\"total arm spend\"],\"finding\":\"Arm A (ad_102) spent $36.0 and generated 18 fulfilled pickups at a cost per outcome of $2.00 with 2.0% cancellation. Arm B (ad_101) spent $36.0 and generated 12 fulfilled pickups at $3.00 CPO with 3.0% cancellation. Arm A achieved 6 more fulfilled pickups at equal spend, both meeting the \\u003c= 8.0% cancellation limit.\",\"status\":\"analyzed\",\"comparison_id\":\"ab-test_32\"},{\"decision_rule\":\"Switch rollout to two-cup framing if its cost per fulfilled outcome is lower than single-cup framing while meeting the secondary cancellation limit \\u003c= 8.0%.\",\"fits_deadline\":true,\"fits_budget\":true,\"varied\":[\"cup composition framing (single cup vs two cups)\"],\"comparison_id\":null,\"estimated_cost_usd\":72,\"arms\":[\"single_cup\",\"two_cup\"],\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"caption\",\"flavor (Da Hong Pao oolong)\",\"spend per arm ($36)\"],\"available_for_test_usd\":200}],\"evidence_refs\":[{\"detail\":\"case_32 request, budget $40.0 and secondary cancellation rate limit \\u003c= 8.0%\",\"source_id\":\"case_32\"},{\"source_id\":\"scope_123\",\"detail\":\"scope_123 eligibility and max spend cap USD 40.0\"},{\"detail\":\"delivery_517 delivery record for ad_102 in scope_123\",\"source_id\":\"delivery_517\"},{\"source_id\":\"delivery_518\",\"detail\":\"delivery_518 delivery record for ad_101 in scope_123\"},{\"detail\":\"outcome-report_1034 qualifying outcomes (18) for ad_102\",\"source_id\":\"outcome-report_1034\"},{\"detail\":\"outcome-report_1036 qualifying outcomes (12) for ad_101\",\"source_id\":\"outcome-report_1036\"},{\"source_id\":\"secondary-report_578\",\"detail\":\"secondary-report_578 cancellation rate (2.0%) for ad_102\"},{\"detail\":\"secondary-report_579 cancellation rate (3.0%) for ad_101\",\"source_id\":\"secondary-report_579\"},{\"source_id\":\"ab-test_32\",\"detail\":\"ab-test_32 finished test comparing ad_102 and ad_101 in Los Angeles\"},{\"detail\":\"ad_101 copy and creative source\",\"source_id\":\"ad_101\"},{\"detail\":\"ad_102 copy and creative source\",\"source_id\":\"ad_102\"}],\"allocations\":[{\"scope\":{\"scope_id\":\"scope_123\"},\"ad_variant_id\":\"ad_102\",\"allocation_usd\":40}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2214,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 808
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4607,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4021,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2021
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4463,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4043
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3192,
+    "output_tokens": 1105,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6064
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_101"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_102"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_175"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_176"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "allocation_usd": 40,
+       "ad_variant_id": "ad_102",
+       "scope": {
+        "scope_id": "scope_123"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:37:27",
+  "cost_usd": 0.0
+ }
+}

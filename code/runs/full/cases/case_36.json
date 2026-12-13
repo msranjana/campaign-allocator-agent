@@ -1,0 +1,466 @@
+{
+ "row": {
+  "case_id": "case_36",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "spend_usd": 1340.64,
+    "qualifying_outcomes": 280,
+    "primary": {
+     "name": "net_value",
+     "value": 4819.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "spend_usd": 1340.64,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "name": "net_value",
+     "value": 4259.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_36",
+    "detail": "Case request, budget and limits"
+   },
+   {
+    "source_id": "scope_1379",
+    "detail": "Scope 1379 eligibility and cap USD 125.0"
+   },
+   {
+    "source_id": "outcome-report_4980",
+    "detail": "Ad 09 outcome report and net value per dollar 3.59"
+   },
+   {
+    "source_id": "secondary-report_2383",
+    "detail": "Ad 09 secondary report late gift fulfillment rate 3.61%"
+   },
+   {
+    "source_id": "outcome-report_4982",
+    "detail": "Ad 11 outcome report and net value per dollar 3.18"
+   },
+   {
+    "source_id": "secondary-report_2384",
+    "detail": "Ad 11 secondary report late gift fulfillment rate 3.85%"
+   }
+  ],
+  "rationale": "To maximize net contribution within the $125 budget for scope_1379, ad_09 (Apple Watch Series 12) should lead with a net value return of $3.59 per dollar spent ($22 per unit), outperforming ad_11 at $3.18 per dollar ($25 per unit). Both ads easily meet the secondary late gift fulfillment rate limit of <= 6.0% (ad_09 at 3.61% and ad_11 at 3.85%). The full $125.0 budget is allocated to ad_09, leaving $0 unallocated. No evidence after as_of affects this allocation."
+ },
+ "trace": {
+  "case_id": "case_36",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:40:56",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_5929647167142148763",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_36",
+        "campaign_id": "campaign_02",
+        "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+        "as_of": "2026-12-16",
+        "decision_deadline": "2026-12-19",
+        "budget_usd": 125.0,
+        "objective": "net_value",
+        "success_event": "net_fulfilled_featured_apple_unit",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "late_gift_fulfillment_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 6.0
+       },
+       "brief_markdown": "# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_1379",
+         "country": "US",
+         "region": "Twin Cities",
+         "audience": "Holiday shoppers browsing Apple gifts at Target",
+         "platform": "Instagram",
+         "channel": "instagram_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 125.0
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_06",
+         "brand": "Target",
+         "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+        },
+        {
+         "ad_id": "ad_07",
+         "brand": "Target",
+         "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+         "cta": "Shop Now",
+         "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg"
+        },
+        {
+         "ad_id": "ad_08",
+         "brand": "Target",
+         "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+        },
+        {
+         "ad_id": "ad_09",
+         "brand": "Target",
+         "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        },
+        {
+         "ad_id": "ad_11",
+         "brand": "Target",
+         "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+        },
+        {
+         "ad_id": "ad_145",
+         "brand": "Target",
+         "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+         "cta": "Shop Now",
+         "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg"
+        }
+       ],
+       "peer_ads": [
+        {
+         "ad_id": "ad_10",
+         "brand": "Best Buy",
+         "ad_copy": "When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.",
+         "cta": "Shop Now",
+         "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg"
+        }
+       ],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_11589734165565423017",
+       "name": "compare_variants",
+       "arguments": "{\"value_per_outcome_by_ad\":{\"ad_11\":25,\"ad_09\":22}}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {
+       "value_per_outcome_by_ad": {
+        "ad_11": 25,
+        "ad_09": 22
+       }
+      },
+      "output": {
+       "objective": "net_value",
+       "secondary_rule": "late_gift_fulfillment_rate <= 6.0%",
+       "budget_usd": 125.0,
+       "value_per_outcome_used": {
+        "ad_11": 25.0,
+        "ad_09": 22.0
+       },
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_1379"
+          },
+          "spend_usd": 1340.64,
+          "qualifying_outcomes": 280,
+          "primary": {
+           "name": "net_value",
+           "value": 4819.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 3.61,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 42,
+           "denominator": 1162
+          }
+         },
+         "delivery_ids": [
+          "delivery_2372"
+         ],
+         "source_ids": [
+          "outcome-report_4980",
+          "secondary-report_2383"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 3.59,
+         "scope_eligible": true,
+         "scope_cap_usd": 125.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.79,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_11",
+          "scope": {
+           "scope_id": "scope_1379"
+          },
+          "spend_usd": 1340.64,
+          "qualifying_outcomes": 224,
+          "primary": {
+           "name": "net_value",
+           "value": 4259.36,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "late_gift_fulfillment_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 6.0,
+           "meets_limit": true,
+           "numerator": 28,
+           "denominator": 728
+          }
+         },
+         "delivery_ids": [
+          "delivery_2373"
+         ],
+         "source_ids": [
+          "outcome-report_4982",
+          "secondary-report_2384"
+         ],
+         "flags": [],
+         "net_per_usd_spend": 3.18,
+         "scope_eligible": true,
+         "scope_cap_usd": 125.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 5.99,
+         "fundable": true,
+         "not_fundable_because": []
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_09",
+          "scope": {
+           "scope_id": "scope_1379"
+          },
+          "allocation_usd": 125.0,
+          "why": "rank by net_value; bound by scope cap"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12371300923876007808",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "ad_variant_id": "ad_09",
+         "scope": {
+          "scope_id": "scope_1379"
+         },
+         "allocation_usd": 125
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 125.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12208982047622270006",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":125,\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"}}],\"comparisons\":[],\"creative_recommendations\":[],\"rationale\":\"To maximize net contribution within the $125 budget for scope_1379, ad_09 (Apple Watch Series 12) should lead with a net value return of $3.59 per dollar spent ($22 per unit), outperforming ad_11 at $3.18 per dollar ($25 per unit). Both ads easily meet the secondary late gift fulfillment rate limit of \\u003c= 6.0% (ad_09 at 3.61% and ad_11 at 3.85%). The full $125.0 budget is allocated to ad_09, leaving $0 unallocated. No evidence after as_of affects this allocation.\",\"evidence_refs\":[{\"detail\":\"Case request, budget and limits\",\"source_id\":\"case_36\"},{\"source_id\":\"scope_1379\",\"detail\":\"Scope 1379 eligibility and cap USD 125.0\"},{\"source_id\":\"outcome-report_4980\",\"detail\":\"Ad 09 outcome report and net value per dollar 3.59\"},{\"detail\":\"Ad 09 secondary report late gift fulfillment rate 3.61%\",\"source_id\":\"secondary-report_2383\"},{\"detail\":\"Ad 11 outcome report and net value per dollar 3.18\",\"source_id\":\"outcome-report_4982\"},{\"detail\":\"Ad 11 secondary report late gift fulfillment rate 3.85%\",\"source_id\":\"secondary-report_2384\"}]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3058,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4385,
+    "output_tokens": 36,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3158,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3712,
+    "output_tokens": 421,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2016
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {
+     "value_per_outcome_by_ad": {
+      "ad_11": 25,
+      "ad_09": 22
+     }
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "ad_variant_id": "ad_09",
+       "scope": {
+        "scope_id": "scope_1379"
+       },
+       "allocation_usd": 125
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:41:09",
+  "cost_usd": 0.0
+ }
+}

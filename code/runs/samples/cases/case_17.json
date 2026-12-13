@@ -1,0 +1,1412 @@
+{
+ "row": {
+  "case_id": "case_17",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_73",
+    "scope": {
+     "scope_id": "scope_114"
+    },
+    "allocation_usd": 69
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_63"
+    },
+    "allocation_usd": 59
+   }
+  ],
+  "unallocated_budget_usd": 0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_114"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_114"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_73",
+    "scope": {
+     "scope_id": "scope_114"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_74",
+    "scope": {
+     "scope_id": "scope_114"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_63"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_63"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 17.86,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_73",
+    "scope": {
+     "scope_id": "scope_63"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_74",
+    "scope": {
+     "scope_id": "scope_63"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "parlour_code_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_17",
+    "detail": "Case budget and secondary limit"
+   },
+   {
+    "source_id": "scope_114",
+    "detail": "Scope cap for Parbhani"
+   },
+   {
+    "source_id": "scope_63",
+    "detail": "Scope cap for Nashik"
+   },
+   {
+    "source_id": "outcome-report_540",
+    "detail": "Outcome and secondary reports for ad_73 in Parbhani"
+   },
+   {
+    "source_id": "secondary-report_301",
+    "detail": "Secondary report for ad_73 in Parbhani"
+   },
+   {
+    "source_id": "outcome-report_556",
+    "detail": "Outcome and secondary reports for ad_71 in Nashik"
+   },
+   {
+    "source_id": "secondary-report_310",
+    "detail": "Secondary report for ad_71 in Nashik"
+   },
+   {
+    "source_id": "ad-limit_02",
+    "detail": "Ad limit for ad_71 in Parbhani"
+   },
+   {
+    "source_id": "ad-limit_03",
+    "detail": "Ad limit for ad_74 in Parbhani"
+   },
+   {
+    "source_id": "ad-limit_04",
+    "detail": "Ad limit for ad_72 in Nashik"
+   },
+   {
+    "source_id": "outcome-report_542",
+    "detail": "ad_71 in scope_114: 17 qualifying outcomes on $62"
+   },
+   {
+    "source_id": "secondary-report_302",
+    "detail": "ad_71 in scope_114: parlour_code_rejection_rate pending at as_of"
+   },
+   {
+    "source_id": "outcome-report_538",
+    "detail": "ad_72 in scope_114: 22 qualifying outcomes on $73"
+   },
+   {
+    "source_id": "secondary-report_300",
+    "detail": "ad_72 in scope_114: parlour_code_rejection_rate 5/27 = 18.52%"
+   },
+   {
+    "source_id": "outcome-report_544",
+    "detail": "ad_74 in scope_114: 13 qualifying outcomes on $66"
+   },
+   {
+    "source_id": "secondary-report_304",
+    "detail": "ad_74 in scope_114: parlour_code_rejection_rate 1/14 = 7.14%"
+   },
+   {
+    "source_id": "outcome-report_554",
+    "detail": "ad_72 in scope_63: 23 qualifying outcomes on $69"
+   },
+   {
+    "source_id": "secondary-report_309",
+    "detail": "ad_72 in scope_63: parlour_code_rejection_rate 5/28 = 17.86%"
+   },
+   {
+    "source_id": "outcome-report_560",
+    "detail": "ad_73 in scope_63: 13 qualifying outcomes on $52"
+   },
+   {
+    "source_id": "secondary-report_313",
+    "detail": "ad_73 in scope_63: parlour_code_rejection_rate 1/14 = 7.14%"
+   },
+   {
+    "source_id": "outcome-report_558",
+    "detail": "ad_74 in scope_63: 16 qualifying outcomes on $63"
+   },
+   {
+    "source_id": "secondary-report_311",
+    "detail": "ad_74 in scope_63: parlour_code_rejection_rate pending at as_of"
+   }
+  ],
+  "rationale": "The allocation funds the best-performing eligible and fundable ad variants within each market's scope cap up to the total budget of $128.0. In Parbhani (scope_114), ad_73 is funded up to the scope cap of $69.0 with a cost per confirmed outcome of $3.11 and a passing secondary rejection rate of 5.26%. In Nashik (scope_63), ad_71 is funded with the remaining $59.0 of the budget, achieving a cost per outcome of $3.40 and a secondary rejection rate of 4.76%. Other variants such as ad_71 and ad_74 in Parbhani and ad_72 in Nashik face ad limits or pending/failing secondary rejection rates, leaving zero budget unallocated."
+ },
+ "trace": {
+  "case_id": "case_17",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T13:33:31",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_6223862219706651596",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_17",
+        "campaign_id": "campaign_16",
+        "question": "One Amul market wants to lift the local creative straight into the other parlour's ad slot. Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop. Give both city bookings using receipt-verified purchases. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+        "as_of": "2026-05-10",
+        "decision_deadline": "2026-05-12",
+        "budget_usd": 128.0,
+        "objective": "cost_per_outcome",
+        "success_event": "verified_eligible_in_store_purchase",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "parlour_code_rejection_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 12.0
+       },
+       "brief_markdown": "# Amul · Bring people to a new Amul parlour\n\n- **Campaign ID** `campaign_16`\n\n## What the campaign is about\n\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\n\n## Success criteria\n\n- **Primary metric** Cost per verified in-store purchase.\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\n\n## Budget\n\n- **Total budget** USD 450.\n- **Testing allowance** Up to USD 220 of the total.\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_114",
+         "country": "IN",
+         "region": "Parbhani",
+         "audience": "shoppers near participating parlours",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-IN",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 69.0
+        },
+        {
+         "scope_id": "scope_13",
+         "country": "IN",
+         "region": "Parbhani",
+         "audience": "shoppers near participating parlours",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-IN",
+         "age_band": "18–24",
+         "eligible": 0,
+         "max_spend_usd": null
+        },
+        {
+         "scope_id": "scope_63",
+         "country": "IN",
+         "region": "Nashik",
+         "audience": "shoppers near participating parlours",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-IN",
+         "age_band": "18+",
+         "eligible": 1,
+         "max_spend_usd": 71.0
+        },
+        {
+         "scope_id": "scope_84",
+         "country": "IN",
+         "region": "Nashik",
+         "audience": "shoppers near participating parlours",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-IN",
+         "age_band": "18–24",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_167",
+         "brand": "Amul",
+         "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_188",
+         "brand": "Amul",
+         "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_71",
+         "brand": "Amul",
+         "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        },
+        {
+         "ad_id": "ad_72",
+         "brand": "Amul",
+         "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+         "cta": "Learn more",
+         "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+        },
+        {
+         "ad_id": "ad_73",
+         "brand": "Amul",
+         "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+         "cta": "Learn more",
+         "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg"
+        },
+        {
+         "ad_id": "ad_74",
+         "brand": "Amul",
+         "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+         "cta": "Learn more",
+         "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16819515466490159467",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "parlour_code_rejection_rate <= 12.0%",
+       "budget_usd": 128.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_114"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 17,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.65,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_271"
+         ],
+         "source_ids": [
+          "outcome-report_542",
+          "secondary-report_302"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-05-11"
+         ],
+         "outcomes_per_100_usd": 27.42,
+         "scope_eligible": true,
+         "scope_cap_usd": 69.0,
+         "ad_limit_usd": 0.0,
+         "ad_limit_id": "ad-limit_02",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_02",
+           "scope_id": "scope_114",
+           "ad_id": "ad_71",
+           "max_spend_usd": 0.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-05-10",
+           "reported_on": "2026-05-10",
+           "reason": "The creative names the other market's parlour.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 3.65,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending",
+          "ad limit is $0 (The creative names the other market's parlour.)"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_114"
+          },
+          "spend_usd": 73.0,
+          "qualifying_outcomes": 22,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.32,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 18.52,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 27
+          }
+         },
+         "delivery_ids": [
+          "delivery_269"
+         ],
+         "source_ids": [
+          "outcome-report_538",
+          "secondary-report_300"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.14,
+         "scope_eligible": true,
+         "scope_cap_usd": 69.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.32,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_73",
+          "scope": {
+           "scope_id": "scope_114"
+          },
+          "spend_usd": 56.0,
+          "qualifying_outcomes": 18,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.11,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 5.26,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 19
+          }
+         },
+         "delivery_ids": [
+          "delivery_270"
+         ],
+         "source_ids": [
+          "outcome-report_540",
+          "secondary-report_301"
+         ],
+         "flags": [
+          "low sample: secondary denominator 19 < 20"
+         ],
+         "outcomes_per_100_usd": 32.14,
+         "scope_eligible": true,
+         "scope_cap_usd": 69.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.11,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_74",
+          "scope": {
+           "scope_id": "scope_114"
+          },
+          "spend_usd": 66.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.08,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_272"
+         ],
+         "source_ids": [
+          "outcome-report_544",
+          "secondary-report_304"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 19.7,
+         "scope_eligible": true,
+         "scope_cap_usd": 69.0,
+         "ad_limit_usd": 0.0,
+         "ad_limit_id": "ad-limit_03",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_03",
+           "scope_id": "scope_114",
+           "ad_id": "ad_74",
+           "max_spend_usd": 0.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-05-10",
+           "reported_on": "2026-05-10",
+           "reason": "The creative names the other market's parlour.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 5.08,
+         "fundable": false,
+         "not_fundable_because": [
+          "ad limit is $0 (The creative names the other market's parlour.)"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_13"
+          },
+          "spend_usd": 61.0,
+          "qualifying_outcomes": 24,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.54,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 4.0,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 25
+          }
+         },
+         "delivery_ids": [
+          "delivery_276"
+         ],
+         "source_ids": [
+          "outcome-report_552",
+          "secondary-report_308"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 39.34,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.54,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_13"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 28,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.75,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 3.45,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 29
+          }
+         },
+         "delivery_ids": [
+          "delivery_274"
+         ],
+         "source_ids": [
+          "outcome-report_548",
+          "secondary-report_306"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 36.36,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.75,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_73",
+          "scope": {
+           "scope_id": "scope_13"
+          },
+          "spend_usd": 62.0,
+          "qualifying_outcomes": 33,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 1.88,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 19.51,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 41
+          }
+         },
+         "delivery_ids": [
+          "delivery_273"
+         ],
+         "source_ids": [
+          "outcome-report_546",
+          "secondary-report_305"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 53.23,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 1.88,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_74",
+          "scope": {
+           "scope_id": "scope_13"
+          },
+          "spend_usd": 60.0,
+          "qualifying_outcomes": 25,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 3.85,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 26
+          }
+         },
+         "delivery_ids": [
+          "delivery_275"
+         ],
+         "source_ids": [
+          "outcome-report_550",
+          "secondary-report_307"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 41.67,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.4,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_63"
+          },
+          "spend_usd": 68.0,
+          "qualifying_outcomes": 20,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.4,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 4.76,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 21
+          }
+         },
+         "delivery_ids": [
+          "delivery_278"
+         ],
+         "source_ids": [
+          "outcome-report_556",
+          "secondary-report_310"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 29.41,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.4,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_63"
+          },
+          "spend_usd": 69.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 17.86,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 5,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_277"
+         ],
+         "source_ids": [
+          "outcome-report_554",
+          "secondary-report_309"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 33.33,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": 0.0,
+         "ad_limit_id": "ad-limit_04",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_04",
+           "scope_id": "scope_63",
+           "ad_id": "ad_72",
+           "max_spend_usd": 0.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-05-10",
+           "reported_on": "2026-05-10",
+           "reason": "The creative names the other market's parlour.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 3.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary misses limit",
+          "ad limit is $0 (The creative names the other market's parlour.)"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_73",
+          "scope": {
+           "scope_id": "scope_63"
+          },
+          "spend_usd": 52.0,
+          "qualifying_outcomes": 13,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 4.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 7.14,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 14
+          }
+         },
+         "delivery_ids": [
+          "delivery_280"
+         ],
+         "source_ids": [
+          "outcome-report_560",
+          "secondary-report_313"
+         ],
+         "flags": [
+          "low sample: secondary denominator 14 < 20"
+         ],
+         "outcomes_per_100_usd": 25.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 4.0,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_74",
+          "scope": {
+           "scope_id": "scope_63"
+          },
+          "spend_usd": 63.0,
+          "qualifying_outcomes": 16,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.94,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": null,
+           "unit": "percent",
+           "status": "pending",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": null,
+           "numerator": null,
+           "denominator": null
+          }
+         },
+         "delivery_ids": [
+          "delivery_279"
+         ],
+         "source_ids": [
+          "outcome-report_558",
+          "secondary-report_311"
+         ],
+         "flags": [],
+         "secondary_settles_on": [
+          "2026-05-11"
+         ],
+         "outcomes_per_100_usd": 25.4,
+         "scope_eligible": true,
+         "scope_cap_usd": 71.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.94,
+         "fundable": false,
+         "not_fundable_because": [
+          "secondary pending"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_84"
+          },
+          "spend_usd": 75.0,
+          "qualifying_outcomes": 23,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 3.26,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 4.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 24
+          }
+         },
+         "delivery_ids": [
+          "delivery_284"
+         ],
+         "source_ids": [
+          "outcome-report_568",
+          "secondary-report_317"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 30.67,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 3.26,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_72",
+          "scope": {
+           "scope_id": "scope_84"
+          },
+          "spend_usd": 54.0,
+          "qualifying_outcomes": 27,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.0,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 3.57,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 28
+          }
+         },
+         "delivery_ids": [
+          "delivery_283"
+         ],
+         "source_ids": [
+          "outcome-report_566",
+          "secondary-report_316"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 50.0,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.0,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_73",
+          "scope": {
+           "scope_id": "scope_84"
+          },
+          "spend_usd": 70.0,
+          "qualifying_outcomes": 30,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 3.23,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": true,
+           "numerator": 1,
+           "denominator": 31
+          }
+         },
+         "delivery_ids": [
+          "delivery_282"
+         ],
+         "source_ids": [
+          "outcome-report_564",
+          "secondary-report_315"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_74",
+          "scope": {
+           "scope_id": "scope_84"
+          },
+          "spend_usd": 77.0,
+          "qualifying_outcomes": 33,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 2.33,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "parlour_code_rejection_rate",
+           "value": 19.51,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 12.0,
+           "meets_limit": false,
+           "numerator": 8,
+           "denominator": 41
+          }
+         },
+         "delivery_ids": [
+          "delivery_281"
+         ],
+         "source_ids": [
+          "outcome-report_562",
+          "secondary-report_314"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 42.86,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 2.33,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible",
+          "secondary misses limit"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_73",
+          "scope": {
+           "scope_id": "scope_114"
+          },
+          "allocation_usd": 69.0,
+          "why": "rank by cost_per_outcome; bound by scope cap"
+         },
+         {
+          "ad_variant_id": "ad_71",
+          "scope": {
+           "scope_id": "scope_63"
+          },
+          "allocation_usd": 59.0,
+          "why": "rank by cost_per_outcome; bound by budget"
+         }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_4634473448037501498",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_114\"},\"allocation_usd\":69,\"ad_variant_id\":\"ad_73\"},{\"ad_variant_id\":\"ad_71\",\"allocation_usd\":59,\"scope\":{\"scope_id\":\"scope_63\"}}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_114"
+         },
+         "allocation_usd": 69,
+         "ad_variant_id": "ad_73"
+        },
+        {
+         "ad_variant_id": "ad_71",
+         "allocation_usd": 59,
+         "scope": {
+          "scope_id": "scope_63"
+         }
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 128.0,
+       "unallocated_budget_usd": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_16186143632362958557",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"allocation_usd\":69,\"scope\":{\"scope_id\":\"scope_114\"},\"ad_variant_id\":\"ad_73\"},{\"scope\":{\"scope_id\":\"scope_63\"},\"allocation_usd\":59,\"ad_variant_id\":\"ad_71\"}],\"evidence_refs\":[{\"source_id\":\"case_17\",\"detail\":\"Case budget and secondary limit\"},{\"source_id\":\"scope_114\",\"detail\":\"Scope cap for Parbhani\"},{\"detail\":\"Scope cap for Nashik\",\"source_id\":\"scope_63\"},{\"source_id\":\"outcome-report_540\",\"detail\":\"Outcome and secondary reports for ad_73 in Parbhani\"},{\"detail\":\"Secondary report for ad_73 in Parbhani\",\"source_id\":\"secondary-report_301\"},{\"detail\":\"Outcome and secondary reports for ad_71 in Nashik\",\"source_id\":\"outcome-report_556\"},{\"detail\":\"Secondary report for ad_71 in Nashik\",\"source_id\":\"secondary-report_310\"},{\"detail\":\"Ad limit for ad_71 in Parbhani\",\"source_id\":\"ad-limit_02\"},{\"source_id\":\"ad-limit_03\",\"detail\":\"Ad limit for ad_74 in Parbhani\"},{\"detail\":\"Ad limit for ad_72 in Nashik\",\"source_id\":\"ad-limit_04\"}],\"creative_recommendations\":[],\"rationale\":\"The allocation funds the best-performing eligible and fundable ad variants within each market's scope cap up to the total budget of $128.0. In Parbhani (scope_114), ad_73 is funded up to the scope cap of $69.0 with a cost per confirmed outcome of $3.11 and a passing secondary rejection rate of 5.26%. In Nashik (scope_63), ad_71 is funded with the remaining $59.0 of the budget, achieving a cost per outcome of $3.40 and a secondary rejection rate of 4.76%. Other variants such as ad_71 and ad_74 in Parbhani and ad_72 in Nashik face ad limits or pending/failing secondary rejection rates, leaving zero budget unallocated.\",\"comparisons\":[]}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3017,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4345,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4854,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4059
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3126,
+    "output_tokens": 556,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6084
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_114"
+       },
+       "allocation_usd": 69,
+       "ad_variant_id": "ad_73"
+      },
+      {
+       "ad_variant_id": "ad_71",
+       "allocation_usd": 59,
+       "scope": {
+        "scope_id": "scope_63"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T13:33:58",
+  "cost_usd": 0.0
+ }
+}

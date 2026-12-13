@@ -1,0 +1,72 @@
+37 cases selected, 0 cached, 37 to run with gemini-2.5-flash (effort=medium, workers=1)
+[1/37] case_01 cost=$0.0000 err=None
+[2/37] case_02 cost=$0.0000 err=None
+[3/37] case_03 cost=$0.0000 err=None
+[4/37] case_04 cost=$0.0000 err=None
+[5/37] case_05 cost=$0.0000 err=None
+[6/37] case_06 cost=$0.0000 err=None
+[7/37] case_07 cost=$0.0000 err=None
+[8/37] case_08 cost=$0.0000 err=None
+[9/37] case_09 cost=$0.0000 err=None
+[10/37] case_10 cost=$0.0000 err=None
+[11/37] case_11 cost=$0.0000 err=None
+[12/37] case_12 cost=$0.0000 err=None
+[13/37] case_13 cost=$0.0000 err=None
+[14/37] case_14 cost=$0.0000 err=None
+[15/37] case_15 cost=$0.0000 err=None
+[16/37] case_16 cost=$0.0000 err=None
+[17/37] case_17 cost=$0.0000 err=None
+[18/37] case_18 cost=$0.0000 err=None
+[19/37] case_19 cost=$0.0000 err=None
+[20/37] case_20 cost=$0.0000 err=None
+[21/37] case_21 cost=$0.0000 err=None
+[22/37] case_22 cost=$0.0000 err=None
+[23/37] case_23 cost=$0.0000 err=None
+[24/37] case_24 cost=$0.0000 err=None
+[25/37] case_25 cost=$0.0000 err=None
+[26/37] case_26 cost=$0.0000 err=None
+[27/37] case_27 cost=$0.0000 err=None
+[28/37] case_28 cost=$0.0000 err=None
+[29/37] case_29 cost=$0.0000 err=None
+[30/37] case_30 cost=$0.0000 err=None
+[31/37] case_31 cost=$0.0000 err=None
+[32/37] case_32 cost=$0.0000 err=None
+[33/37] case_33 cost=$0.0000 err=None
+[34/37] case_34 cost=$0.0000 err=None
+[35/37] case_35 cost=$0.0000 err=None
+[36/37] case_636 FAILED InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]
+Traceback (most recent call last):
+  File "E:\proj\hackerrank-orchestrate-december26\code\main.py", line 131, in main
+    print(f"[{i}/{len(pending)}] {fut.result()}", flush=True)
+                                  ^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\main.py", line 122, in work
+    res = runner(client, store, cid, args.model, args.effort, usage, vision)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\agent\llm_openai.py", line 121, in run_case_openai
+    resp = create_with_backoff(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\hackerrank-orchestrate-december26\code\agent\llm_openai.py", line 48, in create_with_backoff
+    return client.chat.completions.create(**kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1251, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]
+[37/37] case_637 cost=$0.0000 err=None
+wrote 36 rows to E:\proj\hackerrank-orchestrate-december26\code\runs\samples\output.csv in 563s; missing=1 failures=1

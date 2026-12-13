@@ -1,0 +1,925 @@
+{
+ "file_issues": [
+  "461 request case_ids missing"
+ ],
+ "cases": [
+  {
+   "case_id": "case_36",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_37",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [98.0, 7.0]"
+   ],
+   "claim_support_ratio": 0.78,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 3
+  },
+  {
+   "case_id": "case_38",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_41",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_43",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 3
+  },
+  {
+   "case_id": "case_44",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_46",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_47",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 3
+  },
+  {
+   "case_id": "case_48",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [56.0]"
+   ],
+   "claim_support_ratio": 0.89,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 3
+  },
+  {
+   "case_id": "case_49",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 3
+  },
+  {
+   "case_id": "case_50",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [50.0]"
+   ],
+   "claim_support_ratio": 0.91,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "query_performance",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 9
+  },
+  {
+   "case_id": "case_52",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_54",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [41.0, 11.0, 42.0, 7.0]",
+    "allocation deviates from the deterministic rule baseline (check rationale justifies it)"
+   ],
+   "claim_support_ratio": 0.69,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": true,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_55",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_57",
+   "verdict": "WARN",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [
+     "numbers not traceable to tool data: [1967.0, 1084.0, 1085.0]"
+    ],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 0.57,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_58",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_59",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [46.65, 21.0, 26.0, 28.0]"
+   ],
+   "claim_support_ratio": 0.73,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_60",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints",
+    "inspect_creative"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_61",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "allocation deviates from the deterministic rule baseline (check rationale justifies it)"
+   ],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": true,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_62",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_63",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [9.0, 15.0]",
+    "allocation deviates from the deterministic rule baseline (check rationale justifies it)"
+   ],
+   "claim_support_ratio": 0.83,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": true,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_64",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "allocation deviates from the deterministic rule baseline (check rationale justifies it)"
+   ],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": true,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_65",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_67",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_68",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_70",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints",
+    "inspect_creative"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_71",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "available_for_test_usd differs from budget minus rollout"
+   ],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_72",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "available_for_test_usd differs from budget minus rollout",
+    "derived/untraced numbers: [2.51]"
+   ],
+   "claim_support_ratio": 0.86,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_73",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [1988.0, 1099.0]"
+   ],
+   "claim_support_ratio": 0.67,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_74",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_75",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_76",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_77",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [77.0]"
+   ],
+   "claim_support_ratio": 0.89,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_78",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 5
+  },
+  {
+   "case_id": "case_80",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 6
+  },
+  {
+   "case_id": "case_81",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  },
+  {
+   "case_id": "case_82",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "available_for_test_usd differs from budget minus rollout",
+    "allocation deviates from the deterministic rule baseline (check rationale justifies it)"
+   ],
+   "claim_support_ratio": 1.0,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints",
+    "inspect_creative",
+    "inspect_creative",
+    "query_performance",
+    "query_performance",
+    "check_constraints",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": true,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 8
+  },
+  {
+   "case_id": "case_83",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "request mentions a test but no comparison was given",
+    "derived/untraced numbers: [22.0, 27.0]"
+   ],
+   "claim_support_ratio": 0.71,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "query_performance",
+    "inspect_creative",
+    "inspect_creative",
+    "check_constraints"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 8
+  },
+  {
+   "case_id": "case_85",
+   "verdict": "PASS",
+   "issues": {
+    "schema": [],
+    "evidence": [],
+    "reasoning": [],
+    "decision": []
+   },
+   "notes": [
+    "derived/untraced numbers: [7.0, 22.0]"
+   ],
+   "claim_support_ratio": 0.78,
+   "tools_called": [
+    "get_brief",
+    "compare_variants",
+    "check_constraints",
+    "inspect_creative",
+    "inspect_creative"
+   ],
+   "deviates_from_baseline": false,
+   "accuracy": null,
+   "cost_usd": 0.0,
+   "turns": 4
+  }
+ ]
+}

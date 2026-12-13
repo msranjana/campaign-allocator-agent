@@ -1,0 +1,660 @@
+{
+ "row": {
+  "case_id": "case_55",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_338"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 60,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_338"
+    },
+    "spend_usd": 266.9,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_338"
+    },
+    "spend_usd": 316.95,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.31,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_46",
+    "element": "CTA and copy",
+    "proposed_change": "Change CTA from 'Learn more' to 'Download' and update copy to focus on cost and capacity considerations like ad_47.",
+    "reference": "Learn more",
+    "reason": "Ad_46 settled with zero confirmed outcomes in scope_338, whereas ad_47 achieved a strong cost per outcome of $5.28.",
+    "source_id": "ad_46"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_46_original",
+     "ad_46_revised"
+    ],
+    "varied": [
+     "copy",
+     "cta"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "scope"
+    ],
+    "decision_rule": "If ad_46_revised achieves a valid cost_per_outcome below benchmark while maintaining a failed_guide_delivery_rate <= 8.0%, shift rollout budget to the revised creative.",
+    "estimated_cost_usd": 60.0,
+    "available_for_test_usd": 60.0,
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "scope_338",
+    "detail": "Scope scope_338 cap is $120.0 and is eligible."
+   },
+   {
+    "source_id": "outcome-report_1659",
+    "detail": "Ad_47 in scope_338 achieved 60 outcomes at $5.28 CPO with 5.31% failed delivery rate."
+   },
+   {
+    "source_id": "secondary-report_898",
+    "detail": "Ad_47 secondary report confirmed 5.31% failed delivery rate against 8.0% limit."
+   },
+   {
+    "source_id": "outcome-report_1661",
+    "detail": "Ad_46 in scope_338 recorded 0 outcomes (primary unavailable)."
+   },
+   {
+    "source_id": "ad-limit_72",
+    "detail": "Ad_47 ad limit is $60.0 in scope_338."
+   },
+   {
+    "source_id": "case_55",
+    "detail": "Budget $120; failed_guide_delivery_rate <= 8%; evidence cutoff 2026-08-19"
+   },
+   {
+    "source_id": "secondary-report_897",
+    "detail": "ad_46 in scope_338: failed_guide_delivery_rate 40/725 = 5.52%"
+   }
+  ],
+  "rationale": "We commit $60.0 to ad_47 in scope_338, fully exhausting its $60.0 ad limit and achieving a cost per confirmed download of $5.28 with a failed delivery rate of 5.31% (meeting the 8.0% secondary limit). The remaining $60.0 of the $120.0 budget is left unallocated because ad_46 recorded zero outcomes and scope_339 is ineligible. In response to the client's question, since ad_46 settled with a count of zero outcomes, we recommend a follow-up creative test revising its copy and CTA to match the successful elements of ad_47. A valid cost per outcome below benchmark and a failed delivery rate <= 8.0% in the proposed test would justify scaling the revised creative."
+ },
+ "trace": {
+  "case_id": "case_55",
+  "provider": "openai-compatible",
+  "model": "gemini-2.5-flash",
+  "effort": "medium",
+  "started": "2026-12-13T14:50:03",
+  "turns": [
+   {
+    "turn": 0,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_8165824635027274361",
+       "name": "get_brief",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "get_brief",
+      "input": {},
+      "output": {
+       "request": {
+        "case_id": "case_55",
+        "campaign_id": "campaign_10",
+        "question": "The client asks whether to revise the next creative after a disappointing launch for unique confirmed AI factory guide downloads. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+        "as_of": "2026-08-19",
+        "decision_deadline": "2026-08-22",
+        "budget_usd": 120.0,
+        "objective": "cost_per_outcome",
+        "success_event": "unique_confirmed_ai_factory_guide_download",
+        "outcome_value_usd": null,
+        "incentive_cost_usd": null,
+        "secondary_metric": "failed_guide_delivery_rate",
+        "secondary_operator": "<=",
+        "secondary_limit_pct": 8.0
+       },
+       "brief_markdown": "# NVIDIA · Get infrastructure teams to download the AI factory guide\n\n- **Campaign ID** `campaign_10`\n\n## What the campaign is about\n\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\n\n## Success criteria\n\n- **Primary metric** Cost per unique confirmed AI factory guide download.\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\n\n## Budget\n\n- **Total budget** USD 800.\n- **Testing allowance** Up to USD 400 of the total.\n- **Decision deadline** Within three days of the reporting cutoff.\n",
+       "case_scopes": [
+        {
+         "scope_id": "scope_338",
+         "country": "US",
+         "region": "Northeast",
+         "audience": "Infrastructure teams pricing their first DGX deployment",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "iOS",
+         "language": "en-US",
+         "age_band": "25-44",
+         "eligible": 1,
+         "max_spend_usd": 120.0
+        },
+        {
+         "scope_id": "scope_339",
+         "country": "US",
+         "region": "West Coast",
+         "audience": "Infrastructure teams pricing their first DGX deployment",
+         "platform": "Facebook",
+         "channel": "facebook_feed",
+         "device": "mobile",
+         "os": "Android",
+         "language": "en-US",
+         "age_band": "25-44",
+         "eligible": 0,
+         "max_spend_usd": null
+        }
+       ],
+       "campaign_ads": [
+        {
+         "ad_id": "ad_157",
+         "brand": "NVIDIA",
+         "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_158",
+         "brand": "NVIDIA",
+         "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "See Details",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_46",
+         "brand": "NVIDIA",
+         "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        },
+        {
+         "ad_id": "ad_47",
+         "brand": "NVIDIA",
+         "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+         "cta": "Download",
+         "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        },
+        {
+         "ad_id": "ad_48",
+         "brand": "NVIDIA",
+         "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+         "cta": "Download",
+         "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+        },
+        {
+         "ad_id": "ad_49",
+         "brand": "NVIDIA",
+         "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+         "cta": "Learn more",
+         "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+        }
+       ],
+       "peer_ads": [],
+       "note": "Only scopes with eligible=1 can be funded; max_spend_usd is the scope cap. Evidence after as_of is invisible."
+      }
+     }
+    ]
+   },
+   {
+    "turn": 1,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9228463860221289390",
+       "name": "compare_variants",
+       "arguments": "{}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "compare_variants",
+      "input": {},
+      "output": {
+       "objective": "cost_per_outcome",
+       "secondary_rule": "failed_guide_delivery_rate <= 8.0%",
+       "budget_usd": 120.0,
+       "value_per_outcome_used": null,
+       "candidates": [
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_338"
+          },
+          "spend_usd": 266.9,
+          "qualifying_outcomes": 0,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": null,
+           "unit": "USD",
+           "status": "unavailable"
+          },
+          "secondary": {
+           "name": "failed_guide_delivery_rate",
+           "value": 5.52,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 40,
+           "denominator": 725
+          }
+         },
+         "delivery_ids": [
+          "delivery_828"
+         ],
+         "source_ids": [
+          "outcome-report_1661",
+          "secondary-report_897"
+         ],
+         "flags": [
+          "primary undefined (zero outcomes or missing unit value)",
+          "low sample: 0 outcomes < 10"
+         ],
+         "outcomes_per_100_usd": 0.0,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": null,
+         "fundable": false,
+         "not_fundable_because": [
+          "primary unavailable"
+         ]
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_338"
+          },
+          "spend_usd": 316.95,
+          "qualifying_outcomes": 60,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 5.28,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "failed_guide_delivery_rate",
+           "value": 5.31,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 30,
+           "denominator": 565
+          }
+         },
+         "delivery_ids": [
+          "delivery_829"
+         ],
+         "source_ids": [
+          "outcome-report_1659",
+          "secondary-report_898"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 18.93,
+         "scope_eligible": true,
+         "scope_cap_usd": 120.0,
+         "ad_limit_usd": 60.0,
+         "ad_limit_id": "ad-limit_72",
+         "ad_limits_seen": [
+          {
+           "limit_id": "ad-limit_72",
+           "scope_id": "scope_338",
+           "ad_id": "ad_47",
+           "max_spend_usd": 60.0,
+           "remaining_capacity": null,
+           "effective_on": "2026-08-18",
+           "reported_on": "2026-08-18",
+           "reason": "Current approved ceiling for this delivery line.",
+           "in_effect_at_as_of": true
+          }
+         ],
+         "cpo": 5.28,
+         "fundable": true,
+         "not_fundable_because": []
+        },
+        {
+         "metric": {
+          "ad_variant_id": "ad_46",
+          "scope": {
+           "scope_id": "scope_339"
+          },
+          "spend_usd": 133.45,
+          "qualifying_outcomes": 10,
+          "primary": {
+           "name": "cost_per_outcome",
+           "value": 13.34,
+           "unit": "USD",
+           "status": "confirmed"
+          },
+          "secondary": {
+           "name": "failed_guide_delivery_rate",
+           "value": 5.17,
+           "unit": "percent",
+           "status": "confirmed",
+           "operator": "<=",
+           "limit": 8.0,
+           "meets_limit": true,
+           "numerator": 15,
+           "denominator": 290
+          }
+         },
+         "delivery_ids": [
+          "delivery_830"
+         ],
+         "source_ids": [
+          "outcome-report_1663",
+          "secondary-report_899"
+         ],
+         "flags": [],
+         "outcomes_per_100_usd": 7.49,
+         "scope_eligible": false,
+         "scope_cap_usd": null,
+         "ad_limit_usd": null,
+         "ad_limit_id": null,
+         "ad_limits_seen": [],
+         "cpo": 13.34,
+         "fundable": false,
+         "not_fundable_because": [
+          "scope not eligible"
+         ]
+        }
+       ],
+       "suggested_fill": {
+        "allocations": [
+         {
+          "ad_variant_id": "ad_47",
+          "scope": {
+           "scope_id": "scope_338"
+          },
+          "allocation_usd": 60.0,
+          "why": "rank by cost_per_outcome; bound by ad limit"
+         }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "method": "Greedy baseline: fundable pairs only (eligible scope, confirmed primary, secondary confirmed and meeting limit, ad limit > 0), best objective first, each bounded by ad limit, remaining scope cap and remaining budget. Adjust if the request text closes a market, changes unit values, or otherwise changes the rules."
+       },
+       "ab_tests": [],
+       "video_segments": []
+      }
+     }
+    ]
+   },
+   {
+    "turn": 2,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_8956014467937833119",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_46\"}"
+      },
+      {
+       "id": "call_8956014467937833346",
+       "name": "inspect_creative",
+       "arguments": "{\"ad_id\":\"ad_47\"}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_46"
+      },
+      "output": {
+       "ad_id": "ad_46",
+       "brand": "NVIDIA",
+       "ad_source": "campaign",
+       "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+       "cta": "Learn more",
+       "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+       "vision": {
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "description": "**1. Opening Scene:**\nA Black woman with long braided red hair, wearing a black long-sleeve top and yellow earplugs, stands in front of a server rack, opening a textured panel on a large server unit.\n\n**2. Product/Demo/Offer Timestamp:**\nThe NVIDIA server unit appears immediately at 0:00.\n\n**3. On-Screen Text:**\nNo on-screen text is visible in this frame.\n\n**4. People, Objects, Background, Framing:**\n*   **People:** One Black woman shown in profile from the chest up.\n*   **Objects:** A large, multi-tiered NVIDIA server unit with textured grey front panels and vertical branding labels, set against rows of standard black server racks.\n*   **Background:** Data center server racks with repeating ventilation details.\n*   **Framing:** Medium close-up shot focusing on the woman's hands as she interacts with the server panel.\n\n**5. Call to Action, Price, Incentive, Place/Market Name:**\nNone present in this frame."
+       }
+      }
+     },
+     {
+      "tool": "inspect_creative",
+      "input": {
+       "ad_id": "ad_47"
+      },
+      "output": {
+       "ad_id": "ad_47",
+       "brand": "NVIDIA",
+       "ad_source": "campaign",
+       "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+       "cta": "Download",
+       "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+       "vision": {
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "description": "1. **Opening scene**: A perspective shot inside a modern server room, featuring rows of server racks with beige faceplates and a raised floor grid extending toward a dimly lit corridor.\n2. **Product, demo, offer or app UI appearance**: Not present in this frame.\n3. **On-screen text**: None.\n4. **People, objects, background, framing**: Multiple rows of tall, dark server racks lining a corridor, with perforated beige rectangular modules installed on some racks. The ceiling has rows of bright linear fluorescent lights. The flooring is a white grid pattern. The shot is framed in a wide, linear perspective emphasizing depth.\n5. **Call to action, price, incentive, place or market name**: None visible."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "turn": 3,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_7444565745083880811",
+       "name": "check_constraints",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_338\"},\"ad_variant_id\":\"ad_47\",\"allocation_usd\":60}]}"
+      }
+     ]
+    },
+    "tool_results": [
+     {
+      "tool": "check_constraints",
+      "input": {
+       "allocations": [
+        {
+         "scope": {
+          "scope_id": "scope_338"
+         },
+         "ad_variant_id": "ad_47",
+         "allocation_usd": 60
+        }
+       ]
+      },
+      "output": {
+       "ok": true,
+       "violations": [],
+       "warnings": [],
+       "total_allocated_usd": 60.0,
+       "unallocated_budget_usd": 60.0
+      }
+     }
+    ]
+   },
+   {
+    "turn": 4,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_9942172633011046140",
+       "name": "submit_plan",
+       "arguments": "{\"evidence_refs\":[{\"detail\":\"Scope scope_338 cap is $120.0 and is eligible.\",\"source_id\":\"scope_338\"},{\"detail\":\"Ad_47 in scope_338 achieved 60 outcomes at $5.28 CPO with 5.31% failed delivery rate.\",\"source_id\":\"outcome-report_1659\"},{\"detail\":\"Ad_47 secondary report confirmed 5.31% failed delivery rate against 8.0% limit.\",\"source_id\":\"secondary-report_898\"},{\"source_id\":\"outcome-report_1661\",\"detail\":\"Ad_46 in scope_338 recorded 0 outcomes (primary unavailable).\"},{\"detail\":\"Ad_47 ad limit is $60.0 in scope_338.\",\"source_id\":\"ad-limit_72\"}],\"creative_recommendations\":[{\"element\":\"CTA and copy\",\"proposed_change\":\"Change CTA from 'Learn more' to 'Download' and update copy to focus on cost and capacity considerations like ad_47.\",\"ad_variant_id\":\"ad_46\",\"reason\":\"Ad_46 settled with zero confirmed outcomes in scope_338, whereas ad_47 achieved a strong cost per outcome of $5.28.\",\"reference\":\"Learn more\",\"source_id\":\"ad_46\"}],\"allocations\":[{\"ad_variant_id\":\"ad_47\",\"allocation_usd\":60,\"scope\":{\"scope_id\":\"scope_338\"}}],\"rationale\":\"We commit $60.0 to ad_47 in scope_338, fully exhausting its $60.0 ad limit and achieving a cost per confirmed download of $5.28 with a failed delivery rate of 5.31% (meeting the 8.0% secondary limit). The remaining $60.0 of the $120.0 budget is left unallocated because ad_46 recorded zero outcomes and scope_339 is ineligible. In response to the client's question, since ad_46 settled with a count of zero outcomes, we recommend a follow-up creative test revising its copy and CTA to match the successful elements of ad_47. A valid cost per outcome below benchmark and a failed delivery rate \\u003c= 8.0% in the proposed test would justify scaling the revised creative.\",\"comparisons\":[{\"decision_rule\":\"If ad_46_revised achieves a valid cost_per_outcome below benchmark while maintaining a failed_guide_delivery_rate \\u003c= 8.0%, shift rollout budget to the revised creative.\",\"varied\":[\"copy\",\"cta\"],\"available_for_test_usd\":60,\"status\":\"proposed\",\"estimated_cost_usd\":60,\"held_fixed\":[\"audience\",\"placement\",\"scope\"],\"arms\":[\"ad_46_original\",\"ad_46_revised\"],\"fits_deadline\":true,\"fits_budget\":true}]}"
+      }
+     ]
+    },
+    "submit_errors": [
+     "1 validation error for SubmittedPlan\ncomparisons.0.comparison_id\n  Field required [type=missing, input_value={'decision_rule': 'If ad_...ue, 'fits_budget': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+    ]
+   },
+   {
+    "turn": 5,
+    "stop_reason": "tool_calls",
+    "assistant": {
+     "content": null,
+     "tool_calls": [
+      {
+       "id": "call_12785666159624757264",
+       "name": "submit_plan",
+       "arguments": "{\"allocations\":[{\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60,\"ad_variant_id\":\"ad_47\"}],\"evidence_refs\":[{\"detail\":\"Scope scope_338 cap is $120.0 and is eligible.\",\"source_id\":\"scope_338\"},{\"source_id\":\"outcome-report_1659\",\"detail\":\"Ad_47 in scope_338 achieved 60 outcomes at $5.28 CPO with 5.31% failed delivery rate.\"},{\"detail\":\"Ad_47 secondary report confirmed 5.31% failed delivery rate against 8.0% limit.\",\"source_id\":\"secondary-report_898\"},{\"detail\":\"Ad_46 in scope_338 recorded 0 outcomes (primary unavailable).\",\"source_id\":\"outcome-report_1661\"},{\"source_id\":\"ad-limit_72\",\"detail\":\"Ad_47 ad limit is $60.0 in scope_338.\"}],\"creative_recommendations\":[{\"source_id\":\"ad_46\",\"reference\":\"Learn more\",\"reason\":\"Ad_46 settled with zero confirmed outcomes in scope_338, whereas ad_47 achieved a strong cost per outcome of $5.28.\",\"ad_variant_id\":\"ad_46\",\"proposed_change\":\"Change CTA from 'Learn more' to 'Download' and update copy to focus on cost and capacity considerations like ad_47.\",\"element\":\"CTA and copy\"}],\"comparisons\":[{\"comparison_id\":null,\"status\":\"proposed\",\"fits_deadline\":true,\"estimated_cost_usd\":60,\"varied\":[\"copy\",\"cta\"],\"decision_rule\":\"If ad_46_revised achieves a valid cost_per_outcome below benchmark while maintaining a failed_guide_delivery_rate \\u003c= 8.0%, shift rollout budget to the revised creative.\",\"arms\":[\"ad_46_original\",\"ad_46_revised\"],\"held_fixed\":[\"audience\",\"placement\",\"scope\"],\"fits_budget\":true,\"available_for_test_usd\":60}],\"rationale\":\"We commit $60.0 to ad_47 in scope_338, fully exhausting its $60.0 ad limit and achieving a cost per confirmed download of $5.28 with a failed delivery rate of 5.31% (meeting the 8.0% secondary limit). The remaining $60.0 of the $120.0 budget is left unallocated because ad_46 recorded zero outcomes and scope_339 is ineligible. In response to the client's question, since ad_46 settled with a count of zero outcomes, we recommend a follow-up creative test revising its copy and CTA to match the successful elements of ad_47. A valid cost per outcome below benchmark and a failed delivery rate \\u003c= 8.0% in the proposed test would justify scaling the revised creative.\"}"
+      }
+     ]
+    }
+   }
+  ],
+  "usage": [
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3024,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 4270,
+    "output_tokens": 10,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3344,
+    "output_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2017
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 2659,
+    "output_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4037
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3179,
+    "output_tokens": 702,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4036
+   },
+   {
+    "model": "gemini-2.5-flash",
+    "kind": "planner",
+    "input_tokens": 3475,
+    "output_tokens": 708,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6069
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_brief",
+    "args": {}
+   },
+   {
+    "tool": "compare_variants",
+    "args": {}
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_46"
+    }
+   },
+   {
+    "tool": "inspect_creative",
+    "args": {
+     "ad_id": "ad_47"
+    }
+   },
+   {
+    "tool": "check_constraints",
+    "args": {
+     "allocations": [
+      {
+       "scope": {
+        "scope_id": "scope_338"
+       },
+       "ad_variant_id": "ad_47",
+       "allocation_usd": 60
+      }
+     ]
+    }
+   }
+  ],
+  "error": null,
+  "finished": "2026-12-13T14:50:25",
+  "cost_usd": 0.0
+ }
+}
