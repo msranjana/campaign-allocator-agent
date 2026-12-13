@@ -59,7 +59,10 @@ def main() -> int:
     ap.add_argument("--output", default=None, help="CSV path (default ./output.csv, or run-dir/output.csv for --samples)")
     ap.add_argument("--run-dir", default=None)
     ap.add_argument("--samples", action="store_true", help="run dataset/sample_marketing_requests.csv")
-    ap.add_argument("--model", default="claude-sonnet-5-5")
+    ap.add_argument("--provider", default="openrouter", choices=["openrouter", "anthropic"],
+                    help="openrouter = any OpenAI-compatible endpoint from LLM_BASE_URL/LLM_API_KEY")
+    ap.add_argument("--model", default=None,
+                    help="default: LLM_MODEL or anthropic/claude-haiku-5.5 (openrouter); claude-sonnet-5-5 (anthropic)")
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--cases", default=None, help="comma-separated case ids to run")
@@ -83,15 +86,27 @@ def main() -> int:
         todo = todo[: args.limit]
 
     load_env()
-    import anthropic
-
-    from agent.llm import Usage, run_case
+    from agent.llm import AnthropicVisionCaller, Usage, run_case
     from agent.vision import Vision
 
     store = DataStore()
-    client = anthropic.Anthropic(max_retries=6, timeout=600)
     usage = Usage()
-    vision = Vision(client, args.model, usage, HERE / "cache" / "vision")
+    if args.provider == "anthropic":
+        import anthropic
+        args.model = args.model or "claude-sonnet-5-5"
+        client = anthropic.Anthropic(max_retries=6, timeout=600)
+        caller = AnthropicVisionCaller(client, args.model, usage)
+        runner = run_case
+    else:
+        import openai
+
+        from agent.llm_openai import OpenAIVisionCaller, run_case_openai
+        args.model = args.model or os.environ.get("LLM_MODEL") or "anthropic/claude-haiku-5.5"
+        client = openai.OpenAI(base_url=os.environ.get("LLM_BASE_URL", "https://openrouter.ai/api/v1"),
+                               api_key=os.environ["LLM_API_KEY"], max_retries=6, timeout=600)
+        caller = OpenAIVisionCaller(client, args.model, usage)
+        runner = run_case_openai
+    vision = Vision(caller, HERE / "cache" / "vision" / args.model.replace("/", "_"))
 
     def path_for(cid: str) -> Path:
         return run_dir / "cases" / f"{cid}.json"
@@ -104,7 +119,7 @@ def main() -> int:
     failures = 0
 
     def work(cid: str) -> str:
-        res = run_case(client, store, cid, args.model, args.effort, usage, vision)
+        res = runner(client, store, cid, args.model, args.effort, usage, vision)
         path_for(cid).write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
         return f"{cid} cost=${res['trace']['cost_usd']:.4f} err={res['trace']['error']}"
 

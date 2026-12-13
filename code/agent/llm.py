@@ -46,6 +46,11 @@ class Usage:
 
     def add(self, model: str, u: Any, kind: str = "planner") -> dict:
         rec = self.record(model, u, kind)
+        rec["cost_usd"] = cost_usd(model, rec)
+        return self.add_rec(rec)
+
+    def add_rec(self, rec: dict) -> dict:
+        model, kind = rec["model"], rec["kind"]
         with self.lock:
             agg = self.by_model[model]
             agg["calls"] += 1
@@ -61,6 +66,17 @@ def cost_usd(model: str, rec: dict) -> float:
         return 0.0
     return (rec["input_tokens"] * p["in"] + rec["output_tokens"] * p["out"]
             + rec["cache_creation_input_tokens"] * p["cw"] + rec["cache_read_input_tokens"] * p["cr"]) / 1e6
+
+
+class AnthropicVisionCaller:
+    def __init__(self, client, model: str, usage: "Usage"):
+        self.client, self.model, self.usage = client, model, usage
+
+    def __call__(self, blocks: list[dict]) -> tuple[str, dict]:
+        resp = self.client.messages.create(model=self.model, max_tokens=2000, output_config={"effort": "low"},
+                                           messages=[{"role": "user", "content": blocks}])
+        rec = self.usage.add(self.model, resp.usage, kind="vision")
+        return "".join(b.text for b in resp.content if b.type == "text"), rec
 
 
 def _block_dump(b: Any) -> dict:
@@ -181,5 +197,5 @@ def run_case(client: anthropic.Anthropic, store: DataStore, case_id: str, model:
     trace["tool_calls"] = tb.calls
     trace["error"] = error
     trace["finished"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    trace["cost_usd"] = round(sum(cost_usd(r["model"], r) for r in trace["usage"]), 6)
+    trace["cost_usd"] = round(sum(r.get("cost_usd", 0.0) for r in trace["usage"]), 6)
     return {"row": final, "trace": trace}

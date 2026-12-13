@@ -59,10 +59,8 @@ def video_frames(path: Path, max_frames: int = 8) -> tuple[list[tuple[float, str
 
 
 class Vision:
-    def __init__(self, client, model: str, usage, cache_dir: Path):
-        self.client = client
-        self.model = model
-        self.usage = usage
+    def __init__(self, caller, cache_dir: Path):
+        self.caller = caller  # blocks (Anthropic-style) -> (text, usage record)
         self.cache_dir = cache_dir
         cache_dir.mkdir(parents=True, exist_ok=True)
 
@@ -91,11 +89,7 @@ class Vision:
                     return {"error": f"cannot read image {media_path}"}
                 content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": _jpeg_b64(img)}})
             content.append({"type": "text", "text": VISION_PROMPT.format(copy=copy)})
-            resp = self.client.messages.create(model=self.model, max_tokens=2000,
-                                               output_config={"effort": "low"},
-                                               messages=[{"role": "user", "content": content}])
-            rec = self.usage.add(self.model, resp.usage, kind="vision")
-            text = "".join(b.text for b in resp.content if b.type == "text")
+            text, rec = self.caller(content)
             out = {**meta, "description": text, "usage": rec}
             cpath.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
             return {k: v for k, v in out.items() if k != "usage"}
