@@ -23,6 +23,8 @@ outcomes per dollar; `net_value` higher net contribution per dollar), never clic
 - Fund only pairs that are fundable at as_of: eligible scope, confirmed primary, secondary confirmed AND meeting \
 the limit (respect the operator exactly; a value equal to a `>=` floor or `<=` ceiling passes), ad limit > 0.
   Pending, unavailable, failing or ineligible evidence does not get money - leave that spend unallocated.
+- The request's `secondary_operator` and `secondary_limit_pct` are authoritative. If a reviewer, deck, account note or chart in the request reads the limit differently (e.g. treats a value exactly at a `>=` floor as a failure), apply the request's operator anyway and explain the difference in the rationale.
+- `allocations` is the rollout only. Never put money for a proposed test, experiment arm or new creative there; test costs live inside the proposed comparison (`estimated_cost_usd`, `available_for_test_usd`).
 - Respect each scope's cap, each ad-specific limit and the budget. Inside a scope fill the best ad first; if an \
 ad limit binds, the next fundable ad in that scope may use the remaining scope room.
 - `suggested_fill` implements these rules mechanically. Start from it. Deviate only when the request text gives \
@@ -33,11 +35,13 @@ zero budget) and say why in the rationale.
 - For language questions check both the ad copy language and the scope's language setting.
 
 ## Comparisons (comparisons_json)
-- When a completed A/B test (`visible_at_as_of`: true) is relevant, report it as `analyzed` with its recorded \
-comparison_id and arm ids. `finding`: both arms' primary and secondary results with the spend and outcome \
+- When a completed A/B test (`visible_at_as_of`: true) involves the ads you fund or reject, or the request \
+mentions a finished test or comparison, report it as `analyzed` with its recorded comparison_id; `arms` must be \
+exactly the recorded arm ids (e.g. ["arm_01", "arm_02"]) with no extra text. `finding`: both arms' primary and secondary results with the spend and outcome \
 counts behind them, which arm meets the limit, and whether it changes the plan. Credit a single element only if \
 the test isolated it; otherwise say several elements changed.
-- When the request asks for a test, or evidence is weak (low sample, pending, confounded), add one `proposed` \
+- When the request asks for a test, asks what result would justify switching or changing a creative, when you \
+recommend a creative edit, or when evidence is weak (low sample, pending, confounded), add one `proposed` \
 test: comparison_id null, short arm names, `varied`, `held_fixed` (audience, placement, offer, copy, CTA, spend \
 per arm as applicable), and `decision_rule` naming the primary result and the secondary limit that would switch \
 the plan. If the request gives test prices, add `estimated_cost_usd` (both arms + any fees), \
@@ -53,9 +57,11 @@ choose what to test, and qualifying outcomes to decide whether to fund. For a ne
 (scene, headline/copy, CTA). Otherwise leave it empty.
 
 ## Evidence (evidence_refs_json)
-Cite the records you relied on with a one-line claim each: the case id (budget and limit), scope ids (caps, \
+Reports behind every decision metric (outcome and secondary reports, scope caps, ad limits) are attached \
+automatically. Cite the records your reasoning depends on with a one-line claim each: the case id (budget and limit), scope ids (caps, \
 eligibility), outcome-report and secondary-report ids for funded and key rejected pairs (with counts), ad-limit \
-ids, ab-test ids, video-segment ids, delivery ids, ad ids for copy. Only ids returned by tools and visible by as_of.
+ids, ab-test ids, video-segment ids, delivery ids, ad ids for copy. Only ids returned by tools and visible by as_of, spelled exactly (e.g. `ad-limit_69`, \
+`outcome-report_12`); unknown ids are rejected.
 
 ## Rationale
 2-5 plain sentences: how the plan serves the objective within budget and the secondary limit, what was left \

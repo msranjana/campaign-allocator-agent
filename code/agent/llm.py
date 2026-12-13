@@ -96,6 +96,32 @@ def finalize(tb: Toolbox, plan: SubmittedPlan) -> dict:
         for k in ("numerator", "denominator"):
             m["secondary"].pop(k, None)
         metrics.append(m)
+    refs = [e.model_dump() for e in plan.evidence_refs]
+    seen = {e["source_id"] for e in refs}
+
+    def add(sid: str | None, detail: str) -> None:
+        if sid and sid not in seen:
+            seen.add(sid)
+            refs.append({"source_id": sid, "detail": detail})
+
+    add(tb.case_id, f"Budget ${tb.req['budget_usd']:g}; {tb.req['secondary_metric']} "
+                    f"{tb.req['secondary_operator']} {tb.req['secondary_limit_pct']:g}%; evidence cutoff {tb.req['as_of']}")
+    for r in table:
+        if not r["scope_eligible"]:
+            continue
+        m = r["metric"]
+        ad, sid = m["ad_variant_id"], m["scope"]["scope_id"]
+        add(sid, f"Eligible scope, cap ${r['scope_cap_usd']:g}" if r["scope_cap_usd"] is not None else "Eligible scope")
+        if r.get("ad_limit_id"):
+            add(r["ad_limit_id"], f"{ad} in {sid} limited to ${r['ad_limit_usd']:g}")
+        p, s = m["primary"], m["secondary"]
+        for src in r["source_ids"]:
+            if src.startswith("outcome-report"):
+                add(src, f"{ad} in {sid}: {m['qualifying_outcomes']} qualifying outcomes on ${m['spend_usd']:g}"
+                    if p["status"] == "confirmed" else f"{ad} in {sid}: outcome {p['status']}")
+            elif src.startswith("secondary-report"):
+                add(src, f"{ad} in {sid}: {s['name']} {s['numerator']}/{s['denominator']} = {s['value']}%"
+                    if s["status"] == "confirmed" else f"{ad} in {sid}: {s['name']} {s['status']} at as_of")
     allocs = [a.model_dump() for a in plan.allocations if a.allocation_usd > 0]
     for a in allocs:
         a["allocation_usd"] = int(a["allocation_usd"]) if float(a["allocation_usd"]).is_integer() else r2(a["allocation_usd"])
@@ -109,9 +135,18 @@ def finalize(tb: Toolbox, plan: SubmittedPlan) -> dict:
         "decision_metrics": metrics,
         "creative_recommendations": [c.model_dump(exclude_none=True) for c in plan.creative_recommendations],
         "comparisons": [c.model_dump(exclude_none=False) | {} for c in plan.comparisons],
-        "evidence_refs": [e.model_dump() for e in plan.evidence_refs],
+        "evidence_refs": refs,
         "rationale": plan.rationale.strip(),
     }
+
+
+def validate_ids(tb: Toolbox, plan: SubmittedPlan) -> None:
+    known = tb.s.known_ids()
+    bad = [e.source_id for e in plan.evidence_refs if e.source_id not in known]
+    bad += [c.source_id for c in plan.creative_recommendations if c.source_id and c.source_id not in known]
+    bad += [c.comparison_id for c in plan.comparisons if c.comparison_id and c.comparison_id not in known]
+    if bad:
+        raise ValueError(f"unknown source ids {bad}: use ids exactly as returned by the tools")
 
 
 def _clean_comparison(c: dict) -> dict:
@@ -156,6 +191,7 @@ def run_case(client: anthropic.Anthropic, store: DataStore, case_id: str, model:
             if b.name == "submit_plan":
                 try:
                     plan = SubmittedPlan.model_validate(b.input)
+                    validate_ids(tb, plan)
                     chk = tb.check_constraints([a.model_dump() for a in plan.allocations])
                     if not chk["ok"]:
                         raise ValueError("constraint violations: " + "; ".join(chk["violations"]))

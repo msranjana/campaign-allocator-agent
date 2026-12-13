@@ -12,7 +12,7 @@ from typing import Any
 from pydantic import ValidationError
 
 from .data import DataStore
-from .llm import MAX_TURNS, SUBMIT_TOOL, Usage, _clean_comparison, finalize
+from .llm import MAX_TURNS, SUBMIT_TOOL, Usage, _clean_comparison, finalize, validate_ids
 from .prompts import SYSTEM_PROMPT, user_message
 from .schema import SubmittedPlan
 from .tools import TOOL_SPECS, Toolbox, compact, dispatch
@@ -149,6 +149,7 @@ def run_case_openai(client, store: DataStore, case_id: str, model: str, effort: 
             if c.function.name == "submit_plan":
                 try:
                     plan = SubmittedPlan.model_validate(args)
+                    validate_ids(tb, plan)
                     chk = tb.check_constraints([a.model_dump() for a in plan.allocations])
                     if not chk["ok"]:
                         raise ValueError("constraint violations: " + "; ".join(chk["violations"]))

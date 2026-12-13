@@ -83,6 +83,20 @@ class DataStore:
                         self.requests[r["case_id"]] = r
         self._brief_files = {p.stem: p for p in (dataset / "campaign_briefs").glob("*.md")}
 
+    def known_ids(self) -> set[str]:
+        if not hasattr(self, "_known"):
+            ids = set(self.scopes) | set(self.ads) | set(self.deliveries) | set(self.requests)
+            ids |= {r["campaign_id"] for r in self.requests.values()}
+            for group, key in ((self.outcomes, "report_id"), (self.secondary, "report_id"),
+                               (self.segments, "segment_report_id")):
+                for reps in group.values():
+                    ids |= {r[key] for r in reps}
+            for reps in self.limits.values():
+                ids |= {r["limit_id"] for r in reps}
+            ids |= {r["comparison_id"] for r in self.ab}
+            self._known = ids
+        return self._known
+
     # ---------- request / brief ----------
     def request(self, case_id: str) -> dict:
         r = dict(self.requests[case_id])
